@@ -15,7 +15,7 @@ The following sensors are currently supported:
 ! width="350"| Type
 ! width="350"| URL
 |-
-| [[BME280 Combined Humidity and Pressure Sensor | BME280]]
+| BME280
 | Humidity, Pressure and Temperature
 | https://www.adafruit.com/product/2652
 |-
