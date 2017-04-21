@@ -8,10 +8,10 @@ The following sensors are currently supported:
 
 {| class="wikitable" style=""
 |-
-! colspan="4"  style="background: lightgreen;"| Temperature and Humidity
+! colspan="3"  style="background: lightgreen;"| Temperature and Humidity
 |-
-! width="150"| Sensor
-! width="350"| Type
+!  Sensor
+!  Type
 |-
 | [https://www.adafruit.com/product/2652 BME280]
 | Humidity, Pressure and Temperature
