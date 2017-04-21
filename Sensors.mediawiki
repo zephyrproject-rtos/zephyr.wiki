@@ -6,7 +6,7 @@ The following sensors are currently supported:
 
 == Supported Sensors ==
 
-{| class="wikitable" style="width: 80%; height: 100px;"
+{| class="wikitable" style=""
 |-
 ! colspan="4"  style="background: lightgreen;"| Temperature and Humidity
 |-
