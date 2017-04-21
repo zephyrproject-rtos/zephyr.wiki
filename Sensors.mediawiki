@@ -54,8 +54,8 @@ The following sensors are currently supported:
 |-
 ! colspan="3"  style="background: lightgreen;" | Accelerometer, Gyroscope and Magnetometer
 |-
-! width="150"| Sensor
-! width="350"| Type
+! Sensor
+! Type
 |-
 | [http://www.akm.com/akm/en/file/datasheet/AK8975.pdf AK8975]
 | Magnetometer
@@ -98,8 +98,8 @@ The following sensors are currently supported:
 |-
 ! colspan="3"  style="background: lightgreen;" | Light
 |-
-! width="150"| Sensor
-! width="350"| Type
+! Sensor
+! Type
 |-
 | [http://www.intersil.com/en/products/optoelectronics/ambient-light-sensors/light-to-digital-sensors/ISL29035.html ISL29035]
 | Infrared and Ambient Light
@@ -115,8 +115,8 @@ The following sensors are currently supported:
 |-
 ! colspan="3"  style="background: lightgreen;" | Proximity
 |-
-! width="150"| Sensor
-! width="350"| Type
+! Sensor
+! Type
 |-
 | [http://www.semtech.com/touch-interface/capacitive-touch-controllers/sx9500/ SX9500]
 | Proximity
