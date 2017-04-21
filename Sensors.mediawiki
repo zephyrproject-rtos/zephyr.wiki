@@ -8,7 +8,7 @@ The following sensors are currently supported:
 
 {| class="wikitable" style=""
 |-
-! colspan="3"  style="background: lightgreen;"| Temperature and Humidity
+! colspan="2"  style="background: lightgreen;"| Temperature and Humidity
 |-
 !  Sensor
 !  Type
@@ -52,7 +52,7 @@ The following sensors are currently supported:
 | [http://www.ti.com/product/TMP112 TMP112]
 | Temperature Sensor with Alert Function
 |-
-! colspan="3"  style="background: lightgreen;" | Accelerometer, Gyroscope and Magnetometer
+! colspan="2"  style="background: lightgreen;" | Accelerometer, Gyroscope and Magnetometer
 |-
 ! Sensor
 ! Type
@@ -96,7 +96,7 @@ The following sensors are currently supported:
 | [http://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/ MPU6050]
 | Accelerometer and Gyroscope
 |-
-! colspan="3"  style="background: lightgreen;" | Light
+! colspan="2"  style="background: lightgreen;" | Light
 |-
 ! Sensor
 ! Type
@@ -113,7 +113,7 @@ The following sensors are currently supported:
 | [https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX44009.html MAX44009]
 | Ambient Light Sensor with ADC
 |-
-! colspan="3"  style="background: lightgreen;" | Proximity
+! colspan="2"  style="background: lightgreen;" | Proximity
 |-
 ! Sensor
 ! Type
