@@ -1,1 +1,1 @@
-Welcome to the Zephyr project wiki!
+Welcome to the Zephyr Project wiki!
