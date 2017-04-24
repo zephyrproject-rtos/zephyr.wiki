@@ -1,1 +1,3 @@
 Welcome to the Zephyr Project wiki!
+
+Put some guidelines and purpose of the wiki definition here...
