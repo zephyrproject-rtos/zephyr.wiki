@@ -1,4 +1,4 @@
-.. image:: wiki/images/zephyr_logo_small.png
+.. image:: wiki/images/zephyr_logo_line_small.png
    :align: right
 
 # Zephyr™ Project wiki
