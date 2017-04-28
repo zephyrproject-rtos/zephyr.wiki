@@ -1,1 +1,1 @@
-**[Wiki Home][Home]**
+**[Wiki Home](Home)**
