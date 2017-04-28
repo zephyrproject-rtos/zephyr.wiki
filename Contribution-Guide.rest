@@ -104,52 +104,9 @@ from ``master`` to ``1.22``
    they start to get worked, they should be placed in the ``Ready``
    state. PRs that are being worked are ``In Progress``. If a questions
    come up about the commit that might involve changes to the commit
-   then the PR is placed in ``Waiting For Response``, you have two
-   options:
+   then the PR is placed in ``Waiting For Response``.
 
-1. Fix the issue with the commit by adding a new commit in the topic
-   branch that fixes the code review. Then push your changes to your
-   branch. This option keeps the comments in the PR, and allows for
-   further code review. I personally dislike this, because people are
-   lazy and fix reviews with ``fix more review issues``. Please make
-   good commit messages! All rules about commits from above apply!
-   **THIS IS PREFERED**
-
-   Add your changes
-
-   ::
-
-       git add [file(s) that changed, add -p if you want to be more specific]
-
-   Verify you are happy with your changes to be committed
-
-   ::
-
-       git diff --cached
-
-   Commit changes
-
-   ::
-
-       git commit -s
-
-   -  Push your topic branch with your changes to your fork
-
-   ::
-
-       git push origin fix_comment_typo
-
-   At this point the PR will be updated to have the latest commit to that
-   branch, and can be subsequently reviewed.
-
-2. Interactively rebase the offending commit(s) to fix the code review.
-   This option is slightly annoying on Github, as the comments are
-   stored with the commits, and are hidden when new commits replace the
-   old commits. They used to disappear completely; now Github shows a
-   grey 'View outdated' link next to the old commits.
-
-   This recipe also comes handy with other issues, like your topic branch
-   not being up-to-date with master:
+-  Interactively rebase the offending commit(s) to fix the code review:
 
    ::
 
