@@ -1,4 +1,4 @@
-<a target="_blank" href="https://zephyrproject.org"><img src="../images/zephyr_logo_line_small.png" align=right></a>
+<a target="_blank" href="https://zephyrproject.org"><img src="wiki/images/zephyr_logo_line_small.png" align=right></a>
 # Zephyr&trade; Project wiki
 
 The Zephyr&trade; Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, and built with security in mind. 
