@@ -38,7 +38,7 @@ documentation (if appropriate), and test... test... test.
 
    ::
 
-        git clone https://github.com/zephyrproject-rtos/zephyr
+        git clone https://github.com/<your github id>/zephyr
 
 -  Create a topic branch for your work
 
@@ -57,7 +57,7 @@ documentation (if appropriate), and test... test... test.
 
         git add [file(s) that changed, add -p if you want to be more specific]
 
--  Verify you are happy with your changes to be commited
+-  Verify you are happy with your changes to be committed
 
    ::
 
