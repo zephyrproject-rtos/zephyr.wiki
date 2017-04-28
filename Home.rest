@@ -1,7 +1,8 @@
 .. image:: wiki/images/zephyr_logo_line_small.png
    :align: right
 
-# Zephyr™ Project wiki
+Zephyr™ Project wiki
+####################
 
 The Zephyr™ Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, and built with security in mind. 
 
