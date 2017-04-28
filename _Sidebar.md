@@ -1,1 +1,1 @@
-Custom sidebar content
+**[[Wiki Home]]**
