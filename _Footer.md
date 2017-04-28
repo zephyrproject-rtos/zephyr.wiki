@@ -1,1 +1,1 @@
-&copy; 2017, Zephyr&trade; Project. Zephyr is a trademark of the Linux Foundation.
+<sup>&copy; 2017, Zephyr&trade; Project. Zephyr is a trademark of the Linux Foundation.</sup>
