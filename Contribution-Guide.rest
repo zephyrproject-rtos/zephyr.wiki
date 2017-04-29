@@ -93,10 +93,10 @@ rejected. For examples of good commit messages, read the
 
    ::
 
-        git checkout -b fix_out_of_date_patch origin/1.22
+        git checkout -b fix_out_of_date_patch origin/net
 
 Then when you get to this pull request screen change the base branch
-from ``master`` to ``1.22``
+from ``master`` to ``net``
 
 -  By creating a pull request, the PR is entered into the
    `backlog <https://waffle.io/zephyrproject-rtos/zephyr>`__. A
