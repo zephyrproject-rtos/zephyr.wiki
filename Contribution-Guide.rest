@@ -127,6 +127,78 @@ from ``master`` to ``net``
        <update commit comment if needed>
        git push --force origin fix_comment_typo
 
+
+
+Code Changes
+************
+
+Carefully review the following before submitting a change. These guidelines apply to developers that are new to open source, as well as to experienced open source developers.
+
+Coding Style
+============
+
+Use this coding guideline to ensure that your development complies with the project's style and naming conventions.
+
+In general, follow the [https://kernel.org/doc/html/latest/process/coding-style.html Linux kernel coding style], with the following exceptions:
+
+* Add braces to every <code>if</code> and <code>else</code> body, even for single-line code blocks. Use the <code>--ignore BRACES</code> flag to make checkpatch stop complaining.
+* Use hard tab stops. Set the tab width 8 spaces. Break lines at 80 characters. If you are trying to align comments after declarations, use spaces instead of tabs to align them.
+* Use C89-style single line comments, <code>/* */</code>. The C99-style single line comment, //, is not allowed.
+* Use <code>/**  */</code> for any comments that need to appear in the documentation.
+
+The Linux kernel GPL-licensed tool checkpatch is used to check coding style conformity. Checkpatch is available in the scripts directory. To invoke it when committing code, edit your <code>.git/hooks/pre-commit</code> file to contain:
+
+::
+
+    #!/bin/sh
+    set -e exec
+    exec git diff --cached | ${ZEPHYR_BASE}/scripts/checkpatch.pl - || true
+
+Change Requirements
+===================
+
+This section contains guidelines for submitting code changes. 
+
+Changes are submitted as Git commits. Each commit must contain:
+
+* a short and descriptive subject line that is 72 characters or fewer, followed by a blank line.
+* a change description with your logic or reasoning for the changes, followed by a blank line
+* a Signed-off-by line, followed by a colon (Signed-off-by:)
+
+A commit with the above details is considered well-formed.
+
+All changes and topics sent to Github must be well-formed. Informationally, commit messages must include:
+
+* **what** the change does,
+* **why** you chose that approach,
+* **what** assumptions were made, and
+* **how** you know it works -- for example, which tests you ran.
+
+Commits must build cleanly when applied in top of each other, thus avoiding breaking bisectability. Commits must pass the *scripts/checkpatch.pl* requirements. Each commit must address a single identifiable issue and must be logically self-contained.
+
+For example: One commit fixes whitespace issues, another renames a function and a third one changes the code's functionality. An example commit file is illustrated below in detail:
+
+::
+
+      doc: Updating tables presentation.
+
+      Tables were misaligned; fixed spacing.
+
+      Signed-off-by: commit-sender@email.address
+
+Each commit must contain the following line at the bottom of the commit message:
+
+::
+
+      Signed-off-by: your@email.address
+
+The name in the Signed-off-by line and your email must match the change authorship information. Make sure your *.git/config* is set up correctly. Always submit the full set of changes via Github.
+
+When a change is included in the set to enable the other changes, but it will not be part of the final set, let the reviewers know this. Use RFCs (requests for comments) to send work proposals, progress snapshots of your work, or to get early feedback on features or changes that will affect multiple areas in the code base.
+
+If you are submitting a change that has someone else's Signed-off-by, please be sure that you explicitly include that person as a Reviewer in Github.
+
+
 Gerrit
 ******
 
