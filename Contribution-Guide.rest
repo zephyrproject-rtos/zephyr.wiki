@@ -139,11 +139,11 @@ Coding Style
 
 Use this coding guideline to ensure that your development complies with the project's style and naming conventions.
 
-In general, follow the [https://kernel.org/doc/html/latest/process/coding-style.html Linux kernel coding style], with the following exceptions:
+In general, follow the `Linux kernel coding style <https://kernel.org/doc/html/latest/process/coding-style.html>`_, with the following exceptions:
 
 * Add braces to every <code>if</code> and <code>else</code> body, even for single-line code blocks. Use the <code>--ignore BRACES</code> flag to make checkpatch stop complaining.
 * Use hard tab stops. Set the tab width 8 spaces. Break lines at 80 characters. If you are trying to align comments after declarations, use spaces instead of tabs to align them.
-* Use C89-style single line comments, <code>/* */</code>. The C99-style single line comment, //, is not allowed.
+* Use C89-style single line comments, **/*  */**. The C99-style single line comment, //, is not allowed.
 * Use <code>/**  */</code> for any comments that need to appear in the documentation.
 
 The Linux kernel GPL-licensed tool checkpatch is used to check coding style conformity. Checkpatch is available in the scripts directory. To invoke it when committing code, edit your <code>.git/hooks/pre-commit</code> file to contain:
