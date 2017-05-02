@@ -20,7 +20,7 @@ Pull Requests and Issues
 You can find open Pull Requests on GitHub
 `here <https://github.com/zephyrproject-rtos/zephyr/pulls>`__ and you
 can find open issues
-`here <https://jira.zepgyrproject.org/>`__.
+`here <https://jira.zephyrproject.org/>`__.
 
 Contributing
 *************
