@@ -134,6 +134,24 @@ Code Changes
 
 Carefully review the following before submitting a change. These guidelines apply to developers that are new to open source, as well as to experienced open source developers.
 
+Sanitycheck
+===========
+
+To verify that your changes did not break any tests or samples, please run the *sanitycheck* script locally before submitting your pull request to github. To run the same tests the CI system runs, follow the steps below:
+
+::
+
+    $ source zephyr-env.sh
+    $ make host-tools
+    $ export PREBUILT_HOST_TOOLS=${ZEPHYR_BASE}/bin
+    $ export USE_CCACHE=1
+    $ ./scripts/sanitycheck
+
+The above will execute the basic sanitycheck script which will run various kernel tests inside QEMU and will do build tests on various samples with advanced features that can't run in QEMU.
+
+It is highly recommended to run the above to avoid any CI failures. Using CCACHE and pre-built host tools is optional, however it speeds up the execution time considerably.
+
+
 Coding Style
 ============
 
