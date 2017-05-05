@@ -98,14 +98,6 @@ rejected. For examples of good commit messages, read the
 Then when you get to this pull request screen change the base branch
 from ``master`` to ``net``
 
--  By creating a pull request, the PR is entered into the
-   `backlog <https://waffle.io/zephyrproject-rtos/zephyr>`__. A
-   CI job will run to test your changes against a select set of samples. As
-   they start to get worked, they should be placed in the ``Ready``
-   state. PRs that are being worked are ``In Progress``. If a questions
-   come up about the commit that might involve changes to the commit
-   then the PR is placed in ``Waiting For Response``.
-
 -  Interactively rebase the offending commit(s) to fix the code review:
 
    ::
