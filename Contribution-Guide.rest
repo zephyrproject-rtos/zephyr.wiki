@@ -213,6 +213,7 @@ When you submit a pull request to the project, a series of checks are performed 
 Install gitlint and run it locally in your tree and branch where your patches have been committed.
 
 :: 
+
      $ sudo pip install gitlint
      $ gitlint
 
