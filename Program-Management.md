@@ -1,5 +1,5 @@
-# Schedule
-## Schedule Milestones
+## Schedule
+### Schedule Milestones
 blah
 blah
 ## Milestone Definitions
