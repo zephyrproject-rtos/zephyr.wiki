@@ -2,18 +2,18 @@
 ### Schedule Milestones
 blah
 blah
-## Milestone Definitions
+### Milestone Definitions
 blah
 blah
-# Planned, Trend, and Actual Dates
-## Work Week Dates
+## Planned, Trend, and Actual Dates
+### Work Week Dates
 blah
-## Calendar Dates
+### Calendar Dates
 blah
-# Planned Milestone Dates
-## Work Week Dates
+## Planned Milestone Dates
+### Work Week Dates
 blah
-## Calendar Dates
+### Calendar Dates
 Blah
-# Schedule Details
+## Schedule Details
 blah
