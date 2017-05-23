@@ -1,19 +1,16 @@
 ## Schedule
 ### Schedule Milestones
-blah
-blah
+Content coming...
 ### Milestone Definitions
-blah
-blah
-## Planned, Trend, and Actual Dates
+Content coming...## Planned, Trend, and Actual Dates
 ### Work Week Dates
-blah
+Content coming...
 ### Calendar Dates
-blah
+Content coming...
 ## Planned Milestone Dates
 ### Work Week Dates
-blah
+Content coming...
 ### Calendar Dates
-Blah
+Content coming...
 ## Schedule Details
-blah
+Content coming...
