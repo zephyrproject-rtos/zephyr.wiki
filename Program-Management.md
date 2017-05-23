@@ -2,7 +2,8 @@
 ### Schedule Milestones
 Content coming...
 ### Milestone Definitions
-Content coming...## Planned, Trend, and Actual Dates
+Content coming...
+## Planned, Trend, and Actual Dates
 ### Work Week Dates
 Content coming...
 ### Calendar Dates
