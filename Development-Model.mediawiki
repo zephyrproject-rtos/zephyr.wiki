@@ -36,7 +36,7 @@ As fixes make their way into the mainline, the patch rate will slow over time.  
 At that point the whole process starts over again.
 
 
-[[File:Development Model.png|Development Model]]
+[[https://cloud.githubusercontent.com/assets/180017/26566703/55380d24-44c3-11e7-9f5f-2058e8274f89.png]]
 
 Here is the description of the various moderation levels:
 * Low:
