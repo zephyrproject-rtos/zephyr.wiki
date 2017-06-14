@@ -28,7 +28,7 @@ This graphic shows how the milestones of one release overlap those with the next
 |Milestone|Planned|Trend|Actual|Notes|
 |P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
 |P1|12-Apr-17 (w15.3)||01-Jun-17 (22.4)||
-|M0|31-May-17 (w22.3)|15-Jun-17 (w24.4)|||
+|M0|31-May-17 (w22.3)|15-Jun-17 (w24.4)||Delayed due to pending release of 1.8|
 |M1|21-Jun-17 (w25.3)|21-Jun-17 (w25.3)|||
 |M2|12-Jul-17 (w28.3)|12-Jul-17 (w28.3)|||
 |M3|02-Aug-17 (w31.3)|02-Aug-17 (w31.3)|||
