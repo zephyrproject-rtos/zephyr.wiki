@@ -1,4 +1,4 @@
-_To see enlarged versions of the images, right-click on them and open them in a separate browser tab or window._
+_To see larger versions of the images below, right-click on them and open them in a separate browser tab or window._
 
 ## Zephyr Project Feature Road Map
 [Feature Road Map](https://www.zephyrproject.org/about/roadmap_features)
