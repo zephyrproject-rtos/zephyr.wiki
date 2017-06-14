@@ -23,25 +23,20 @@ This graphic shows how the milestones of one release overlap those with the next
 |M5|Release|<ul><li>TSC Reviews the Release Criteria Report and Approves Release<li>Final RC Tagged<li>Make the Release|
 
 ## Planned, Trend, and Actual Dates
-### Work Week Dates
-
+|colspan=5|
 |Milestone|Planned|Trend|Actual|Notes|
 | --- | --- | --- | --- | --- |
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
+|P0|||||
+|P1|||||
+|M0|||||
+|M1|||||
+|M2|||||
+|M3|||||
+|M4|||||
+|M5|||||
 
-### Calendar Dates
-Content coming...
 ## Planned Milestone Dates
-### Work Week Dates
 Content coming...
-### Calendar Dates
-Content coming...
+
 ## Schedule Details
 Content coming...
