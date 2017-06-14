@@ -36,8 +36,7 @@ This graphic shows how the milestones of one release overlap those with the next
 |M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
 |M5|30-Aug-17 (w35.3)|20-Aug-17 (w35.3)|||
 
-__
-Notation: wXX.Y where X is the week number (that starts on Mondays) and Y is the day of the week (1=Mon, 2=Tue, ... 6=Sat, 7=Sun)
+_Notation: wXX.Y where X is the week number (that starts on Mondays) and Y is the day of the week (1=Mon, 2=Tue, ... 6=Sat, 7=Sun)_
 
 ## Planned Milestone Dates
 Content coming...
