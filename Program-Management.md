@@ -2,7 +2,9 @@
 [Feature Road Map](https://www.zephyrproject.org/about/roadmap_features)
 ## Schedule
 ### Schedule Milestones
+Here are the milestones associated with each release:
 ![Schedule Milestones Graphic](https://user-images.githubusercontent.com/8398699/26997469-dbc0073e-4d2e-11e7-9aec-2c81e4bec584.jpg)
+Here are how the milestones of one release overlap with the next release:
 ![Overlapping Release Schedules Graphic](https://user-images.githubusercontent.com/8398699/26997967-2f7da832-4d33-11e7-81c5-885516cdcf76.jpg)
 ### Milestone Definitions
 Content coming...
