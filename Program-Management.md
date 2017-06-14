@@ -12,7 +12,7 @@ This graphic shows how the milestones of one release overlap those with the next
 ### Milestone Definitions
 
 |Milestone|Also Called|Definition|
-| --- | --- | --- |
+|---|---|---|
 |P0|Planning Kickoff|<ul><li>Reminder Email Sent to Kickoff Planning<li>Start Entering Epics, Stories, Tasks|
 |P1||<ul><li>TSC Agrees on Major Features / Epics and Schedule|
 |M0|Merge Window Open|<ul><li>All Stories & Tasks Prioritized, Sized, and Assigned<li>All Stories Are Associated with Appropriate Epics<li>All Major Feature Stories Are Labeled Accordingly<li>Merge Window Is Opened|
@@ -26,7 +26,7 @@ This graphic shows how the milestones of one release overlap those with the next
 1.9 Schedule
 
 |Milestone|Planned|Trend|Actual|Notes|
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 |P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
 |P1|12-Apr-17 (w15.3)||01-Jun-17 (22.4)||
 |M0|31-May-17 (w22.3)|15-Jun-17 (w24.4)||Trending late due to delayed release of 1.8|
@@ -41,8 +41,7 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 ## Planned Milestone Dates for Future Releases
 |Version|P0|P1|M0|M1|M2|M3|M4|M5|
 |---|---|---|---|---|---|---|---|---|
-|1.10|P0|P1|M0|M1|M2|M3|M4|M5|
-
+|1.10|21-Jun-17|12-Jul-17|30-Aug-17|20-Sep-17|11-Oct-17|01-Nov-17|22-Nov-17|29-Nov-17|
 
 ## Schedule Details
-Content coming...
+For more details about the project phases, milestones, etc. see [More Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
