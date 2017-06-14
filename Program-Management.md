@@ -23,7 +23,7 @@ This graphic shows how the milestones of one release overlap those with the next
 |M5|Release|<ul><li>TSC Reviews the Release Criteria Report and Approves Release<li>Final RC Tagged<li>Make the Release|
 
 ## Planned, Trend, and Actual Dates
-|1.9 Schedule||||||
+|1.9 Schedule|||||
 |Milestone|Planned|Trend|Actual|Notes|
 | --- | --- | --- | --- | --- |
 |P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
