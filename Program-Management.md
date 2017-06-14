@@ -20,7 +20,7 @@ This graphic shows how the milestones of one release overlap those with the next
 |M2|M2 Checkpoint|<ul><li>Major Features Ready for Gerrit Reviews<li>Test Plans Reviewed and Approved|
 |M3|Feature Merge Window Close|<ul><li>Feature Freeze<li>Feature Development Complete (including Gerrit Reviews and Unit Tests Passing)<li>P1 Stories Implemented<li>Feature Merge Window Is Closed<li>Test Development Complete<li>Technical Documentation Created/Updated and Ready for Review<li>CCB Control Starts|
 |M4|Code Freeze|<ul><li>Code Freeze<li>RC3 Tagged and Built|
-|M5|Release|<ul><li>TSC Reviews SWQRC and Approves Release<li>Final RC Tagged<li>Make the Release|
+|M5|Release|<ul><li>TSC Reviews the Release Criteria Report and Approves Release<li>Final RC Tagged<li>Make the Release|
 
 ## Planned, Trend, and Actual Dates
 ### Work Week Dates
