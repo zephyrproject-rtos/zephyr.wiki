@@ -27,13 +27,13 @@ This graphic shows how the milestones of one release overlap those with the next
 | --- | --- | --- | --- | --- |
 |Milestone|Planned|Trend|Actual|Notes|
 |P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
-|P1|||||
-|M0|||||
-|M1|||||
-|M2|||||
-|M3|||||
-|M4|||||
-|M5|||||
+|P1|12-Apr-17 (w15.3)|19-Apr-17 (w16.3)|||
+|M0|31-May-17 (w22.3)|31-May-17 (w22.3)|||
+|M1|21-Jun-17 (w25.3)|21-Jun-17 (w25.3)|||
+|M2|12-Jul-17 (w28.3)|12-Jul-17 (w28.3)|||
+|M3|02-Aug-17 (w31.3)|02-Aug-17 (w31.3)|||
+|M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
+|M5|30-Aug-17 (w35.3)|20-Aug-17 (w35.3)|||
 
 ## Planned Milestone Dates
 Content coming...
