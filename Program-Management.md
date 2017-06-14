@@ -14,13 +14,13 @@ This graphic shows how the milestones of one release overlap those with the next
 | Milestone| Also Called| Definition|
 | --- | --- | --- |
 |P0|Planning Kickoff|<ul><li>Reminder Email Sent to Kickoff Planning<li>Start Entering Epics, Stories, Tasks|
-|P1||TSC Agrees on Major Features / Epics and Schedule
-|M0|Merge Window Open|All Stories & Tasks Prioritized, Sized, and Assigned<br>All Stories Are Associated with Appropriate Epics<br>All Major Feature Stories Are Labeled Accordingly<br>Merge Window Is Opened|
-|M1|M1 Checkpoint|Checkpoint for P1s and P2s|
-|M2|M2 Checkpoint|Major Features Ready for Gerrit Reviews<br>Test Plans Reviewed and Approved|
-|M3|Feature Merge Window Close|Feature Freeze<br>Feature Development Complete (including Gerrit Reviews and Unit Tests Passing)<br>P1 Stories Implemented<br>Feature Merge Window Is Closed<br>Test Development Complete<br>Technical Documentation Created/Updated and Ready for Review<br>CCB Control Starts|
-|M4|Code Freeze|Code Freeze<br>RC3 Tagged and Built|
-|M5|Release|TSC Reviews SWQRC and Approves Release<br>Final RC Tagged<br>Make the Release|
+|P1||<ul><li>TSC Agrees on Major Features / Epics and Schedule|
+|M0|Merge Window Open|<ul><li>All Stories & Tasks Prioritized, Sized, and Assigned<li>All Stories Are Associated with Appropriate Epics<li>All Major Feature Stories Are Labeled Accordingly<li>Merge Window Is Opened|
+|M1|M1 Checkpoint|<ul><li>Checkpoint for P1s and P2s|
+|M2|M2 Checkpoint|<ul><li>Major Features Ready for Gerrit Reviews<li>Test Plans Reviewed and Approved|
+|M3|Feature Merge Window Close|<ul><li>Feature Freeze<li>Feature Development Complete (including Gerrit Reviews and Unit Tests Passing)<li>P1 Stories Implemented<li>Feature Merge Window Is Closed<li>Test Development Complete<li>Technical Documentation Created/Updated and Ready for Review<li>CCB Control Starts|
+|M4|Code Freeze|<ul><li>Code Freeze<li>RC3 Tagged and Built|
+|M5|Release|<ul><li>TSC Reviews SWQRC and Approves Release<li>Final RC Tagged<li>Make the Release|
 
 ## Planned, Trend, and Actual Dates
 ### Work Week Dates
