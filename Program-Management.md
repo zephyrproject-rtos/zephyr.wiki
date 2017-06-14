@@ -24,6 +24,7 @@ This graphic shows how the milestones of one release overlap those with the next
 
 ## Planned, Trend, and Actual Dates
 1.9 Schedule
+
 |Milestone|Planned|Trend|Actual|Notes|
 | --- | --- | --- | --- | --- |
 |P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
