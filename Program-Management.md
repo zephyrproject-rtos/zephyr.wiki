@@ -23,6 +23,9 @@ This shows how the phases and milestones of one release overlap with those of th
 |M5|Release|<ul><li>TSC Reviews the Release Criteria Report and Approves Release<li>Final RC Tagged<li>Make the Release|
 
 ## Planned, Trend, and Actual Dates
+
+_Notation: wXX.Y - where X is the week number of the year (with weeks starting on Mon) and Y is the day of the week (1=Mon, 2=Tue, ... 6=Sat, 7=Sun)_
+
 1.9 Schedule
 
 |Milestone|Planned|Trend|Actual|Notes|
@@ -36,14 +39,10 @@ This shows how the phases and milestones of one release overlap with those of th
 |M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
 |M5|30-Aug-17 (w35.3)|20-Aug-17 (w35.3)|||
 
-_Notation: wXX.Y - where X is the week number of the year (with weeks starting on Mon) and Y is the day of the week (1=Mon, 2=Tue, ... 6=Sat, 7=Sun)_
-
 ## Planned Milestone Dates for Future Releases
 |Version|P0|P1|M0|M1|M2|M3|M4|M5|
 |---|---|---|---|---|---|---|---|---|
 |1.10|21-Jun-17|12-Jul-17|30-Aug-17|20-Sep-17|11-Oct-17|01-Nov-17|22-Nov-17|29-Nov-17|
-
-_Notation: wXX.Y - where X is the week number of the year (with weeks starting on Mon) and Y is the day of the week (1=Mon, 2=Tue, ... 6=Sat, 7=Sun)_
 
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
