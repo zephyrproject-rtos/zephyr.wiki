@@ -11,7 +11,7 @@ This graphic shows how the milestones of one release overlap those with the next
 ![Overlapping Release Schedules Graphic](https://user-images.githubusercontent.com/8398699/26997967-2f7da832-4d33-11e7-81c5-885516cdcf76.jpg)
 ### Milestone Definitions
 
-| Milestone| Also Called| Definition|
+|Milestone|Also Called|Definition|
 | --- | --- | --- |
 |P0|Planning Kickoff|<ul><li>Reminder Email Sent to Kickoff Planning<li>Start Entering Epics, Stories, Tasks|
 |P1||<ul><li>TSC Agrees on Major Features / Epics and Schedule|
@@ -24,7 +24,18 @@ This graphic shows how the milestones of one release overlap those with the next
 
 ## Planned, Trend, and Actual Dates
 ### Work Week Dates
-Content coming...
+
+|Milestone|Planned|Trend|Actual|Notes|
+| --- | --- | --- | --- | --- |
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+
 ### Calendar Dates
 Content coming...
 ## Planned Milestone Dates
