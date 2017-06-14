@@ -2,7 +2,7 @@
 [Feature Road Map](https://www.zephyrproject.org/about/roadmap_features)
 ## Schedule
 ### Schedule Milestones
-Content coming...
+![Schedule Milestones Graphic](https://user-images.githubusercontent.com/8398699/26997469-dbc0073e-4d2e-11e7-9aec-2c81e4bec584.jpg)
 ### Milestone Definitions
 Content coming...
 ## Planned, Trend, and Actual Dates
