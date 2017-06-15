@@ -44,7 +44,7 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 ## Planned Milestone Dates for Future Releases
 |Version|P0|P1|M0|M1|M2|M3|M4|M5|
 |---|---|---|---|---|---|---|---|---|
-|1.10|21-Jun-17|12-Jul-17|30-Aug-17|20-Sep-17|11-Oct-17|01-Nov-17|22-Nov-17|29-Nov-17|
+|1.10|21-Jun-17 (w25.3)|12-Jul-17 (w28.3)|30-Aug-17 (w35.3)|20-Sep-17 (w38.3)|11-Oct-17 (w41.3)|01-Nov-17 (w44.3)|22-Nov-17 (ww47.3)|29-Nov-17 (w48.3)|
 
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
