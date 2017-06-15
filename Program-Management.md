@@ -2,9 +2,9 @@ _To see larger versions of the images below, right-click on them and open them i
 
 ## Execution Tracking
 ### Execution Tracking
-See the current in-development release's execution tracking dashboard here:  [Current Release Execution Tracking Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10803)
+See the Execution Dashboard for the current release (which is in development) here:  [Current Release Execution Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10803)
 
-See the current in-development release's bug lists here:  [Current Release Bug Lists](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10807)
+See the Bug Lists for the current release (which is in development) here:  [Current Release Bug Lists Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10807)
 
 ## Zephyr Project Feature Road Map
 [Feature Road Map](https://www.zephyrproject.org/about/roadmap_features)
