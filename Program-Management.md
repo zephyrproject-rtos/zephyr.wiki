@@ -1,7 +1,6 @@
 _To see larger versions of the images below, right-click on them and open them in a separate browser tab or window._
 
-## Execution Tracking
-### Execution Tracking
+## Execution Monitoring
 See the Execution Dashboard for the current release (which is in development) here:  [Current Release Execution Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10803)
 
 See the Bug Lists for the current release (which is in development) here:  [Current Release Bug Lists Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10807)
