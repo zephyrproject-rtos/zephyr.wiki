@@ -39,7 +39,7 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 |M2|12-Jul-17 (w28.3)|12-Jul-17 (w28.3)|||
 |M3|02-Aug-17 (w31.3)|02-Aug-17 (w31.3)|||
 |M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
-|M5|30-Aug-17 (w35.3)|20-Aug-17 (w35.3)|||
+|M5|30-Aug-17 (w35.3)|30-Aug-17 (w35.3)|||
 
 ## Planned Milestone Dates for Future Releases
 |Version|P0|P1|M0|M1|M2|M3|M4|M5|
