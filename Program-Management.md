@@ -53,3 +53,14 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
+
+## State Definitions / Meanings
+### Stories
+|State|Definition/Meaning|
+|---|---|
+|New|In planning or in the queue to be planned later|
+|To Do|Properly formed story (with acceptance criteria) that's prioritized and assigned to a developer|
+|In Progress|Developer is in the process of implementing and unit testing|
+|Code Review|Implemented, unit tested, and code changes are being reviewed|
+|Merged	Code|Is merged and awaiting verification|
+|Closed|Verified to meet acceptance criteria|
