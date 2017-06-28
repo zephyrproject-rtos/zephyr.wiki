@@ -1,5 +1,8 @@
 _To see larger versions of the images below, right-click on them and open them in a separate browser tab or window._
 
+## Development Workflow, Issue Types, and Status Definitions
+For information on these see the Jira Usage Help page located here: https://wiki.zephyrproject.org/view/Jira_Usage_Help.
+
 ## Execution Monitoring
 See the Execution Dashboard for the current release (which is in development) here:  [Current Release Execution Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10803)
 
@@ -53,6 +56,3 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
-
-## Issue Types, State Definitions, and Development Workflow
-For information on these see the Jira Usage Help page located here: https://wiki.zephyrproject.org/view/Jira_Usage_Help.
