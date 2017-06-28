@@ -55,4 +55,4 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
 
 ## Issue Types, State Definitions, and Development Workflow
-For information on these go to: https://wiki.zephyrproject.org/view/Jira_Usage_Help.
+For information on these see the Jira Usage Help page located here: https://wiki.zephyrproject.org/view/Jira_Usage_Help.
