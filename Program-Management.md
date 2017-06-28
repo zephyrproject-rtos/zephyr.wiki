@@ -64,3 +64,29 @@ For more details about the project phases, milestones, etc. see [More Schedule D
 |Code Review|Implemented, unit tested, and code changes are being reviewed|
 |Merged	Code|Is merged and awaiting verification|
 |Closed|Verified to meet acceptance criteria|
+
+### Bugs
+|State|Definition/Meaning|
+|---|---|
+|New|A new bug that's not yet triaged|
+|To Do|Triaged, prioritized, and assigned to developer for fixing|
+|In Progress|Developer is in the process of determining root-cause and fixing|
+|Code Review|Fix determined and required code changes are being reviewed|
+|Merged|Fix is merged and awaiting verification|
+|Closed|Verified to be fixed|
+
+### Tasks
+|State|Definition/Meaning|
+|---|---|
+|New|In planning or in the queue to be planned later|
+|To Do|Prioritized and assigned to be completed|
+|In Progress|In the process of completing|
+|Closed|Completed|
+
+### Epics
+|State|Definition/Meaning|
+|---|---|
+|New|In planning or in the queue to be planned later|
+|To Do|Prioritized and assigned with stories, tasks, and/or bugs associated to it|
+|In Progress|In the process of implementing/fixing the stories, tasks, and/or bugs associated with it|
+|Closed|All associated stories, tasks, and/or bugs are completed|
