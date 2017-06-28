@@ -54,39 +54,5 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
 
-## State Definitions / Meanings
-### Stories
-|State|Definition/Meaning|
-|---|---|
-|New|In planning or in the queue to be planned later|
-|To Do|Properly formed story (with acceptance criteria) that's prioritized and assigned to a developer|
-|In Progress|Developer is in the process of implementing and unit testing|
-|Code Review|Implemented, unit tested, and code changes are being reviewed|
-|Merged	Code|Is merged and awaiting verification|
-|Closed|Verified to meet acceptance criteria|
-
-### Bugs
-|State|Definition/Meaning|
-|---|---|
-|New|A new bug that's not yet triaged|
-|To Do|Triaged, prioritized, and assigned to developer for fixing|
-|In Progress|Developer is in the process of determining root-cause and fixing|
-|Code Review|Fix determined and required code changes are being reviewed|
-|Merged|Fix is merged and awaiting verification|
-|Closed|Verified to be fixed|
-
-### Tasks
-|State|Definition/Meaning|
-|---|---|
-|New|In planning or in the queue to be planned later|
-|To Do|Prioritized and assigned to be completed|
-|In Progress|In the process of completing|
-|Closed|Completed|
-
-### Epics
-|State|Definition/Meaning|
-|---|---|
-|New|In planning or in the queue to be planned later|
-|To Do|Prioritized and assigned with stories, tasks, and/or bugs associated to it|
-|In Progress|In the process of implementing/fixing the stories, tasks, and/or bugs associated with it|
-|Closed|All associated stories, tasks, and/or bugs are completed|
+## Issue Types, State Definitions, and Development Workflow
+For information on these go to: https://wiki.zephyrproject.org/view/Jira_Usage_Help.
