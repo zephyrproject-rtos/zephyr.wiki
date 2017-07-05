@@ -43,7 +43,7 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 |P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
 |P1|12-Apr-17 (w15.3)||01-Jun-17 (22.4)||
 |M0|31-May-17 (w22.3)||15-Jun-17 (w24.4)||
-|M1|21-Jun-17 (w25.3)|05-Jul-17 (w27.3)|||
+|M1|21-Jun-17 (w25.3)|05-Jul-17 (w27.3)|05-Jul-17 (w27.3)||
 |M2|12-Jul-17 (w28.3)|12-Jul-17 (w28.3)|||
 |M3|02-Aug-17 (w31.3)|02-Aug-17 (w31.3)|||
 |M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
