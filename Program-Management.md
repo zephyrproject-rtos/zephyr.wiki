@@ -38,16 +38,16 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 
 1.9 Schedule
 
-|Milestone|Planned|Trend|Actual|Notes|
-|---|---|---|---|---|
-|P0|22-Mar-17 (w12.3)||31-Mar-17 (w13.5)||
-|P1|12-Apr-17 (w15.3)||01-Jun-17 (22.4)||
-|M0|31-May-17 (w22.3)||15-Jun-17 (w24.4)||
-|M1|21-Jun-17 (w25.3)|05-Jul-17 (w27.3)|05-Jul-17 (w27.3)||
-|M2|12-Jul-17 (w28.3)|19-Jul-17 (w29.3)||Trending one week later than planned per TSC's guidance|
-|M3|02-Aug-17 (w31.3)|09-Aug-17 (w32.3)||Trending one week later than planned per TSC's guidance|
-|M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
-|M5|30-Aug-17 (w35.3)|30-Aug-17 (w35.3)|||
+|Milestone|Original Plan|Re-Planned|Trend|Actual|Notes|
+|---|---|---|---|---|---|
+|P0|22-Mar-17 (w12.3)|||31-Mar-17 (w13.5)||
+|P1|12-Apr-17 (w15.3)|||01-Jun-17 (22.4)||
+|M0|31-May-17 (w22.3)|||15-Jun-17 (w24.4)||
+|M1|21-Jun-17 (w25.3)||05-Jul-17 (w27.3)|05-Jul-17 (w27.3)||
+|M2|12-Jul-17 (w28.3)|19-Jul-17 (w29.3)|19-Jul-17 (w29.3)||Trending one week later than planned per TSC's guidance|
+|M3|02-Aug-17 (w31.3)|09-Aug-17 (w32.3)|09-Aug-17 (w32.3)||Trending one week later than planned per TSC's guidance|
+|M4|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|23-Aug-17 (w34.3)|||
+|M5|30-Aug-17 (w35.3)|30-Aug-17 (w35.3)|30-Aug-17 (w35.3)|||
 
 ## Planned Milestone Dates for Future Releases
 |Version|P0|P1|M0|M1|M2|M3|M4|M5|
