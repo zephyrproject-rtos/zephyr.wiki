@@ -21,7 +21,7 @@ The Zephyr release model is loosely based on the Linux kernel model:
 ** If it is a go for release, gatekeeper lays a tag release vN at the same point
 * Development on new features continues in feature branches. Once features are ready, they are submitted to mainline during the merge window period.
 
-[[File:Flow.png|Development Model]]
+[[https://user-images.githubusercontent.com/11063618/29428115-e55edf34-8340-11e7-9207-b8b807b504f1.png|Flow]]
 
 == Merge Window ==
 
@@ -66,7 +66,7 @@ The following syntax should be used for releases and tags in Git.
 
 Long term support releases are designed to be supported for a longer than normal period and will be the basis for products and certification for various usages. Frequency and maintenance model of LTS released of Zephyr are still TBD.
 
-[[File:Lts.png|Development Model]]
+[[https://user-images.githubusercontent.com/11063618/29428109-dc2a2e8c-8340-11e7-8f2c-5ddaedc64cd0.png|Long Term Support]]
 
 An LTS release will be branched and maintained independently of the mainline tree. Changes and fixed flow in both directions, however, changes from master to LTS branch will be minimal to fixes that apply to both branches and for existing features only. All fixes for LTS that apply to the mainline tree are pushed to mainline as well.
 
@@ -107,7 +107,7 @@ Maintain such proposals in a document format (similar to the documentation forma
 # Send an RFC with the abstract to the mailing list with an abstract and the link to the detailed proposal
 # Approve/Reject/Defer based on feedback and comments
 
-[[File:Flow2.png|Development Model]]
+[[https://user-images.githubusercontent.com/11063618/29428114-e40024fe-8340-11e7-898b-f6e5060192c0.png|Flow2]]
 
 == Bug Reporting and Feature Tracking ==
 
@@ -121,7 +121,7 @@ The Zephyr project mailing lists are important tools used as the primary communi
 To keep the community involved and informed summaries of JIRA and Gerrit traffic are posted to the mailing list on daily basis.
 
 
-[[File:Flow3.png|Development Model]]
+[[https://user-images.githubusercontent.com/11063618/29428113-e206a614-8340-11e7-8154-877f1bcddb28.png|Flow3]]
 
 = Code Flow and Branches =
 
