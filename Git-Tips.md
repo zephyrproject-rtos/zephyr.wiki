@@ -9,7 +9,8 @@ and the Doxygen-generated API documentation can be found at:<br/>
 ## Display Zephyr release tag dates
 From within a cloned zephyr git repo on your host computer:
 ```
-$ git for-each-ref --sort=taggerdate --format '%(refname) %(taggerdate)' refs/tags | grep "zephyr-v"
+$ git for-each-ref --sort=taggerdate --format '%(refname) %(taggerdate)' refs/tags \
+  | grep "zephyr-v"
 refs/tags/zephyr-v1.0.0 Mon Feb 8 21:41:31 2016 -0500
 refs/tags/zephyr-v1.1.0 Sat Mar 5 07:47:21 2016 -0500
 refs/tags/zephyr-v1.2.0 Sat Apr 2 12:06:57 2016 -0400
