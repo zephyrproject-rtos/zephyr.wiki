@@ -1,8 +1,15 @@
+## See the html documentation build artifacts from a PR test run
+
+The Sphinx-generated documentation from a PR test run can be found at:<br/>
+   http://zephyr-logs.s3-website-us-east-1.amazonaws.com/pull-requests/zephyrproject-rtos/zephyr/{PULL_REQUEST}/doc/ 
+
+and the Doxygen-generated API documentation can be found at:<br/>
+   http://zephyr-logs.s3-website-us-east-1.amazonaws.com/pull-requests/zephyrproject-rtos/zephyr/{PULL_REQUEST}/api/
+
 ## Display Zephyr release tag dates
 From within a cloned zephyr git repo on your host computer:
 ```
-$ git for-each-ref --sort=taggerdate --format '%(refname) %(taggerdate)' refs/tags \
-     | grep "zephyr-v"
+$ git for-each-ref --sort=taggerdate --format '%(refname) %(taggerdate)' refs/tags | grep "zephyr-v"
 refs/tags/zephyr-v1.0.0 Mon Feb 8 21:41:31 2016 -0500
 refs/tags/zephyr-v1.1.0 Sat Mar 5 07:47:21 2016 -0500
 refs/tags/zephyr-v1.2.0 Sat Apr 2 12:06:57 2016 -0400
