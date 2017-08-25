@@ -7,16 +7,16 @@ Rotations last one month.
 
 ## Rotation List
 ### 2017
-* August:
+* August: Andy Gross
 * September:
 * October:
 * November:
-* December:
+* December: Andy Gross
 ### 2018
 * January:
 * February:
 * March:
-* April:
+* April: Andy Gross
 * May:
 * June:
 * July:
