@@ -1,9 +1,10 @@
 # Security Response Rotation
 Security response rotation assignees have responsibility for the following:
-* Monitoring zephyr-vulnerabilities list
+* Monitoring zephyr-vulnerabilities and psirt email list
+* Acquire/assign resources for identified vulnerabilities.
 * Resolve security related coverity issues
 
-Rotations last one month.
+Rotations last one calendar month.
 
 ## Rotation List
 ### 2017
