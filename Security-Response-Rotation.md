@@ -11,12 +11,12 @@ Rotations last one calendar month.
 * August: Andy Gross
 * September:
 * October: Leandro Pereira
-* November:
+* November: Ruud Derwig
 * December: Andy Gross
 ### 2018
 * January:
 * February: Leandro Pereira
-* March:
+* March: Ruud Derwig
 * April: Andy Gross
 * May:
 * June:
