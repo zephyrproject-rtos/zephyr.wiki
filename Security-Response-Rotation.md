@@ -9,7 +9,7 @@ Rotations last one calendar month.
 ## Rotation List
 ### 2017
 * August: Andy Gross
-* September:
+* September: Andy Gross
 * October: Leandro Pereira
 * November: Ruud Derwig
 * December: Andy Gross
