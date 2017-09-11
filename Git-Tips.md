@@ -23,3 +23,14 @@ refs/tags/zephyr-v1.6.1 Mon May 15 08:59:35 2017 -0400
 refs/tags/zephyr-v1.7.1 Mon May 15 09:00:23 2017 -0400
 refs/tags/zephyr-v1.8.0 Thu Jun 15 22:47:33 2017 -0400
 ```
+
+## Checking out a PR's commits locally
+If you want to checkout the patches for a PR (or more specifically for a commit of a PR) you create branch in your working repo and pull the developer's branch::
+
+    $ git pull https://github.com/USER/PROJECT_REPO  BRANCH_NAME
+
+Since folks tend to create a branch in their working repo specific to a PR (and that branch is listed in the PR to the project’s master branch), you can do, for example::
+
+    $ git checkout -b test-docs
+    $ git pull https://github.com/jukkar/zephyr zep-2308-net-api-doc-missing
+
