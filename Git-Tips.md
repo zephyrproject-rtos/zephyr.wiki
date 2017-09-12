@@ -1,4 +1,5 @@
 ## See HTML documentation build artifacts from a PR test run
+_(This feature has been temporarily disabled)_
 
 The Sphinx-generated documentation from a PR test run can be found at:<br/>
    http://zephyr-logs.s3-website-us-east-1.amazonaws.com/pull-requests/zephyrproject-rtos/zephyr/{PULL_REQUEST}/doc/ 
