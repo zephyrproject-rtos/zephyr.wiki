@@ -31,6 +31,9 @@ The following sensors are currently supported:
 | [http://www.st.com/content/st_com/en/products/mems-and-sensors/humidity-sensors/hts221.html HTS221]
 | Humidity and Temperature
 |-
+| [http://www.st.com/en/mems-and-sensors/lps22hb.html LPS22HB]
+| Pressure and Temperature
+|-
 | [http://www.st.com/en/mems-and-sensors/lps25hb.html LPS25HB]
 | Pressure and Temperature
 |-
