@@ -13,7 +13,7 @@ This shows how the phases and milestones of one release overlap with those of th
 
 |Milestone|Also Called|Definition|
 |---|---|---|
-|P0|Planning Kickoff|<ul><li>Start Entering Epics, Stories, Tasks|
+|P0|Planning Kickoff|<ul><li>Reminder Email Sent to Kickoff Planning<li>Start Entering Epics, Stories, Tasks|
 |P1||<ul><li>TSC Agrees on Major Features / Epics and Schedule|
 |M0|Merge Window Open|<ul><li>All Stories & Tasks Prioritized, Sized, and Assigned<li>All Stories Are Associated with Appropriate Epics<li>All Major Feature Stories Are Labeled Accordingly<li>Merge Window Is Opened|
 |M1|M1 Checkpoint|<ul><li>Checkpoint for P1s and P2s|
