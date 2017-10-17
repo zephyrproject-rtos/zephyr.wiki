@@ -1,13 +1,5 @@
 _To see larger versions of the images below, right-click on them and open them in a separate browser tab or window._
 
-## Development Workflow, Issue Types, and Status Definitions
-For information on these see the Jira Usage Help page located here: https://wiki.zephyrproject.org/view/Jira_Usage_Help.
-
-## Execution Monitoring
-See the Execution Dashboard for the current release (which is in development) here:  [Current Release Execution Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10803)
-
-See the Bug Lists for the current release (which is in development) here:  [Current Release Bug Lists Dashboard](https://jira.zephyrproject.org/secure/Dashboard.jspa?selectPageId=10807)
-
 ## Zephyr Project Feature Road Map
 [Feature Road Map](https://www.zephyrproject.org/about/roadmap_features)
 ## Schedule
