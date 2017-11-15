@@ -26,12 +26,15 @@ refs/tags/zephyr-v1.8.0 Thu Jun 15 22:47:33 2017 -0400
 ```
 
 ## Checking out a PR's commits locally
-If you want to checkout the patches for a PR (or more specifically for a commit of a PR) you create branch in your working repo and pull the developer's branch::
+If you want to checkout the patches for a PR (or more specifically for a commit of a PR) you fetch the developer's working repo branch, something like this:
 
-    $ git pull https://github.com/USER/PROJECT_REPO  BRANCH_NAME
+    $ git fetch https://github.com/jukkar/zephyr zep-2308-net-api-doc-missing
+    $ git checkout -b zep-2308-net-api-doc-missing FETCH_HEAD
 
-Since folks tend to create a branch in their working repo specific to a PR (and that branch is listed in the PR to the project’s master branch), you can do, for example::
+And when done, and you want to put things back the way they were use:
 
-    $ git checkout -b test-docs
-    $ git pull https://github.com/jukkar/zephyr zep-2308-net-api-doc-missing
+    $ git checkout -f master
 
+or if all else fails:
+
+    $ git reset --hard origin/master
