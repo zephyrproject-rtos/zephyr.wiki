@@ -1,6 +1,6 @@
 **[Wiki Home](Home)**
 
-- [[Program Management]]
+- [[Zephyr Committee and Working Group Meetings]]
 - [[Contribution Guide]]
 - [[Naming Conventions]]
 - [[Continuous Integration]]
