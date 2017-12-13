@@ -11,4 +11,8 @@ The TSC serves as the highest technical decision body for the project, with memb
 
 ## Security Committee
 
-## Marketing Working Group
+* Chairperson: Andy Gross (Linaro)
+
+## Marketing Working Group (MWG)
+
+* Chairperson: Sara Sarmiento (Intel)
