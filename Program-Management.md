@@ -35,4 +35,4 @@ _Notation: wXX.Y - where X is the week number of the year (with weeks starting o
 |1.14|20-Jun-18 (w25.3)|11-Jul-18 (w28.3)|29-Aug-18 (w35.3)|19-Sep-18 (w38.3)|10-Oct-18 (w41.3)|31-Oct-18 (w44.3)|21-Nov-18 (w47.3)|28-Nov-18 (w48.3)|
 
 ## Schedule Details
-For more details about the project phases, milestones, etc. see [More Schedule Details](https://docs.google.com/presentation/d/1zMSfkqoHj1-927afvlpSNnM6w1-4lcqVj4U_lkX7MTI/edit#slide=id.g1aa05899f5_1_0)
+For more details about the project phases, milestones, etc. see [More Schedule Details](https://github.com/zephyrproject-rtos/zephyr/files/1561049/More.Schedule.Details.pdf)
