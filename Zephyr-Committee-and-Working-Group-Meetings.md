@@ -3,7 +3,7 @@ As described in the [Zephyr Governing Bodies](https://www.zephyrproject.org/abou
 ## Technical Steering Committee (TSC)
 The TSC serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.
 
-* Meets every Wednesday, 8AM-9AM (PST), *no meeting Dec 27, 2017, and Jan 3, 2018*
+* Meets every Wednesday, 8AM-9AM (PST)
 * Chairperson: Anas Nashif (Intel)
 * Online conference link:  https://www.uberconference.com/zephyrproject
 * Online conference phone: +1 888-593-2577  or  +1 971-319-4997
