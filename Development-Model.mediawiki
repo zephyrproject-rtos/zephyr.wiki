@@ -13,7 +13,7 @@ The Zephyr release model is loosely based on the Linux kernel model:
 * Release tagging procedure: 
 ** linear mode on master, 
 ** release branches for stabilization
-* Each release period will consist of a merge window period followed by one or more release candidates on which only stabilisation changes, bug fixes and documentation can be merged in.
+* Each release period will consist of a merge window period followed by one or more release candidates on which only stabilization changes, bug fixes, and documentation can be merged in.
 ** Merge window mode: all changes are accepted (subject to the different SMEs ACK)
 ** When the merge window is closed, gatekeeper lays a vN-rc1 tag and we enter the release candidate phase
 ** CI sees the tag, builds and runs tests; QA analyses the report from the build and test run and gives an ACK/NAK to the build
@@ -27,13 +27,13 @@ The Zephyr release model is loosely based on the Linux kernel model:
 
 A relatively straightforward discipline is followed with regard to the merging of patches for each release.  At the beginning of each development cycle, the "merge window" is said to be open.  At that time, code which is deemed to be sufficiently stable (and which is accepted by the development community) is merged into the mainline tree.  The bulk of changes for a new development cycle (and all of the major changes) will be merged during this time.
 
-The merge window lasts for approximately two months.  At the end of this time, the gatekeeper will declare that the window is closed and release the first of the "rc".  For the code base release which is destined to be 0.4.0, for example, the release which happens at the end of the merge window will be called 0.4.0-rc1.  The -rc1 release is the signal that the time to merge new features has passed, and that the time to stabilise the next release of the code base has begun. 
+The merge window lasts for approximately two months.  At the end of this time, the gatekeeper will declare that the window is closed and release the first of the "rc".  For the codebase release which is destined to be 0.4.0, for example, the release which happens at the end of the merge window will be called 0.4.0-rc1.  The -rc1 release is the signal that the time to merge new features has passed, and that the time to stabilize the next release of the code base has begun. 
 
 Over the next weeks, only patches which fix problems should be submitted to the mainline.  On occasion, a more significant change will be allowed, but such occasions are rare; developers who try to merge new features outside of the merge window tend to get an unfriendly reception. As a general rule, if you miss the merge window for a given feature, the best thing to do is to wait for the next development cycle.  (An occasional exception is made for drivers for previously unsupported hardware; if they touch no in-tree code, they cannot cause regressions and should be safe to add at any time).
 
 As fixes make their way into the mainline, the patch rate will slow over time.  The mainline gatekeeper releases new -rc drops once or twice a week; a normal series will get up to somewhere between -rc4 and -rc6 before the code base is considered to be sufficiently stable and the final 0.4.x release is made.
 
-At that point the whole process starts over again.
+At that point, the whole process starts over again.
 
 
 [[https://cloud.githubusercontent.com/assets/180017/26566703/55380d24-44c3-11e7-9f5f-2058e8274f89.png]]
@@ -60,27 +60,27 @@ The following syntax should be used for releases and tags in Git.
 * Tagging:
 ** v[Major].[Minor].[Patch Level]-rc[RC Number]
 ** v[Major].[Minor].[Patch Level]
-** v[Major].[Minor].99 - A tag applied to master branch to signify that work on v[Major].[Minor+1] hs started. For example, v1.7.99 will be tagged at the start of v1.8 process. The tag corresponds to VERSION_MAJOR/VERSION_MINOR/PATCHLEVEL macros as defined for a work-in-progress master version. Presence of this tag allows to receive sensible output for "git describe" on master, as often used for automated builds and CI tools.
+** v[Major].[Minor].99 - A tag applied to master branch to signify that work on v[Major].[Minor+1] hs started. For example, v1.7.99 will be tagged at the start of v1.8 process. The tag corresponds to VERSION_MAJOR/VERSION_MINOR/PATCHLEVEL macros as defined for a work-in-progress master version. Presence of this tag allows generation of sensible output for "git describe" on master, as typically used for automated builds and CI tools.
 
 == Long Term Support (LTS) ==
 
-Long term support releases are designed to be supported for a longer than normal period and will be the basis for products and certification for various usages. Frequency and maintenance model of LTS released of Zephyr are still TBD.
+Long-term support releases are designed to be supported for a longer than normal period and will be the basis for products and certification for various usages. Frequency and maintenance model of LTS releases of Zephyr Project are still TBD.
 
 [[https://user-images.githubusercontent.com/11063618/29428109-dc2a2e8c-8340-11e7-8f2c-5ddaedc64cd0.png|Long Term Support]]
 
-An LTS release will be branched and maintained independently of the mainline tree. Changes and fixed flow in both directions, however, changes from master to LTS branch will be minimal to fixes that apply to both branches and for existing features only. All fixes for LTS that apply to the mainline tree are pushed to mainline as well.
+An LTS release will be branched and maintained independently of the mainline tree. Changes and fixed flow in both directions, however, changes from master to LTS branch will be limited to fixes that apply to both branches and for existing features only. All fixes for LTS that apply to the mainline tree are pushed to mainline as well.
 
 = Development Environment and Tools =
 == Code Review ==
 
-Gerrit is intended to provide a framework for reviewing every commit before it is accepted into the code base. Changes are uploaded to Gerrit but don’t actually become a part of the project until they’ve been reviewed and accepted. Gerrit is used to support the standard open source practice of submitting patches which are then reviewed by the project members before being applied to the code base.
-The Zephyr project uses Gerrit for code reviews, and GIT tree management. When submitting a change or an enhancement to any Zephyr component developer should use Gerrit. 
+GitHub is intended to provide a framework for reviewing every commit before it is accepted into the code base. Changes, in the form of Pull Requests (PR) are uploaded to GitHub but don’t actually become a part of the project until they’ve been reviewed and accepted. GitHub is used to support the standard open source practice of submitting patches, which are then reviewed by the project members before being applied to the code base.
+The Zephyr project uses GitHub for code reviews and GIT tree management. When submitting a change or an enhancement to any Zephyr component developer should use GitHub. GitHub automatically assigns a responsible reviewer on a component basis, as defined in the CODEOWNERS file stored with the code tree in the Zephyr project repo. A restricted set of release managers are allowed to merge a PR into the master branch once reviews are complete.
 
 == Continuous Integration ==
 
-All changes submitted to Gerrit are subject to sanity tests that are run on emulated platforms and architectures to identify breakage and regressions that can be immediately identified and additionally performs build tests of a representative number of boards and platforms (subject to hardware availability in the CI infrastructure). 
-Any failures found during the CI test run will result in a negative review. Developers are expected to fix issues and rework their patches and submit again.
-Any code pushed directly to the GIT trees will not go through this integration testing and might cause regressions. Pushing code directly to Gerrit is currently is disabled for all users and maintainers.
+All changes submitted to GitHub are subject to sanity tests that are run on emulated platforms and architectures to identify breakage and regressions that can be immediately identified.  Sanity testing additionally performs build tests of a representative number of boards and platforms (subject to hardware availability in the CI infrastructure). Documentation changes are also verified through review and build testing to verify doc generation will be successful.
+Any failures found during the CI test run will result in a negative review. Developers are expected to fix issues and rework their patches and submit again.  
+
 The CI infrastructure currently runs the following tests:
 
 # Run '''checkpatch''' for code style issues (can vote -1 on errors)
@@ -100,28 +100,28 @@ Feature or enhancement proposals for Zephyr are used to propose a new design or 
 
 === Procedures ===
 
-Maintain such proposals in a document format (similar to the documentation format used in the kernel source tree, using restructured Text) in a Git repository managed using Gerrit. The review and approval process of Gerrit could be used for approving such proposals as well, so there will be no need for a dedicated tool. 
+Maintain such proposals in a document format (similar to the documentation format used in the kernel source tree, using restructured Text) in a GitHub repository. The review and approval process of GitHub could be used for approving such proposals as well, so there will be no need for a dedicated tool. 
 
 === Process ===
-# Open an Improvement JIRA ticket with an abstract and the proposal itself
+# Open an Improvement GitHub Issue with an abstract and the proposal itself
 # Send an RFC with the abstract to the mailing list with an abstract and the link to the detailed proposal
 # Approve/Reject/Defer based on feedback and comments
 
-[[https://user-images.githubusercontent.com/11063618/29428114-e40024fe-8340-11e7-898b-f6e5060192c0.png|Flow2]]
+[[https://user-images.githubusercontent.com/11063618/35293433-823ee33a-0028-11e8-898c-6ea5a9e03cc9.png|Flow2]]
 
 == Bug Reporting and Feature Tracking ==
 
-To maintain traceability and relation between proposals, changes, features and issues we have established a system that allows cross-referencing a commit with a JIRA entry and vice versa. Any changes that originate from a tracked feature or issue should contain a reference to the feature.
+To maintain traceability and relation between proposals, changes, features, and issues, cross-referencing a commit with a GitHub Issue and vice versa should be done. Any changes that originate from a tracked feature or issue should contain a reference to the feature by mentioning the corresponding Issue or PR id.
 
 At any time it should be possible to establish the origin of a change and the reason behind it by following the references in the code.
 
 == Communication and Collaboration ==
 
-The Zephyr project mailing lists are important tools used as the primary communication tool by project member, contributors, and the community. The mailing list is open for topics related to the project and should be used for collaboration among team members working on the same feature or subsystem or for discussion project direction and daily development of the code base. In general, bug reports and issues should be entered and tracked in the bug tracking system (JIRA) and not broadcasted to the mailing list, the same applies to code reviews. Code should be submitted to Gerrit and using the appropriate tools. 
-To keep the community involved and informed summaries of JIRA and Gerrit traffic are posted to the mailing list on daily basis.
+The Zephyr project mailing lists are important tools used as the primary communication tool by project member, contributors, and the community. The mailing list is open for topics related to the project and should be used for collaboration among team members working on the same feature or subsystem or for discussion project direction and daily development of the code base. In general, bug reports and issues should be entered and tracked in the bug tracking system (GitHub Issues) and not broadcasted to the mailing list, the same applies to code reviews. Code should be submitted to GitHub using the appropriate tools. 
+To keep the community involved and informed summaries of GitHub Issues and PR traffic are posted to the mailing list on daily basis.
 
 
-[[https://user-images.githubusercontent.com/11063618/29428113-e206a614-8340-11e7-8154-877f1bcddb28.png|Flow3]]
+[[https://user-images.githubusercontent.com/11063618/35293746-81eea4c8-0029-11e8-9b09-c2e50ba98643.pnga|Flow3]]
 
 = Code Flow and Branches =
 
@@ -137,11 +137,11 @@ For example, a change to the networking should be submitted to the networking br
 == Roles and Responsibilities ==
 
 Development branch owners have the following responsibilities:
-# Use the infrastructure and tools provided by the project (Gerrit, Git)
+# Use the infrastructure and tools provided by the project (GitHub, Git)
 # Review changes coming from team members and request review from branch owners when submitting changes.
 # Keep the branch in sync with upstream and update on regular basis.
 # Push changes frequently to upstream using the following methods:
-## Gerrit changes: for example, when reviews have not been done in local branch (one-man branch). 
+## GitHub changes: for example, when reviews have not been done in local branch (one-man branch). 
 ## Merge requests: When a set of changes has been done in a local branch and has been reviewed and tested in a feature branch.
 
 == Subsystems and Domains == 
@@ -152,15 +152,15 @@ The following main subsystems have been identified. Further breakdown or additio
 
 Subsystem maintainers have privileges to rebase their branch and perform
 push --force operations, i.e. the ability to edit & overwrite the commit
-history. This is a powerful tool, and should therefore be used
+history. This is a powerful tool, and must be used
 responsibly. The only situation where using push --force is allowed is
 when rebasing against the master branch (including fixing up of any
 conflicts related to the rebase). All normal patches must follow the
-gerrit review process so that they are auditable.
+GitHub review process so that they are auditable.
 
 Force push access also comes with a potential race condition if there
 are multiple people with merge access to the subsystem branch: If one
-maintainer is doing gerrit reviews and merging patches while another one
+maintainer is doing GitHub reviews and merging patches while another one
 is doing a rebase and push --force, there is a risk of patches being
 lost. Because of this, a maintainer doing rebase/force push must
 communicate with other maintainers so they know to stay clear from the
@@ -169,7 +169,7 @@ communicate with other maintainers so they know to stay clear from the
 Maintainers should rebase to master frequently, especially when there
 are important fixes in master. It is also good practice to perform a
 rebase as soon as a subsystem -> master merge has happened, so that
-commit IDs in both branches are in sync. The process of rebasing to
+commits in both branches are in sync. The process of rebasing to
 master is roughly as follows:
 
 Make sure local tree is in sync with upstream (assumed to be 'origin'):
