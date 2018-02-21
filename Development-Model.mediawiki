@@ -121,7 +121,7 @@ The Zephyr project mailing lists are important tools used as the primary communi
 To keep the community involved and informed summaries of GitHub Issues and PR traffic are posted to the mailing list on daily basis.
 
 
-[[https://user-images.githubusercontent.com/11063618/35293746-81eea4c8-0029-11e8-9b09-c2e50ba98643.pnga|Flow3]]
+[[https://user-images.githubusercontent.com/11063618/35293746-81eea4c8-0029-11e8-9b09-c2e50ba98643.png|Flow3]]
 
 = Code Flow and Branches =
 
