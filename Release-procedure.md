@@ -11,6 +11,8 @@ The description of the different Milestones leading to a release can be found in
 
 # Tagging
 
+*Note*: This section uses tagging 1.11.0-rc1 as an example, replace with the appropriate version.
+
 Every time a release candidate (or the final release) needs to be tagged, the following steps need to be followed:
 
 1. Update the `VERSION` file in the root of the Git repository. If it's a release candidate, use `EXTRAVERSION`:
@@ -32,3 +34,6 @@ $ git push upstream v1.11.0-rc1
 ```
 $ git shortlog v1.10.0..v.1.11.0-rc1
 ```
+5. Find the new tag at the top of the [releases](https://github.com/zephyrproject-rtos/zephyr/releases) page, edit the release with the "Edit" button and change 2 things: 
+* Name it `Zephyr 1.11.0-rc1`
+* Copy the shortlog into the release notes box (don't forget to quote it properly so it shows as unformatted text in Markdown)
