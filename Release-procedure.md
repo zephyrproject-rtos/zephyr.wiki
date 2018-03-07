@@ -35,5 +35,8 @@ $ git push upstream v1.11.0-rc1
 $ git shortlog v1.10.0..v.1.11.0-rc1
 ```
 5. Find the new tag at the top of the [releases](https://github.com/zephyrproject-rtos/zephyr/releases) page, edit the release with the "Edit" button and change 2 things: 
-* Name it `Zephyr 1.11.0-rc1`
-* Copy the shortlog into the release notes box (don't forget to quote it properly so it shows as unformatted text in Markdown)
+..* Name it `Zephyr 1.11.0-rc1`
+..* Copy the shortlog into the release notes box (don't forget to quote it properly so it shows as unformatted text in Markdown)
+..* Check the "This is a pre-release" checkbox if you are tagging a release candidate
+
+6. Send an email to the mailing list with a link to the [release](https://github.com/zephyrproject-rtos/zephyr/releases/tag/v1.11.0-rc1)
