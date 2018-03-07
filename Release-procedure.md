@@ -27,7 +27,7 @@ EXTRAVERSION = rc1
 ```
 $ git tag -a v1.11.0-rc1
 <Use "Zephyr 1.11.0-rc1" as the tag annotation>
-$ git push upstream v1.11.0-rc1
+$ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0-rc1
 ```
 4. Create a shortlog of changes between the previous release:
 
