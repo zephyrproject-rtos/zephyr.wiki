@@ -23,12 +23,12 @@ EXTRAVERSION = rc1
 3. Tag and push the version, using annotated tags:
 
 ```
-git tag -a v1.11.0-rc1
+$ git tag -a v1.11.0-rc1
 <Use "Zephyr 1.11.0-rc1" as the tag annotation>
-git push upstream v1.11.0-rc1
+$ git push upstream v1.11.0-rc1
 ```
 4. Create a shortlog of changes between the previous release:
 
 ```
-git shortlog v1.10.0..v.1.11.0-rc1
+$ git shortlog v1.10.0..v.1.11.0-rc1
 ```
