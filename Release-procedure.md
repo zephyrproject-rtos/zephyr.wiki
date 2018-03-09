@@ -63,3 +63,5 @@ $ git shortlog v1.10.0..v.1.11.0-rc1
 
 The release notes for a final release contain the list of GitHub issues that have been closed during the development process of that release.
 
+In order to obtain the list of issues closed during the release development cycle you can do the following:
+
