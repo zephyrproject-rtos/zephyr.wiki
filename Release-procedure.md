@@ -74,4 +74,4 @@ Tagger: Kumar Gala <kumar.gala@linaro.org>
 Date:   Fri Dec 8 14:26:35 2017 -0600
 ```
 
-2. Find a way to list all the issues that have been closed between that date and the day of the release. In the case of 1.11.0, this was: 2018-03-09 - 2017-12-08 = 91 days. A simple Smart Query on [Ship](https://www.realartists.com/) yields the full list of issues closed during that time.
+2. Find a way to list all the issues that have been closed between that date and the day of the release. In the case of 1.11.0, this was: 2018-03-09 - 2017-12-08 = 91 days. A simple Smart Query on [Ship](https://www.realartists.com/) yields the full list of issues closed during that time. We do this instead of using the Milestone because sometimes issues are opened and closed without a Milestone being set.
