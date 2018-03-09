@@ -28,12 +28,19 @@ EXTRAVERSION = rc1
 
 3. Tag and push the version, using annotated tags:
 
+If it's a release candidate:
 ```
 $ git tag -a v1.11.0-rc1
 <Use "Zephyr 1.11.0-rc1" as the tag annotation>
 $ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0-rc1
 ```
-4. Create a shortlog of changes between the previous release:
+If it's a release:
+```
+$ git tag -a zephyr-v1.11.0
+<Use "Zephyr 1.11.0" as the tag annotation>
+$ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0
+```
+4. If it's a release candidate, create a shortlog of changes between the previous release:
 
 ```
 $ git shortlog v1.10.0..v.1.11.0-rc1
@@ -45,3 +52,8 @@ $ git shortlog v1.10.0..v.1.11.0-rc1
   * Check the "This is a pre-release" checkbox if you are tagging a release candidate
 
 6. Send an email to the mailing lists (**zephyr-announce** and **zephyr-devel**) with a link to the [release](https://github.com/zephyrproject-rtos/zephyr/releases/tag/v1.11.0-rc1)
+
+# Listing all closed GitHub issues
+
+The release notes for a final release contain the list of GitHub issues that have been closed during the development process of that release.
+
