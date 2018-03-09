@@ -28,18 +28,18 @@ EXTRAVERSION = rc1
 
 3. Tag and push the version, using annotated tags:
 
-If it's a release candidate:
-```
-$ git tag -a v1.11.0-rc1
-<Use "Zephyr 1.11.0-rc1" as the tag annotation>
-$ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0-rc1
-```
-If it's a release:
-```
-$ git tag -a zephyr-v1.11.0
-<Use "Zephyr 1.11.0" as the tag annotation>
-$ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0
-```
+  * If it's a release candidate:
+    ```
+    $ git tag -a v1.11.0-rc1
+    <Use "Zephyr 1.11.0-rc1" as the tag annotation>
+    $ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0-rc1
+    ```
+  * If it's a release:
+    ```
+    $ git tag -a zephyr-v1.11.0
+    <Use "Zephyr 1.11.0" as the tag annotation>
+    $ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0
+    ```
 4. If it's a release candidate, create a shortlog of changes between the previous release:
 
 ```
