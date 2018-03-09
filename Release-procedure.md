@@ -9,6 +9,10 @@ The description of the different Milestones leading to a release can be found in
 * [Milestone definitions](https://github.com/zephyrproject-rtos/zephyr/wiki/Program-Management#milestone-definitions)
 * [Planned Milestones](https://github.com/zephyrproject-rtos/zephyr/wiki/Program-Management#planned-milestone-dates)
 
+# Release Checklist
+
+Each release has a GitHub issue associated with it that contains the full checklist. After a release is complete, a checklist for the next release is created. [This](https://github.com/zephyrproject-rtos/zephyr/issues/5327) is the checklist for v1.11.0.
+
 # Tagging
 
 *Note*: This section uses tagging 1.11.0-rc1 as an example, replace with the appropriate version.
