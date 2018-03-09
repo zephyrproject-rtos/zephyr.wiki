@@ -65,3 +65,12 @@ The release notes for a final release contain the list of GitHub issues that hav
 
 In order to obtain the list of issues closed during the release development cycle you can do the following:
 
+1. Look for the last release before the current one and find the day it was tagged:
+
+```
+$ git show zephyr-v1.10.0
+tag zephyr-v1.10.0
+Tagger: Kumar Gala <kumar.gala@linaro.org>
+Date:   Fri Dec 8 14:26:35 2017 -0600
+```
+
