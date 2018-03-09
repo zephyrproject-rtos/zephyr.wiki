@@ -47,9 +47,15 @@ $ git shortlog v1.10.0..v.1.11.0-rc1
 ```
 5. Find the new tag at the top of the [releases](https://github.com/zephyrproject-rtos/zephyr/releases) page, edit the release with the "Edit" button and then do the following:
 
-  * Name it `Zephyr 1.11.0-rc1`
-  * Copy the shortlog into the release notes box (don't forget to quote it properly so it shows as unformatted text in Markdown)
-  * Check the "This is a pre-release" checkbox if you are tagging a release candidate
+  * If it's a release candidate:
+    * Name it `Zephyr 1.11.0-rc1`
+    * Copy the shortlog into the release notes textbox (don't forget to quote it properly so it shows as unformatted text in Markdown)
+    * Check the "This is a pre-release" checkbox
+
+  * If it's a release:
+    * Name it `Zephyr 1.11.0`
+    * Copy the full content of `docs/release-notes-1.11.rst` into the the release notes textbox
+    * Copy the full list of GitHub issues closed with this release into the release notes textbox (see below on how to generate this list)
 
 6. Send an email to the mailing lists (**zephyr-announce** and **zephyr-devel**) with a link to the [release](https://github.com/zephyrproject-rtos/zephyr/releases/tag/v1.11.0-rc1)
 
