@@ -36,6 +36,10 @@ EXTRAVERSION = rc1
     ```
   * If it's a release:
     ```
+    $ git tag -a v1.11.0
+    <Use "Zephyr 1.11.0" as the tag annotation>
+    $ git push git@github.com:zephyrproject-rtos/zephyr.git v1.11.0
+
     $ git tag -a zephyr-v1.11.0
     <Use "Zephyr 1.11.0" as the tag annotation>
     $ git push git@github.com:zephyrproject-rtos/zephyr.git zephyr-v1.11.0
