@@ -19,8 +19,8 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 * Chairperson: Anas Nashif (Intel)
 * Online conference link:   https://zoom.us/j/177647878
 * Online conference phone (Meeting ID: 177 647 878):
-  - US: +1 646 558 8656 or +1 669 900 6833 or +1 855 880 1246 (Toll Free)
-  - +1 877 369 0926 (Toll Free)
+  - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
+  - +1 855 880 1246 (Toll Free)
 
 ## Security Committee
 
