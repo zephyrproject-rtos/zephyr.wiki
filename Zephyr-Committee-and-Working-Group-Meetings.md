@@ -9,7 +9,6 @@ The TSC serves as the highest technical decision body for the project, with memb
 * Online conference phone (Meeting ID: 181 633 371):
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
   - +1 855 880 1246 (Toll Free)
-
 * Meeting notes are posted to the [TSC Mailing List](https://lists.zephyrproject.org/mailman/listinfo/zephyr-tsc) - you can read the archive or subscribe.
 
 ## Zephyr API discussion
@@ -21,7 +20,6 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 * Online conference phone (Meeting ID: 177 647 878):
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
   - +1 855 880 1246 (Toll Free)
-
 * Meeting notes are posted in an online document.
 
 ## Security Committee
