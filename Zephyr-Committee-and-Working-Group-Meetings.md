@@ -12,6 +12,16 @@ The TSC serves as the highest technical decision body for the project, with memb
 
 * Meeting notes are posted to the [TSC Mailing List](https://lists.zephyrproject.org/mailman/listinfo/zephyr-tsc) - you can read the archive or subscribe.
 
+## Zephyr API discussion
+The weekly Zephyr API call serves as a discussion forum for stabilization and refining of Zephyr public APIs. Currently focusing in driver APIs but not limited to them.
+
+* Meets every Tuesday, 9AM-10AM (PST)
+* Chairperson: Anas Nashif (Intel)
+* Online conference link:   https://zoom.us/j/177647878
+* Online conference phone (Meeting ID: 177 647 878):
+  - US: +1 646 558 8656 or +1 669 900 6833 or +1 855 880 1246 (Toll Free)
+  - +1 877 369 0926 (Toll Free)
+
 ## Security Committee
 
 * Chairperson: Andy Gross (Linaro)
