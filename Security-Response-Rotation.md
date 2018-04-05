@@ -19,7 +19,7 @@ Rotations last one calendar month.
 * March: Ruud Derwig
 * April: Andy Gross
 * May:
-* June:
+* June: Nicu
 * July:
 * August:
 
