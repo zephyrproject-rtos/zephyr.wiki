@@ -20,7 +20,7 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 * Online conference phone (Meeting ID: 177 647 878):
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
   - +1 855 880 1246 (Toll Free)
-* Meeting notes are posted in an online document.
+* Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 
 ## Security Committee
 
