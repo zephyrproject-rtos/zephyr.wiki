@@ -23,6 +23,18 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 * The driver API rework has an [umbrella issue](https://github.com/zephyrproject-rtos/zephyr/issues/5697)
 
+## Networking Forum
+The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
+
+* When: Monthly from 8AM-9AM (PST)
+* Next meeting: 3rd May
+* Chairperson: Andrei Laperie (Intel)
+* Online conference link:   https://zoom.us/j/720590301
+* Online conference phone (Meeting ID: 177 647 878):
+  - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
+  - +1 855 880 1246 (Toll Free)
+
+
 ## Security Committee
 
 * Chairperson: Andy Gross (Linaro)
