@@ -18,7 +18,7 @@ Rotations last one calendar month.
 * February: Leandro Pereira
 * March: Ruud Derwig
 * April: Andy Gross
-* May:
+* May: Andy Gross
 * June: Nicu
 * July:
 * August:
