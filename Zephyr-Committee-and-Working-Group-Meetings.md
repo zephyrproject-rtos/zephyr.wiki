@@ -26,7 +26,7 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 ## Networking Forum
 The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
 
-* When: Monthly from 8AM-9AM (PST)
+* When: Monthly from 9AM-10AM (PST)
 * Next meeting: 3rd May
 * Chairperson: Andrei Laperie (Intel)
 * Online conference link:   https://zoom.us/j/720590301
