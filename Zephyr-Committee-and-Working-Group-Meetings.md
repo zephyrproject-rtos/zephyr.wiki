@@ -3,7 +3,7 @@ As described in the [Zephyr Governing Bodies](https://www.zephyrproject.org/abou
 ## Technical Steering Committee (TSC)
 The TSC serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.
 
-* Meets every Wednesday, 8AM-9AM (PST)
+* Meets every Wednesday, 8AM-9AM (PDT)
 * Chairperson: Anas Nashif (Intel)
 * Online conference link:   https://zoom.us/j/181633371
 * Online conference phone (Meeting ID: 181 633 371):
@@ -14,7 +14,7 @@ The TSC serves as the highest technical decision body for the project, with memb
 ## Zephyr API discussion
 The weekly Zephyr API call serves as a discussion forum for stabilization and refining of Zephyr public APIs. Currently focusing in driver APIs but not limited to them.
 
-* Meets every Tuesday, 9AM-10AM (PST)
+* Meets every Tuesday, 9AM-10AM (PDT)
 * Chairperson: Anas Nashif (Intel)
 * Online conference link:   https://zoom.us/j/177647878
 * Online conference phone (Meeting ID: 177 647 878):
