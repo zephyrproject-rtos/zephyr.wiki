@@ -20,7 +20,7 @@ Rotations last one calendar month.
 * April: Andy Gross
 * May: Andy Gross
 * June: Nicu
-* July:
+* July: Leandro Pereira
 * August:
 
 
