@@ -42,5 +42,5 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 
 ## Marketing Working Group (MWG)
 
-* Chairperson: Sara Sarmiento (Intel)
+* Chairperson: Ebba Simpson (Linaro)
 * Meetings are closed to working group members
