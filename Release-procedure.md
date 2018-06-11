@@ -26,7 +26,9 @@ EXTRAVERSION = rc1
 ```
 2. Commit the update to the `VERSION` file, use `release:` as a commit tag.
 
-3. Tag and push the version, using annotated tags:
+3. Check that CI has completed successfully before tagging.
+
+4. Tag and push the version, using annotated tags:
 
   * If it's a release candidate:
     ```
@@ -44,7 +46,7 @@ EXTRAVERSION = rc1
     <Use "Zephyr 1.11.0" as the tag annotation>
     $ git push git@github.com:zephyrproject-rtos/zephyr.git zephyr-v1.11.0
     ```
-4. If it's a release candidate, create a shortlog of changes between the previous release:
+5. If it's a release candidate, create a shortlog of changes between the previous release:
 
 ```
 $ git shortlog v1.10.0..v.1.11.0-rc1
