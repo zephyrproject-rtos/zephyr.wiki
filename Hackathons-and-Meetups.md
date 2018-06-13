@@ -8,7 +8,9 @@ Time: 09:00 - 17:00 <br>
 Location: [Edinburgh International Conference Centre](https://events.linuxfoundation.org/events/elc-openiot-europe-2018/attend/venue-travel/), Edinburgh, UK <br>
 
 Registration Cost: Free to ELC EU & OpenIoT Summit 2018 Attendees <br>
-_Pre-registration required. [Click here](https://www.regonline.com/registration/checkin.aspx?EventId=2154258&MethodId=0&EventSessionId=&startnewreg=1) to register or add this to your existing registration._ <br>
+
+**Pre-registration required. [Click here](https://www.regonline.com/registration/checkin.aspx?EventId=2154258&MethodId=0&EventSessionId=&startnewreg=1) to register or add this to your existing registration. <br>**
+- For those not attending ELC EU & OpenIoT Summit, please click [here](http://www.regonline.com/ZephyrHackathon18) to register for the Hackathon.<br>
 
 We’ll be holding a challenge to “connect up” the badges running Zephyr that Phytec is providing to all hackathon attendees. <br>  
  
