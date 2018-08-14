@@ -20,8 +20,8 @@ If you’re just starting with embedded programming, you can help out the Zephyr
  
 Prizes will be awarded to the person who comes up with the best solution to the challenge, as well as to the developer who resolves the most bugs. <br>
  
-Phytec will be providing Zephyr Badges… (board details coming soon) <br>
+Phytec will be providing Zephyr Badges ([[reel Board]])
  
-Space (and boards) are limited, so sign up soon. <br>
+Space (and boards) are limited, so sign up soon.
 
 More information coming soon...
