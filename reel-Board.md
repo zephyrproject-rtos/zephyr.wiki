@@ -15,3 +15,7 @@ use cases can be evaluated:
 * product, name or price tag
 * just a temperature and humidity sensor on your table
 
+![reel_board_flyer_front_draft](https://user-images.githubusercontent.com/180017/44124452-42f99bca-9ffb-11e8-8d14-30f72000e947.png)
+
+![reel_board_flyer_back_draft](https://user-images.githubusercontent.com/180017/44124451-42e6196a-9ffb-11e8-9f82-28544a29770e.png)
+
