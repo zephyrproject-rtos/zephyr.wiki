@@ -26,9 +26,18 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 ## Testing Working Group
 The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
 
-* Meets every Wednesday, ?-? (PDT)
-* Chairperson: Anas Nashif (Intel)
+* Meets every Monday, 7AM (PDT)
+* Chairperson: TBD
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1Qti_6mFPkctk9v2vnbz-IMe0ZZO2FJEpX72FaNnEfpE).
+* Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/679527144
+* Or iPhone one-tap :
+  US: +16465588656,,679527144# or +16699006833,,679527144# 
+* Or Telephone:
+  Dial(for higher quality, dial a number based on your current location): 
+        US: +1 646 558 8656 or +1 669 900 6833 or +1 855 880 1246 (Toll Free) or +1 877 369 0926 (Toll Free)
+  Meeting ID: 679 527 144
+  International numbers available: https://zoom.us/u/ed7Ng0QxH
+
 
 ## Networking Forum
 The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
