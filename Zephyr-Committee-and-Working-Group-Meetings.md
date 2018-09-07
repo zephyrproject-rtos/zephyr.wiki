@@ -23,6 +23,13 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 * The driver API rework has an [umbrella issue](https://github.com/zephyrproject-rtos/zephyr/issues/5697)
 
+## Testing Working Group
+The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
+
+* Meets every Wednesday, ?-? (PDT)
+* Chairperson: Anas Nashif (Intel)
+* Meeting notes are posted in an [online document](https://docs.google.com/document/d/1Qti_6mFPkctk9v2vnbz-IMe0ZZO2FJEpX72FaNnEfpE).
+
 ## Networking Forum
 The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
 
