@@ -23,6 +23,16 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 * The driver API rework has an [umbrella issue](https://github.com/zephyrproject-rtos/zephyr/issues/5697)
 
+## Zephyr Release Readiness/Bug Triage
+This weekly meeting reviews and triages open issues and release progress.
+
+* Meets every Tuesday, 10AM-11AM (PDT)
+* Chairperson: Anas Nasif (Intel)
+* Online conference link:    https://zoom.us/j/931469725
+* Online conference phone (Meeting ID: 931 469 725):
+  - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
+  - +1 855 880 1246 (Toll Free)
+
 ## Testing Working Group
 The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
 
