@@ -24,7 +24,7 @@ Rotations last one calendar month.
 * August: Andy Gross
 * September: Andy Gross
 * October: Andy Gross
-* November: TBD
+* November: Ruud Derwig
 * December: Flavio
 
 
