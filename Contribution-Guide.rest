@@ -1,2 +1,2 @@
-`Contribution guidelines <https://www.zephyrproject.org/doc/contribute/contribute_guidelines.html>`__
+`Contribution guidelines <https://www.zephyrproject.org/doc/contribute/>`__
 are now part of the Zephyr documentation web site.
