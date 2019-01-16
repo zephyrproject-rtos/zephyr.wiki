@@ -27,4 +27,16 @@ Rotations last one calendar month.
 * November: Ruud Derwig
 * December: Flavio
 
-
+### 2019
+* January: Andy Gross
+* February:
+* March:
+* April:
+* May:
+* June:
+* July:
+* August:
+* September:
+* October:
+* November:
+* December:
