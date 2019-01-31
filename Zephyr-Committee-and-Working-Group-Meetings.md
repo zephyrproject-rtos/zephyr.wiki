@@ -33,6 +33,16 @@ This weekly meeting reviews and triages open issues and release progress.
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
   - +1 855 880 1246 (Toll Free)
 
+## Zephyr Dev Meeting
+This weekly meeting for discussion on design/development of Zephyr
+
+* Meets every Thursday, 8AM-9AM (PDT)
+* Chairperson: Anas Nasif (Intel)
+* Online conference link:    https://zoom.us/j/993312203
+* Online conference phone (Meeting ID: 931 469 725):
+  - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
+  - +1 855 880 1246 (Toll Free)
+
 ## Testing Working Group
 The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
 
