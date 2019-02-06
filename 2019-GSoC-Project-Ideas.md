@@ -65,6 +65,20 @@ Be sure to include a minimal set of deliverables and a detailed timeline. We sug
 ### Communication Plan
 How will you and the mentors keep in contact? (Via weekly Hangouts/Skype calls, via email, via chat…?)
 
+# Project Proposal Ideas
+Please note that these are  just starting points. Feel free to propose your own project using the template provided above. 
+
+### Extend Coccinelle
+Coccinelle is a tool for pattern matching and text transformation that has many uses in kernel development, including the application of complex, tree-wide patches and detection of problematic programming patterns. Zephyr Project is looking to add additional rules and extend Coccinelle within Zephyr OS to detect safety critical idioms and patterns. More details about how Coccinelle is currently used and additional useful tips for extending this work can be found [here](https://docs.zephyrproject.org/latest/guides/coccinelle.html?highlight=coccinelle).
+
+### Add LoRa Radio Support
+Zephyr OS is increasingly being used in environments where some form of low-power wide-area networking is required. Early work to add support for LoRaWAN has been previously completed by the community. Work on this project would seek to build upon and complete that work. Please view the existing work on this project [here](https://github.com/zephyrproject-rtos/zephyr/pull/5764) and [here](https://github.com/zephyrproject-rtos/zephyr/issues/5436). Learn more about the LoRaWAN [here](https://lora-alliance.org/lorawan-for-developers).
+
+### Add Support for MIPS Architecture
+MIPS is a widely used architecture with a growing open source and IoT following. Currently Zephyr OS does not support MIPS. This initiative aims at adding support for the MIPS architecture and select boards. Students will be provided with relevant hardware for this task. Please include which board/s would be preferred in proposals. For the purpose of testing QEMU should be supported and all kernel tests passed. More information about the existing work on this initiative can be found [here](https://github.com/zephyrproject-rtos/zephyr/pull/1576).
+
+
+
 
 
 
