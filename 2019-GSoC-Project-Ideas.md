@@ -77,7 +77,8 @@ Zephyr OS is increasingly being used in environments where some form of low-powe
 ### Add Support for MIPS Architecture
 MIPS is a widely used architecture with a growing open source and IoT following. Currently Zephyr OS does not support MIPS. This initiative aims at adding support for the MIPS architecture and select boards. Students will be provided with relevant hardware for this task. Please include which board/s would be preferred in proposals. For the purpose of testing QEMU should be supported and all kernel tests passed. More information about the existing work on this initiative can be found [here](https://github.com/zephyrproject-rtos/zephyr/pull/1576).
 
-
+### Add Support for KNX Bus
+KNX is a standard for building automation and is widely used in Europe. The proposal for a project is to implement base support for the KNX bus via twisted pair in Zephyr OS. Summarized information about the bus can be found [here](https://en.wikipedia.org/wiki/KNX_(standard)).
 
 
 
