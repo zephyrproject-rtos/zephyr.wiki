@@ -1,3 +1,8 @@
+# Methodology
+Builds were tested on 2 targets per architecture.  
+Targets used were a random actual target and the qemu version.  
+For each, ran the build twice and compared the md5sum of the output. 
+
 # Repeatable Builds
 
 * x86
