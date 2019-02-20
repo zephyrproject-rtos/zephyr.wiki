@@ -29,12 +29,12 @@ Rotations last one calendar month.
 
 ### 2019
 * January: Andy Gross
-* February:
-* March:
-* April:
-* May:
-* June:
-* July:
+* February: Andy Gross
+* March: Ruud
+* April: Flavio
+* May: Andy
+* June: 
+* July: Andy
 * August:
 * September:
 * October:
