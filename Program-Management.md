@@ -31,7 +31,7 @@ This shows how the phases and milestones of one release overlap with those of th
 | M1      | 26-Sep-18   |
 | M2      | 08-Feb-19   |
 | M3      | 15-March-19 |
-| M4      | 05-April-19 |
+| M4      | ~~05-April-19~~ 12-April-19 |
 
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://github.com/zephyrproject-rtos/zephyr/files/1561049/More.Schedule.Details.pdf)
