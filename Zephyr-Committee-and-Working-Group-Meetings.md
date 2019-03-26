@@ -46,7 +46,7 @@ This weekly meeting for discussion on design/development of Zephyr
 ## Testing Working Group
 The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
 
-* Meets every Monday, 7AM (PDT)
+* Meets every Monday, 8AM (PDT)
 * Chairperson: TBD
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1Qti_6mFPkctk9v2vnbz-IMe0ZZO2FJEpX72FaNnEfpE).
 * Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/679527144
@@ -63,7 +63,7 @@ The weekly Testing Working Group call serves as a discussion forum for discussio
 The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
 
 * When: Monthly from 9AM-10AM (PDT)
-* Next meeting: 3rd May
+* Next meeting: 2nd April, 2019
 * Chairperson: Andrei Laperie (Intel)
 * Online conference link:   https://zoom.us/j/720590301
 * Online conference phone (Meeting ID: 177 647 878):
@@ -73,8 +73,16 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 
 ## Security Committee
 
+* Meets every other Wednesday, 9AM-10AM (PDT)
 * Chairperson: Andy Gross (Linaro)
 * Meetings are closed to committee members
+
+## Safety Committee
+
+* Meets every other Wednesday, 9AM-10AM (PDT)
+* Chairperson: TBD
+* Meetings are closed to committee members
+
 
 ## Marketing Working Group (MWG)
 
