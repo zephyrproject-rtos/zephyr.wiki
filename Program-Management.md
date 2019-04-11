@@ -23,7 +23,7 @@ This shows how the phases and milestones of one release overlap with those of th
 
 ## Actual and planned milestone dates
 
-| Version | 1.14        | 2.0         | 2.1         | 2.2         |
+| Version |1.14(current)| 2.0         | 2.1         | 2.2         |
 |---------|-------------|-------------|-------------|-------------|
 | P0      |*2018/06/27* |*2019/02/08* | 2019/06/21  | 2019/09/20  |
 | P1      |*2018/07/18* |*2019/03/01* | 2019/07/12  | 2019/10/21  |
