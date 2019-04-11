@@ -33,8 +33,8 @@ This shows how the phases and milestones of one release overlap with those of th
 | M3      |*2019/03/15* | 2019/08/23  | 2019/11/22  | 2020/02/21  |
 | M4      | 2019/04/12  | 2019/08/30  | 2019/11/29  | 2020/02/28  |
 
-In italic, actual schedule<br>
-2.0 Release data has been delayed by 6 weeks to account for the summer holidays<br>
+In italic, actual schedule.<br>
+2.0 Release and freeze dates have been delayed by 6 weeks to account for the summer holidays<br>
 The 2.1 and 2.2 schedules are speculative
 
 ## Past releases' schedules
