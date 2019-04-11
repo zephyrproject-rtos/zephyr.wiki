@@ -4,7 +4,7 @@ _To see larger versions of the images below, right-click on them and open them i
 ### Schedule Milestones
 The following graphic shows the timeline of phases and milestones associated with each release:
 
-![Schedule Milestones Graphic](https://user-images.githubusercontent.com/8398699/26997469-dbc0073e-4d2e-11e7-9aec-2c81e4bec584.jpg)
+![Schedule Milestones Graphic](https://user-images.githubusercontent.com/180017/55962232-79a38c80-5c3e-11e9-909a-b80e273b9ebd.png)
 
 This shows how the phases and milestones of one release overlap with those of the next release:
 
