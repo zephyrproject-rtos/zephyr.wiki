@@ -8,7 +8,7 @@ The following graphic shows the timeline of phases and milestones associated wit
 
 This shows how the phases and milestones of one release overlap with those of the next release:
 
-![Overlapping Release Schedules Graphic](https://user-images.githubusercontent.com/8398699/26997967-2f7da832-4d33-11e7-81c5-885516cdcf76.jpg)
+![Overlapping Release Schedules Graphic](https://user-images.githubusercontent.com/180017/55962263-87f1a880-5c3e-11e9-94c6-710a6611b3bc.png)
 ### Milestone Definitions
 
 | Milestone | Also Called                | Definition                                                                                                                                                                                                                                                                            |
