@@ -23,7 +23,7 @@ This shows how the phases and milestones of one release overlap with those of th
 
 ## Actual and planned milestone dates
 
-| Version |1.14(current)| 2.0         | 2.1         | 2.2         |
+| Version |1.14         | 2.0(current)| 2.1         | 2.2         |
 |---------|-------------|-------------|-------------|-------------|
 | P0      |*2018/06/27* |*2019/02/08* | 2019/06/21  | 2019/09/20  |
 | P1      |*2018/07/18* |*2019/03/01* | 2019/07/12  | 2019/10/21  |
@@ -31,7 +31,7 @@ This shows how the phases and milestones of one release overlap with those of th
 | M1      |*2018/09/26* | 2019/05/31  | 2019/10/11  | 2020/01/10  |
 | M2      |*2019/02/08* | 2019/08/09  | 2019/11/08  | 2020/02/07  |
 | M3      |*2019/03/15* | 2019/08/23  | 2019/11/22  | 2020/02/21  |
-| M4      | 2019/04/12  | 2019/08/30  | 2019/11/29  | 2020/02/28  |
+| M4      |*2019/04/16* | 2019/08/30  | 2019/11/29  | 2020/02/28  |
 
 In italic, actual schedule.<br>
 2.0 Release and freeze dates have been delayed by 6 weeks to account for the summer holidays<br>
