@@ -1,12 +1,12 @@
 ## Issues
 * By Priority
-  * [High](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+high%22+-milestone%3Av1.15.0+-milestone%3Afuture)
-  * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+medium%22+-milestone%3Av1.15.0+-milestone%3Afuture)
-  * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+low%22+-milestone%3Av1.15.0+-milestone%3Afuture)
+  * [High](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+high%22++sort%3Aupdated-desc+)
+  * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+medium%22++sort%3Aupdated-desc+)
+  * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+low%22++sort%3Aupdated-desc+)
 
 * [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
 
-* [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee+-milestone%3Afuture)
+* [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee)
 
 * [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22feature%22+-label%3A%22RFC%22+-label%3A%22area%3A+Process%22+-label%3A%22feature+request%22+-label%3A%22bug%22+-label%3A%22enhancement%22+-label%3A%22question%22++sort%3Aupdated-desc+)
 
