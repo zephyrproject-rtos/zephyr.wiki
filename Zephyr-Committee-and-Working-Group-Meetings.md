@@ -1,5 +1,8 @@
 As described in the [Zephyr Governing Bodies](https://www.zephyrproject.org/about/organization/) site, Committees and Working Groups provide technical leadership and direction for the Zephyr project, under the guidance of the Governing Board. You are welcome to follow along with the regular members of these groups in their weekly open meetings.
 
+## Zephyr Project Group Calendars
+To subscribe to the Group Calendars for the meetings below, please follow instructions as outlined on https://github.com/zephyrproject-rtos/zephyr/wiki/Zephyr-Group-Calendars
+
 ## Technical Steering Committee (TSC)
 The TSC serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.
 
