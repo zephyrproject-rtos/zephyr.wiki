@@ -17,3 +17,5 @@ You can directly subscribe to the [Zephyr Project Groups Calendar](https://lists
 Screenshot #1: https://drive.google.com/open?id=1wLyFFYUyU0UzSi7uwMX6h9vx4fpnytpf
 
 Screenshot #2: https://drive.google.com/open?id=1Ncork4CqEjhK81whNJuD6z85bVusuRQ0
+
+Note: You can subscribe within Zephyr Project Groups Calendar in Groups.io for all the sub-groups you belong to (at https://lists.zephyrproject.org/calendar) or individually by sub-group calendar.
