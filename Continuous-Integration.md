@@ -10,7 +10,7 @@ At the moment we run the following tests:
 * Check for new documentation warnings and errors
 * Run basic sanitycheck using a pre-defined set of boards and configurations
 
-All tests are executed to completion, meaning that the tests continue to run even if one or many fail. The results of tests are reported with all logs and errors message on the CI status page.
+All tests are executed to completion, meaning that the tests continue to run even if one or many fail. The results of tests are reported with all logs and errors message on the CI status page. On a a Linux system you can run ``scripts/sanitycheck`` locally. To run all the other tests clone https://github.com/zephyrproject-rtos/ci-tools/ and run ``scripts/check_compliance.py``
 
 ## Daily Checks
 
