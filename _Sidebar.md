@@ -1,9 +1,9 @@
 **[Wiki Home](Home)**
 
 - [[Zephyr Committee and Working Group Meetings]]
+- [[Zephyr Group Calendars]]
 - [[Hackathons and Meetups]]
 - [[Program Management]]
-- [[Development Model]]
 - [[Naming Conventions]]
 - [[Continuous Integration]]
 - [[reel Board]]
