@@ -6,5 +6,4 @@
 - [[Program Management]]
 - [[Naming Conventions]]
 - [[Continuous Integration]]
-- [[reel Board]]
 - [[Filters]]
