@@ -9,13 +9,13 @@ Group calendars are managed within [Zephyr Groups.io](https://lists.zephyrprojec
 ## Subscribing to the Zephyr Project Group Calendars
 
 You can directly subscribe to the [Zephyr Project Groups Calendar](https://lists.zephyrproject.org/calendar) to stay in sync with meetings and events.
-* Scroll down below the calendar itself 
+* Scroll down below the calendar itself
 * Click on the "Subscribe to Calendar" button
+
+  ![](https://user-images.githubusercontent.com/11063618/58356928-c7aad300-7e2d-11e9-832f-55b88b6a3949.png) 
 * Copy the iCal link from the pop up
+
+  ![](https://user-images.githubusercontent.com/11063618/58356908-b6fa5d00-7e2d-11e9-9275-e5e826d4ce32.png)
 * Add it as a subscribed calendar to your preferred mail tool
-
-Screenshot #1: https://drive.google.com/open?id=1wLyFFYUyU0UzSi7uwMX6h9vx4fpnytpf
-
-Screenshot #2: https://drive.google.com/open?id=1Ncork4CqEjhK81whNJuD6z85bVusuRQ0
 
 **Note:** You can subscribe within Zephyr Project Groups Calendar in Groups.io for all the sub-groups you belong to (at https://lists.zephyrproject.org/calendar) or individually by sub-group calendar.
