@@ -18,7 +18,7 @@ The TSC serves as the highest technical decision body for the project, with memb
 The weekly Zephyr API call serves as a discussion forum for stabilization and refining of Zephyr public APIs. Currently focusing in driver APIs but not limited to them.
 
 * Meets every Tuesday, 9AM-10AM (PDT)
-* Chairperson: Anas Nashif (Intel)
+* Chairperson: Carles Cufí (Nordic Semiconductor)
 * Online conference link:   https://zoom.us/j/177647878
 * Online conference phone (Meeting ID: 177 647 878):
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
