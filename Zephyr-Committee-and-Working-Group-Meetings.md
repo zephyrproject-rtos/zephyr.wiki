@@ -24,7 +24,8 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
   - +1 855 880 1246 (Toll Free)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
-* The driver API rework has an [umbrella issue](https://github.com/zephyrproject-rtos/zephyr/issues/5697)
+* The API items are managed in a [GitHub Project](https://github.com/zephyrproject-rtos/zephyr/projects/18)
+* To get an item (issue or Pull Request) included for discussion please add it to the project
 
 ## Zephyr Release Readiness/Bug Triage
 This weekly meeting reviews and triages open issues and release progress.
