@@ -25,6 +25,8 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
   - +1 855 880 1246 (Toll Free)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 * The API items are managed in a [GitHub Project](https://github.com/zephyrproject-rtos/zephyr/projects/18)
+  * Note that a separate [project](https://github.com/zephyrproject-rtos/zephyr/projects/15) tracks the current status
+    of the APIs, for informative purposes only
 * To get an item (issue or Pull Request) included for discussion please add it to the project, and it will then be listed 
   in the Triage column
 
