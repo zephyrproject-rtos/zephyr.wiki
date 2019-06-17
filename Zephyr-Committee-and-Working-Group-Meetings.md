@@ -7,7 +7,7 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 The TSC serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.
 
 * Meets every Wednesday, 8AM-9AM (PDT)
-* Chairperson: Anas Nashif (Intel)
+* Chairperson: Maureen Helm (NXP)
 * Online conference link:   https://zoom.us/j/181633371
 * Online conference phone (Meeting ID: 181 633 371):
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
@@ -35,7 +35,7 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 This weekly meeting reviews and triages open issues and release progress.
 
 * Meets every Tuesday, 10AM-11AM (PDT)
-* Chairperson: Anas Nasif (Intel)
+* Chairperson: Ioannis Glaropoulos (Nordic Semiconductor)
 * Online conference link:    https://zoom.us/j/931469725
 * Online conference phone (Meeting ID: 931 469 725):
   - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
@@ -82,7 +82,7 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 ## Security Committee
 
 * Meets every other Wednesday, 9AM-10AM (PDT)
-* Chairperson: Andy Gross (Linaro)
+* Chairperson: Flavio Ceolin (Intel)
 * Meetings are closed to committee members
 
 ## Safety Committee
@@ -94,5 +94,5 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 
 ## Marketing Working Group (MWG)
 
-* Chairperson: Ebba Simpson (Linaro)
+* Chairperson: Mark Merizan (Intel)
 * Meetings are closed to working group members
