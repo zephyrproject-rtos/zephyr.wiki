@@ -13,4 +13,6 @@ Everything has to go through the CCB. Security fixes and bugfixes are non-conten
 
 The CCB meets once a week and goes through all proposed PRs open against stable branches. 
 
-The Tuesday release meeting will serve as a CCB meeting. Anything that requires escalation goes to the TSC.
+The [Tuesday release meeting](https://github.com/zephyrproject-rtos/zephyr/wiki/Zephyr-Committee-and-Working-Group-Meetings#zephyr-release-readinessbug-triage) will serve as a CCB meeting. Anything that requires escalation goes to the TSC.
+
+The status of changes and queue of all candidates and their status is managed inside a [project](https://github.com/zephyrproject-rtos/zephyr/projects/19). Changes are approved when they are in the **Ready** column.
