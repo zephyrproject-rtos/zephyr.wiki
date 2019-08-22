@@ -13,7 +13,7 @@ The following are the candidates for back-porting to stable branches and specifi
 **Important**
 > All changes to stable releases SHALL have an bug open documenting the issue being fixed and the severity of the bug. 
 
-Everything has to go through the CCB. Security fixes and bugfixes are non-contentious (thought they still need go be approved by the CCB). Anything else needs approval from the CCB upon request from a particular developer, and will require justification and discussion. 
+Everything has to go through the CCB. Security fixes and bugfixes are non-contentious (though they still need go be approved by the CCB). Anything else needs approval from the CCB upon request from a particular developer, and will require justification and discussion. 
 
 The CCB meets once a week and goes through all proposed PRs open against stable branches. 
 
