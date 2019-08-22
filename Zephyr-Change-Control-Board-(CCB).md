@@ -6,7 +6,7 @@ Changes can be submitted to a stable and a released branch in 2 ways:
 The following are the candidates for back-porting to stable branches and specifically the LTS branch:
 - Security Bug Fixes
 - Functional Bug Fixes
-- Usability Bug Fixes, features and improvements
+- Usability Bug Fixes and improvements
 - Documentation and Test Improvements 
 - Standalone and drop-in hardware support without any change to existing code.
 
