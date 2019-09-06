@@ -60,7 +60,7 @@ $ git shortlog v1.10.0..v.1.11.0-rc1
 
   * If it's a release:
     * Name it `Zephyr 1.11.0`
-    * Copy the full content of `docs/release-notes-1.11.rst` into the the release notes textbox
+    * Copy the full content of `docs/release-notes-1.11.rst` into the release notes textbox
     * Copy the full list of GitHub issues closed with this release into the release notes textbox (see below on how to generate this list)
 
 7. Send an email to the mailing lists (**zephyr-announce** and **zephyr-devel**) with a link to the [release](https://github.com/zephyrproject-rtos/zephyr/releases/tag/v1.11.0-rc1)
