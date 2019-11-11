@@ -23,19 +23,22 @@ This shows how the phases and milestones of one release overlap with those of th
 
 ## Actual and planned milestone dates
 
-| Version | 2.1 (current)| 2.2         | 2.3         |
-|---------|--------------|-------------|-------------|
-| P0      | *2019/06/28* | 2019/09/20  | 2019/12/27  |
-| P1      | *2019/07/19* | 2019/10/21  | 2020/02/07  |
-| M0      | *2019/09/06* | 2019/11/29  | 2020/02/28  |
-| M1      |  2019/10/11  | 2020/01/10  | 2020/04/10  |
-| M2      |  2019/11/08  | 2020/02/07  | 2020/05/08  |
-| M3      |  2019/11/22  | 2020/02/21  | 2020/05/22  |
-| M4      |  2019/11/29  | 2020/02/28  | 2020/05/29  |
+| Version | 2.1 (current)| 2.2         | 2.3         | 2.4         |
+|---------|--------------|-------------|-------------|-------------|
+| P0      | *2019/06/28* | 2019/09/20  | 2019/12/27  | 2020/03/20  |
+| P1      | *2019/07/19* | 2019/10/21  | 2020/02/07  | 2020/04/10  |
+| M0      | *2019/09/06* | 2019/11/29  | 2020/02/28  | 2020/05/29  |
+| M1      | *2019/10/11* | 2020/01/10  | 2020/04/10  | 2020/08/07  |
+| M2      | *2019/11/10* | 2020/02/07  | 2020/05/08  | 2020/09/04  |
+| M3      |  2019/11/22  | 2020/02/21  | 2020/05/22  | 2020/09/18  |
+| M4      |  2019/11/29  | 2020/02/28  | 2020/05/29  | 2020/09/25  |
 
 In italic, actual schedule.<br>
 
-The 2.2 and 2.3 schedules are speculative
+The 2.2, 2.3 and 2.4 schedules are speculative
+
+Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
+The figures above still reflect a 3 month cadence which applies until and including release 2.3.
 
 ## Past releases' schedules
 
