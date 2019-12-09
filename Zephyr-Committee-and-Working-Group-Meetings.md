@@ -15,7 +15,7 @@ The TSC serves as the highest technical decision body for the project, with memb
 * Meeting agenda is kept in an [online document](https://docs.google.com/document/d/12p8Q4USdExsP3a8lIdhyqG-4vxb44kisccZ9TvlxWBA/edit#heading=h.x36xe8bnwr9r)
 * Meeting notes are posted to the [TSC Mailing List](https://lists.zephyrproject.org/mailman/listinfo/zephyr-tsc) - you can read the archive or subscribe.
 
-## Zephyr API discussion
+## Zephyr API meeting
 The weekly Zephyr API call serves as a discussion forum for stabilization and refining of Zephyr public APIs. Currently focusing in driver APIs but not limited to them.
 
 * Meets every Tuesday, 9AM-10AM (PDT)
