@@ -26,7 +26,7 @@ EXTRAVERSION = rc1
 ```
 2. Commit the update to the `VERSION` file, use `release:` as a commit tag.
 
-3. Check that CI has completed successfully before tagging.
+3. Submit a PR with the change and check that CI has completed successfully before tagging.
 
 4. Tag and push the version, using annotated tags:
 
