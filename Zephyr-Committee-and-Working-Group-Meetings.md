@@ -88,7 +88,7 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 ## Safety Committee
 
 * Meets every other Wednesday, 9AM-10AM (PDT)
-* Chairperson: TBD
+* Chairperson: Amber Hibberd (Intel)
 * Meetings are closed to committee members
 
 
