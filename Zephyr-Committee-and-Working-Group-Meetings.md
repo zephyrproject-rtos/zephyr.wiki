@@ -97,3 +97,14 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 
 * Chairperson: Mark Merizan (Intel)
 * Meetings are closed to working group members
+
+## Toolchain Working Group
+This bi-weekly meeting serves as a discussion forum for anything related to toolchain support in Zephyr build system. 
+
+* Meets every other Thursday, 7AM-8AM (PDT)
+* Chairperson: Torsten Rasmussen (Nordic Semiconductor)
+* Online conference link:    https://zoom.us/j/967549258
+* Online conference phone (Meeting ID: 967 549 258):
+  - US: +1 669 900 6833 or +1 646 558 8656 or +1 877 369 0926 (Toll Free) or 
+  - +1 855 880 1246 (Toll Free)
+
