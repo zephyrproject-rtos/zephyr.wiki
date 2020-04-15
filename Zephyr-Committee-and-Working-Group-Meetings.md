@@ -57,6 +57,8 @@ The weekly Testing Working Group call serves as a discussion forum for discussio
 
 * Meets every Monday, 6AM (PDT)
 * Chairperson: Hake Huang (NXP) and Maksim Masalski (Intel)
+* [Mailing list](https://lists.zephyrproject.org/g/testing-wg/topics)
+* [Calendar](https://lists.zephyrproject.org/g/testing-wg/calendar)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1Qti_6mFPkctk9v2vnbz-IMe0ZZO2FJEpX72FaNnEfpE).
 * Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/679527144
 * Or iPhone one-tap :
