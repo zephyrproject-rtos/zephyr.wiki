@@ -16,4 +16,4 @@
 
 * [Questions](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion)
 
-
+* [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Amaster+review%3Aapproved+status%3Asuccess+-label%3ADNM)
