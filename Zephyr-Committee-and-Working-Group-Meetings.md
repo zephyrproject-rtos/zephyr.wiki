@@ -17,7 +17,7 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 
 * Meets every Tuesday, 9AM-10AM (PDT)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
-* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YzYzZTAzNGItOWFiMS00MDBkLTkyYmMtNzljZjkwNDVlMThm%40thread.v2/0?context=%7b%22Tid%22%3a%22686ea1d3-bc2b-4c6f-a92c-d99c5c301635%22%2c%22Oid%22%3a%2262b63b80-05d3-4465-b5a0-f04e4e156f10%22%7d)
+* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWU2MjZlYWEtZDcwMi00MWQzLTgwMjEtNDdkYjQwMjBjMmFj%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 * The API items are managed in a [GitHub Project](https://github.com/zephyrproject-rtos/zephyr/projects/18)
   * Note that a separate [project](https://github.com/zephyrproject-rtos/zephyr/projects/15) tracks the current status
@@ -30,7 +30,7 @@ This weekly meeting reviews and triages open issues and release progress.
 
 * Meets every Tuesday, 10AM-11AM (PDT)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
-* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjViY2NmNmEtYmQ5OS00YTk1LTk2M2YtNDJhY2ZiYzViYjZh%40thread.v2/0?context=%7b%22Tid%22%3a%22686ea1d3-bc2b-4c6f-a92c-d99c5c301635%22%2c%22Oid%22%3a%2262b63b80-05d3-4465-b5a0-f04e4e156f10%22%7d)
+* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU1MmUyMzAtMjc4Yi00YjcwLTlhMWYtNGFkYzgwZDBjZDdl%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 
 ## Zephyr Dev Meeting
 This weekly meeting for discussion on design/development of Zephyr
@@ -47,7 +47,7 @@ The weekly Testing Working Group call serves as a discussion forum for discussio
 * Chairperson: Hake Huang (NXP) and Maksim Masalski (Intel)
 * [Mailing list](https://lists.zephyrproject.org/g/testing-wg/topics)
 * [Calendar](https://lists.zephyrproject.org/g/testing-wg/calendar)
-* Online conference link and phone: TBD, will send to the testing-wg mailing list before the meeting
+* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTcwYjc1M2ItYWFmMy00MTM1LTgxNDctM2ZmZGRlMTM5NjNk%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1Qti_6mFPkctk9v2vnbz-IMe0ZZO2FJEpX72FaNnEfpE).
 
 
@@ -57,7 +57,7 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 * When: Monthly from 9AM-10AM (PDT)
 * Next meeting: 2nd April, 2019
 * Chairperson: Andrei Laperie (Intel)
-* Online conference link and phone: TBD, will send to the devel mailing list before the meeting
+* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDU5ODRkNzktZDBmNC00MDg5LWI2OWEtNzM0MGZjMDU0Yjgw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 
 
 ## Security Committee
