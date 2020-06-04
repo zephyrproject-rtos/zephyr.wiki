@@ -37,7 +37,7 @@ This weekly meeting for discussion on design/development of Zephyr
 
 * Meets every Thursday, 8AM-9AM (PDT)
 * Chairperson: Kumar Gala (Linaro)
-* Online conference link and phone: TBD, will send to the devel mailing list before the meeting
+* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmMwZDAwMjQtNDQxOC00ZmI3LWEwNzYtNjc2OWI5ZmE0ZjIw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1vfgwa1oRVuLA0f4VZW9pMBD2n2kf7ZgI9QCw_4s01gA/edit?ts=5e57e8a6)
 
 ## Testing Working Group
