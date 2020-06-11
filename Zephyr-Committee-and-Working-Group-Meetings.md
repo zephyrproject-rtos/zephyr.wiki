@@ -62,7 +62,7 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 
 ## Security Committee
 
-* Meets every other Wednesday, 9AM-10AM (PDT)
+* Meets every other Thursday, 9AM-10AM (PDT)
 * Chairperson: Flavio Ceolin (Intel)
 * Meetings are closed to committee members
 
