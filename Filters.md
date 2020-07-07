@@ -6,7 +6,7 @@
 
 * [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
 
-* [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee+-label%3A%22priority%3A+low%22+-label%3A%22Good+first+issue%22)
+* [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee)
 
 * [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+-label%3A%22feature%22+-label%3A%22RFC%22+-label%3A%22area%3A+Process%22+-label%3A%22feature+request%22+-label%3A%22bug%22+-label%3A%22Enhancement%22+-label%3A%22question%22+-label%3A%22Hardware+Support%22+-label%3A%22Meta%22++sort%3Aupdated-desc+)
 
