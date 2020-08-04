@@ -12,6 +12,15 @@ The TSC serves as the highest technical decision body for the project, with memb
 * Meeting agenda is kept in an [online document](https://docs.google.com/document/d/1xiO721JwqW_H_BpGMOJ4PY3vLVy7nxW2fhy841nsP10/edit#heading=h.x36xe8bnwr9r)
 * Meeting notes are posted to the [TSC Mailing List](https://lists.zephyrproject.org/mailman/listinfo/zephyr-tsc) - you can read the archive or subscribe.
 
+## Zephyr Process Improvement Forum
+This weekly meeting serves as discussion forum for coming up with and for following up on actionable ways of improving processes, our way of working and of organizing ourselves
+
+* Meets every Monday, 10AM-11AM (PDT)
+* Chairperson: Ioannis Glaropoulos (Nordic Semiconductor)
+* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDUxOWQ5NDItZWEyNy00ZTE1LWFlZGQtYmM2MzAwYWE5NTIz%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
+* Meetings are recorded and meeting notes are posted in an [online document](https://docs.google.com/document/d/1VPDfXGEK_sOOIQYHK-95ROZUt0_BHgb7U-YiGz1YUqk/edit#heading=h.lmeah8mweht8).
+
+
 ## Zephyr API meeting
 The weekly Zephyr API call serves as a discussion forum for stabilization and refining of Zephyr public APIs. Currently focusing in driver APIs but not limited to them.
 
