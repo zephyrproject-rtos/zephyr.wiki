@@ -1,6 +1,11 @@
 As described in the [Zephyr Governing Bodies](https://www.zephyrproject.org/about/organization/) site, Committees and Working Groups provide technical leadership and direction for the Zephyr project, under the guidance of the Governing Board. You are welcome to follow along with the regular members of these groups in their weekly open meetings.
 
+
+**IMPORTANT**
+The latest information about the meetings, their schedule and the details to join can be found using the Group Calendars described below. The rest of the information in this page is a duplicate and subject to removal.
+
 ## Zephyr Project Group Calendars
+
 To subscribe to the Group Calendars for the meetings below, please follow instructions as outlined on https://github.com/zephyrproject-rtos/zephyr/wiki/Zephyr-Group-Calendars
 
 ## Technical Steering Committee (TSC)
