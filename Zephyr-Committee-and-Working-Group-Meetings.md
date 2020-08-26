@@ -1,4 +1,4 @@
-As described in the [Zephyr Governing Bodies](https://www.zephyrproject.org/about/organization/) site, Committees and Working Groups provide technical leadership and direction for the Zephyr project, under the guidance of the Governing Board. You are welcome to follow along with the regular members of these groups in their weekly open meetings.
+As described in the [Zephyr Governing Bodies](https://www.zephyrproject.org/governance/) site, Committees and Working Groups provide technical leadership and direction for the Zephyr project, under the guidance of the Governing Board. You are welcome to follow along with the regular members of these groups in their weekly open meetings.
 
 
 **IMPORTANT**
