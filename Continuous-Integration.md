@@ -20,3 +20,5 @@ On a daily basis we run the following set of tests:
 * sanitycheck with the following options: _--all --enable-slow --inline-logs_ -R
 
 Additionally we generate the documentation for the master branch on a daily basis and post the newly generated HTML output to the [website](https://www.zephyrproject.org/doc/).
+
+[Board Testing Intro](https://github.com/zephyrproject-rtos/zephyr/wiki/Board-Testing-Introduction)
