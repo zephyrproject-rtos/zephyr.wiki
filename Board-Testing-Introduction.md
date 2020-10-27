@@ -11,7 +11,8 @@
 ### weekly/release bases
 
 ***
-NXP Supporting board test list
+
+**NXP Supporting board test list**
 
 * [frdm_kw41z](https://docs.zephyrproject.org/latest/boards/arm/frdm_kw41z/doc/index.html)
 * [lpcxpresso54114_m4](https://docs.zephyrproject.org/latest/boards/arm/lpcxpresso54114/doc/index.html)
