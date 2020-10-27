@@ -5,6 +5,9 @@
 ## Board Testing Maintaining List
 
 ### Daily bases
+
+**Intel Supporting board test list**
+
 * [frdm_k64f](https://docs.zephyrproject.org/latest/boards/arm/frdm_k64f/doc/index.html)
 * [mimxrt1050_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1050_evk/doc/index.html)
 
