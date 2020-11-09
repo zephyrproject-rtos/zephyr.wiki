@@ -8,8 +8,13 @@
 
 **Intel Supporting board test list**
 
+* [up_squared](https://docs.zephyrproject.org/latest/boards/x86/up_squared/doc/index.html)
+* [mec15xxevb_assy6853](https://docs.zephyrproject.org/latest/boards/arm/mec15xxevb_assy6853/doc/index.html)
+* [reel_board](https://docs.zephyrproject.org/latest/boards/arm/reel_board/doc/index.html)
 * [frdm_k64f](https://docs.zephyrproject.org/latest/boards/arm/frdm_k64f/doc/index.html)
 * [mimxrt1050_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1050_evk/doc/index.html)
+* [sam_e70_xplained](https://docs.zephyrproject.org/latest/boards/arm/sam_e70_xplained/doc/index.html)
+* [iotdk](https://docs.zephyrproject.org/latest/boards/arc/iotdk/doc/index.html)
 
 ### weekly/release bases
 
