@@ -8,9 +8,9 @@
 
 None
 
-### weekly/release bases
-
 ***
+
+### Weekly bases
 
 **Intel Supporting board test list**
 
@@ -29,5 +29,11 @@ None
 * [mimxrt1060_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1060_evk/doc/index.html)
 * [mimxrt1015_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1015_evk/doc/index.html)
 * [mimxrt685_evk_cm33](https://docs.zephyrproject.org/latest/boards/arm/mimxrt685_evk/doc/index.html)
+
+***
+
+### Release bases
+
+None
 
 ***
