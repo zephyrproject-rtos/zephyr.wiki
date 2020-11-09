@@ -6,6 +6,12 @@
 
 ### Daily bases
 
+None
+
+### weekly/release bases
+
+***
+
 **Intel Supporting board test list**
 
 * [up_squared](https://docs.zephyrproject.org/latest/boards/x86/up_squared/doc/index.html)
@@ -15,10 +21,6 @@
 * [mimxrt1050_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1050_evk/doc/index.html)
 * [sam_e70_xplained](https://docs.zephyrproject.org/latest/boards/arm/sam_e70_xplained/doc/index.html)
 * [iotdk](https://docs.zephyrproject.org/latest/boards/arc/iotdk/doc/index.html)
-
-### weekly/release bases
-
-***
 
 **NXP Supporting board test list**
 
