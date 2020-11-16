@@ -26,5 +26,5 @@ Additionally we generate the documentation for the master branch on a daily basi
 
 ## HOW TOs
 
-* [Generate binary footprints for a basic Zephyr application](link)
-* [Generate benchmarks metrics](link)
+* [Generate binary footprints for a basic Zephyr application](https://github.com/zephyrproject-rtos/zephyr/wiki/%5BHOW-TO%5D-Generate-a-binary-footprint-for-a-basic-Zephyr-application)
+* [Generate benchmarks metrics](https://github.com/zephyrproject-rtos/zephyr/wiki/%5BHOW-TO%5D-Generate-benchmarks-metrics)
