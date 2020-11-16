@@ -30,6 +30,14 @@ None
 * [mimxrt1015_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1015_evk/doc/index.html)
 * [mimxrt685_evk_cm33](https://docs.zephyrproject.org/latest/boards/arm/mimxrt685_evk/doc/index.html)
 
+**Nordic Semicoductor Supporting board test list**
+
+* [nrf52dk_nrf52832](https://docs.zephyrproject.org/latest/boards/arm/nrf52dk_nrf52832/doc/index.html)
+* [nrf52840dk_nrf52840](https://docs.zephyrproject.org/latest/boards/arm/nrf52840dk_nrf52840/doc/index.html)
+* [nrf9160dk_nrf9160](https://docs.zephyrproject.org/latest/boards/arm/nrf9160dk_nrf9160/doc/index.html)
+* [nrf5240pdk_nrf5340_cpuapp](https://docs.zephyrproject.org/latest/boards/arm/nrf5240pdk_nrf5340_cpuapp/doc/index.html)
+
+
 ***
 
 ### Release bases
