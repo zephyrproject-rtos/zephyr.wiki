@@ -22,3 +22,9 @@ On a daily basis we run the following set of tests:
 Additionally we generate the documentation for the master branch on a daily basis and post the newly generated HTML output to the [website](https://www.zephyrproject.org/doc/).
 
 [Board Testing Intro](https://github.com/zephyrproject-rtos/zephyr/wiki/Board-Testing-Introduction)
+
+
+## HOW TOs
+
+* [Generate binary footprints for a basic Zephyr application](link)
+* [Generate benchmarks metrics](link)
