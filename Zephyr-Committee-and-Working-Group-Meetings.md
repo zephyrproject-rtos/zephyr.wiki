@@ -78,7 +78,10 @@ This bi-weekly meeting serves as a discussion forum for anything related to tool
 ### Networking Forum
 The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
 
-* When: Monthly from 3PM-4PM (UTC)
-* Next meeting: 2nd April, 2019
-* Chairperson: Andrei Laperie (Intel)
+* When: 1st Tuesday of a month from 3PM-4PM (UTC) (8AM PST / 17.00 CET)
+* Next meeting: 1st Dec, 2020
+* Chairperson: Jukka Rissanen (Intel)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDU5ODRkNzktZDBmNC00MDg5LWI2OWEtNzM0MGZjMDU0Yjgw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
+* Meeting Notes [online document](https://docs.google.com/document/d/1qFsOpvbyLzhflJbbv4Vl__497pKHDoUCy9hjAveyCX0)
+* [Shared Folder](https://drive.google.com/drive/folders/1j6d0FLeOjiMil1Ellb59AsfHdzuWdAAc?usp=sharing)
+
