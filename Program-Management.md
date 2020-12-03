@@ -29,13 +29,11 @@ This shows how the phases and milestones of one release overlap with those of th
 | P1      | 2020/08/07  |              |
 | M0      | 2020/09/27  |              |
 | M1      | 2021/12/11  |              |
-| M2      | 2021/01/08  |              |
-| M3      | 2021/01/22  |              |
-| M4      | 2021/01/29  | 2021/05/28   |
+| M2      | 2021/01/22  |              |
+| M3      | 2021/02/05  |              |
+| M4      | 2021/02/12  | 2021/05/28   |
 
 In italic, actual schedule.<br>
-
-The 2.5 and 2.6 schedules are speculative
 
 Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
 The figures above still reflect a 3 month cadence which applies until and including release 2.3.
@@ -52,7 +50,6 @@ The figures above still reflect a 3 month cadence which applies until and includ
 | M3      | 2018/03/02 | 2018/05/23 | 2018/08/29 | 2019/03/15  | 2019/09/03 | 2019/12/03 | 2020/02/29 | 2020/05/22 | *2020/09/24*
 | M4      | 2018/03/09 | 2018/05/30 | 2018/09/05 | 2019/04/16  | 2019/09/06 | 2019/12/09 | 2020/03/10 | 2020/05/29 | *2020/09/27*
 
-2.0 Release and freeze dates were delayed by 6 weeks to account for the summer holidays<br>
 
 
 ## Schedule Details
