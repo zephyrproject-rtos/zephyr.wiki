@@ -1,0 +1,14 @@
+This page lists the known projects based on Zephyr.
+
+## Open Source Projects
+The following Zephyr based projects are available under an [OSI approved](https://opensource.org/licenses) license:
+
+* [Intel Embedded Controller firmware](https://github.com/intel/ecfw-zephyr)
+* [Zephyr Mechanical Keyboard (ZMK) Firmware](https://github.com/zmkfirmware/zmk)
+* [Libre Solar Charge Controller Firmware](https://github.com/LibreSolar/charge-controller-firmware)
+* [Laird Connectivity Sentrius MG100 Gateway firmware](https://github.com/LairdCP/MG100_firmware)
+
+## Other
+The following Zephyr based projects are available under various other licenses not approved by the OSI:
+
+* [Nordic Semiconductor nRF Connect SDK](https://github.com/nrfconnect/sdk-nrf)
