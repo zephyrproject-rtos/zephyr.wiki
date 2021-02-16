@@ -38,7 +38,7 @@ Location:
 
 GitHub ID:
 
-## Zephyr Questions
+### Zephyr Questions
 Why does working with the Zephyr Project interest you?
 
 Have you ever contributed to an open source project? If so, which project and what was the contribution?
@@ -46,26 +46,26 @@ Have you ever contributed to an open source project? If so, which project and wh
 What programming projects have you completed? What are some of the similarities of your previous projects to your proposal?
 
 
-## About Yourself
+### About Yourself
 Describe any plans you have for the summer in addition to GSoC.
 
 Describe your preferred communication and collaboration style?
 
 In less than 3 sentences sentences, why should we pick YOU?
 
-## Project Abstract
+### Project Abstract
 Provide us with a brief project synopsis or top level summary of the work you propose.
 
 Be sure to include what is the project about and why is it important?
 
-## Project Description
+### Project Description
 How will you handle the project? Give a detailed description of your planned approach.
 
 Outline a tentative work plan to accomplish your project.
 
 Be sure to include a minimal set of deliverables and a detailed timeline. We suggest division per week or two-week period.
 
-## Communication Plan
+### Communication Plan
 How will you and the mentors keep in contact? (Via weekly Hangouts/Skype calls, via email, via chat…?)
 
 # Project Ideas
