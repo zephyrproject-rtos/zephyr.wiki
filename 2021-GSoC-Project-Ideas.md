@@ -27,7 +27,7 @@ Below are links to guides and other helpful documentation.
 
 Thank you for considering working with the Zephyr Project as part for GSoC 2021. We are looking forward to considering your proposals and learning more from you. Your proposal should be as technically specific as possible to be understood by the technical lead and as well written as possible to be read by a programmer in an unrelated domain. Try to include all relevant details for the project idea you are proposing.
 
-## Contact Information
+### Contact Information
 Full name:
 
 Email:
