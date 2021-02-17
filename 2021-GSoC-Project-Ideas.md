@@ -23,6 +23,20 @@ Below are links to guides and other helpful documentation.
 
 * [Getting Started Guide](https://docs.zephyrproject.org/latest/getting_started/index.html)
 
+* [Asking for Help Tips](https://docs.zephyrproject.org/latest/guides/getting-help.html)
+
+* Source Code: zephyrproject-rtos/zephyr is the main repository; elixir.bootlin.com/zephyr/latest/source contains a searchable index
+
+* [Releases](zephyrproject-rtos/zephyr/releases)
+
+* [Samples and Example Code](https://docs.zephyrproject.org/latest/samples/index.html)
+
+* Nightly CI Build Status: lists.zephyrproject.org/g/builds The builds@lists.zephyrproject.org mailing list archives the CI (shippable) nightly build results.
+
+* [Zephyr Github Wiki](https://github.com/zephyrproject-rtos/zephyr/wiki)
+
+* [Zephyr Project Website](zephyrproject.org)
+
 # Project Ideas
 
 ### [Enable Interactive Zephyr Test Suite](https://github.com/zephyrproject-rtos/zephyr/issues/32314)
