@@ -13,15 +13,15 @@ Zephyr Project has a number of resources and tools available to help get you sta
 
 Below are links to guides and other helpful documentation.
 
-[Community Guidelines](https://zephyrproject.org/community/#community-guidelines)
+* [Community Guidelines](https://zephyrproject.org/community/#community-guidelines)
 
-[How to contribute](https://zephyrproject.org/developer-resources/#how-to-contribute)
+* [How to contribute](https://zephyrproject.org/developer-resources/#how-to-contribute)
 
-[Contributor Guidelines](https://docs.zephyrproject.org/latest/contribute/index.html#)
+* [Contributor Guidelines](https://docs.zephyrproject.org/latest/contribute/index.html#)
 
-[Documentation](https://docs.zephyrproject.org/latest/)
+* [Documentation](https://docs.zephyrproject.org/latest/)
 
-[Getting Started Guide](https://docs.zephyrproject.org/latest/getting_started/index.html)
+* [Getting Started Guide](https://docs.zephyrproject.org/latest/getting_started/index.html)
 
 # Project Ideas
 
