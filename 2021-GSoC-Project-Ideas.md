@@ -35,3 +35,4 @@ Below are links to guides and other helpful documentation.
 
 ### [Enable Interactive Zephyr Test Suite](https://github.com/zephyrproject-rtos/zephyr/issues/32314)
 ### [Transplantation for embarc_mli](https://github.com/zephyrproject-rtos/zephyr/issues/32445)
+### [Arduino module based on Zephyr](https://github.com/zephyrproject-rtos/zephyr/issues/32621)
