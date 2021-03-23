@@ -37,6 +37,14 @@ None
 * [nrf9160dk_nrf9160](https://docs.zephyrproject.org/latest/boards/arm/nrf9160dk_nrf9160/doc/index.html)
 * [nrf5240pdk_nrf5340_cpuapp](https://docs.zephyrproject.org/latest/boards/arm/nrf5240pdk_nrf5340_cpuapp/doc/index.html)
 
+**STMicroelectronics Supporting board test list**
+
+* [nucleo_f103rb](https://docs.zephyrproject.org/latest/boards/arm/nucleo_f103rb/doc/index.html)
+* [nucleo_f429zi](https://docs.zephyrproject.org/latest/boards/arm/nucleo_f429zi/doc/index.html)
+* [nucleo_f746zg](https://docs.zephyrproject.org/latest/boards/arm/nucleo_f746zg/doc/index.html)
+* [disco_l475_iot1](https://docs.zephyrproject.org/latest/boards/arm/disco_l475_iot1/doc/index.html)
+* [nucleo_g071rb](https://docs.zephyrproject.org/latest/boards/arm/nucleo_g071rb/doc/index.html)
+* [nucleo_wb55rg](https://docs.zephyrproject.org/latest/boards/arm/nucleo_wb55rg/doc/index.html)
 
 ***
 
