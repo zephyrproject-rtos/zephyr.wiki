@@ -44,7 +44,7 @@ None
 * [nucleo_f746zg](https://docs.zephyrproject.org/latest/boards/arm/nucleo_f746zg/doc/index.html)
 * [disco_l475_iot1](https://docs.zephyrproject.org/latest/boards/arm/disco_l475_iot1/doc/index.html)
 * [nucleo_g071rb](https://docs.zephyrproject.org/latest/boards/arm/nucleo_g071rb/doc/index.html)
-* [nucleo_wb55rg](https://docs.zephyrproject.org/latest/boards/arm/nucleo_wb55rg/doc/index.html)
+* [nucleo_wb55rg](https://docs.zephyrproject.org/latest/boards/arm/nucleo_wb55rg/doc/nucleo_wb55rg.html)
 
 ***
 
