@@ -20,7 +20,20 @@ None
 * [frdm_k64f](https://docs.zephyrproject.org/latest/boards/arm/frdm_k64f/doc/index.html)
 * [mimxrt1050_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1050_evk/doc/index.html)
 * [sam_e70_xplained](https://docs.zephyrproject.org/latest/boards/arm/sam_e70_xplained/doc/index.html)
+
+**Synopsys Supporting board test list**
+
 * [iotdk](https://docs.zephyrproject.org/latest/boards/arc/iotdk/doc/index.html)
+* [emsdp](https://docs.zephyrproject.org/latest/boards/arc/emsdp/doc/index.html)
+* [hsdk](https://docs.zephyrproject.org/latest/boards/arc/hsdk/doc/index.html)
+* [em_starterkit](https://docs.zephyrproject.org/latest/boards/arc/em_starterkit/doc/index.html)
+* [em_starterkit_em7d_v22](https://docs.zephyrproject.org/latest/boards/arc/em_starterkit/doc/index.html)
+* [nsim_em](https://docs.zephyrproject.org/latest/boards/arc/nsim/doc/index.html)
+* [nsim_em7d_v22](https://docs.zephyrproject.org/latest/boards/arc/nsim/doc/index.html)
+* [nsim_hs](https://docs.zephyrproject.org/latest/boards/arc/nsim/doc/index.html)
+* [nsim_sem](https://docs.zephyrproject.org/latest/boards/arc/nsim/doc/index.html)
+* [nsim_sem_mpu_stack_guard](https://docs.zephyrproject.org/latest/boards/arc/nsim/doc/index.html)
+* [nsim_hs_smp](https://docs.zephyrproject.org/latest/boards/arc/nsim/doc/index.html)
 
 **NXP Supporting board test list**
 
