@@ -32,9 +32,9 @@ Do not hesitate to ask questions. Please use the github issues associated with e
 
 The Zephyr Project is committed to making our [project documentation](https://docs.zephyrproject.org/) effective and approachable.  There are areas though, where we know we can improve.   These projects reflect some of the areas already identified, but there are likely others.  If see opportunities for further improvements, we welcome your project suggestions as well.
 
-* Implement User Experience Study Document Recommendations
-* Modularize the Zephyr Documentation
-* Create a User Guide for Debugging Zephyr Applications
+* [Implement User Experience Study Document Recommendations](https://docs.google.com/document/d/1iBuugMhIyOYmEefhL8Kpe9TAVK8lHol89pGkM4oH1tE/edit#)
+* [Modularize Zephyr Documentation](https://docs.google.com/document/d/1E_kgzfKnbHZ0Hqz9pp-rp2G3z5sqfygvcJieL6P2f6s/edit#)
+* [Create a User Guide for Debugging Zephyr Applications](https://docs.google.com/document/d/1FJh3m59QG_AfKngNpRQjdOUKRc0UBgvJTQdmy0ptNfQ/edit#)
 
  
 ## Organization Administrators
