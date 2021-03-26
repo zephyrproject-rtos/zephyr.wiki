@@ -1,4 +1,4 @@
-# Google Season Of Docs 2021 Zephyr Project 
+# 2021 Zephyr Project 
 
 
 ## Overview
