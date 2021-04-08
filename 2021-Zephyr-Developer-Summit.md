@@ -32,6 +32,8 @@ This **free virtual event** will feature two tracks:
 > > BOF topics<br>
 > > Lightning talk on something cool in Zephyr you want to share<br>
 
+***
+
 ## Key Dates
 * April 7: Call for Papers (CFP) Opens: [https://forms.gle/i637wnnBp9ahrnc37](https://forms.gle/i637wnnBp9ahrnc37)
 * April 20: CFP Closes
@@ -39,3 +41,5 @@ This **free virtual event** will feature two tracks:
 * May 5: Registration Opens
 * June 4: Registration Closes
 * June 8 - 10: Event Dates
+
+***
