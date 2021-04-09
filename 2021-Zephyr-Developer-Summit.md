@@ -43,3 +43,14 @@ This **free virtual event** will feature two tracks:
 * June 8 - 10: Event Dates
 
 ***
+
+## A Special Thanks to our Programming Committee
+* Anas Nashif, Intel
+* Carles Cufi, Nordic Semiconductor
+* Jonathan Beri, Golioth
+* Maureen Helm, NXP
+* Olof Johansson, Facebook
+
+***
+
+
