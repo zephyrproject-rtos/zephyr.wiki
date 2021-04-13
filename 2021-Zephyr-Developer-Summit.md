@@ -1,5 +1,6 @@
 ## Event Dates: Tuesday, June 8 - Thursday, June 10, 2021
 
+![2021 Zephyr Developer Summit](https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/04/Zephyr_DevSummit21.jpg)
 
 ***
 
