@@ -49,6 +49,7 @@ This **free virtual event** will feature two tracks:
 * Anas Nashif, Intel
 * Carles Cufi, Nordic Semiconductor
 * Jonathan Beri, Golioth
+* Keith Short, Google
 * Maureen Helm, NXP
 * Olof Johansson, Facebook
 
