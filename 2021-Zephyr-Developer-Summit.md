@@ -46,9 +46,9 @@
 
 ***
 
-This **free virtual event** will feature two tracks:
+This **free virtual event** will feature three tracks:
 
-### **Track A: Mini-conference** (each will be 120 minutes in length)
+### **Track A: Mini-Conference**
 * This track is designed to let the organizer(s) focus on discussing an open topic with the other key participants.  A successful mini-conference outlines a problem and provides sufficient background so participants can engage in effective discussion.   Examples where this style is used:  Linux Plumbers, Conference Fishbowl Sessions, extended BOF etc.  Goal here is to have an effective discussion session and make progress on an outstanding problem.
 * Some possible topic areas could include:<br>
 > > Firmware<br>
@@ -58,7 +58,7 @@ This **free virtual event** will feature two tracks:
 > > Toolchain<br>
 > > Topics identified in 2020 developer survey<br>
 
-### **Track B: Presentations.** (choice of 30 or 60 minutes in length or lighting talks)
+### **Track B: User/Ecosystem Track**
 * This is designed for sharing knowledge and providing context for other discussions.
 * Some possible topic ideas include:
 > > How is Zephyr being used in products<br>
@@ -71,13 +71,15 @@ This **free virtual event** will feature two tracks:
 > > BOF topics<br>
 > > Lightning talk on something cool in Zephyr you want to share<br>
 
+### **Track C: Contributor Track**
+
 ***
 
 ## Key Dates
-* April 7: Call for Papers (CFP) Opens: [https://forms.gle/i637wnnBp9ahrnc37](https://forms.gle/i637wnnBp9ahrnc37)
+* April 7: Call for Papers (CFP) Opens
 * April 20: CFP Closes
 * May 5: Registration Opens
-* By May 7: Schedule Announcement (expanded details will be posted to this Wiki page)
+* By May 7: Schedule Announcement
 * June 4: Registration Closes
 * June 8 - 10: Event Dates
 
