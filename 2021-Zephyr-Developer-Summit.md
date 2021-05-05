@@ -3,6 +3,8 @@
 ![2021 Zephyr Developer Summit](https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/04/Zephyr_DevSummit21_Assets_v1_noreg2.jpg)
 
 ***
+**REGISTER TODAY AT:  [https://forms.gle/umRgx98MryFjumLW6](https://forms.gle/umRgx98MryFjumLW6)**
+***
 # Tuesday, June 8
 |PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
 |-----|-----|-----|-----|-----|
