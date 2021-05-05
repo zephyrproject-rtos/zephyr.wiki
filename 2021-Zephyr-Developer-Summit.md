@@ -3,8 +3,46 @@
 ![2021 Zephyr Developer Summit](https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/04/Zephyr_DevSummit21_Assets_v1_noreg2.jpg)
 
 ***
+# Tuesday, June 8
+|PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
+|-----|-----|-----|-----|-----|
+|7:00AM|4:00PM|TBA|TBA|TBA|
+|7:30AM|4:30PM|cont'd|TBA|TBA|
+|8:00AM|5:00PM|cont'd|TBA|TBA|
+|8:30AM|5:30PM|cont'd|TBA|TBA|
+|9:00AM|6:00PM|Break|Break|Break|
+|9:30AM|6:30PM|TBA|TBA|TBA|
+|10:00AM|7:00PM|TBA|TBA|TBA|
+|10:30AM|7:30PM|TBA|TBA|TBA|
+|11:00AM|8:00PM|TBA|TBA|TBA|
 
-__Call for Papers is Now Open: https://forms.gle/i637wnnBp9ahrnc37 (closes April 20).__
+# Wednesday, June 9
+|PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
+|-----|-----|-----|-----|-----|
+|7:00AM|4:00PM|TBA|TBA|TBA|
+|7:30AM|4:30PM|TBA|TBA|TBA|
+|8:00AM|5:00PM|TBA|TBA|TBA|
+|8:30AM|5:30PM|TBA|TBA|TBA|
+|9:00AM|6:00PM|Break|Break|Break|
+|9:30AM|6:30PM|TBA|TBA|TBA|
+|10:00AM|7:00PM|TBA|TBA|TBA|
+|10:30AM|7:30PM|TBA|TBA|TBA|
+|11:00AM|8:00PM|TBA|TBA|TBA|
+
+# Thursday, June 10
+|PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
+|-----|-----|-----|-----|-----|
+|7:00AM|4:00PM|TBA|TBA|TBA|
+|7:30AM|4:30PM|TBA|TBA|TBA|
+|8:00AM|5:00PM|TBA|TBA|TBA|
+|8:30AM|5:30PM|TBA|TBA|TBA|
+|9:00AM|6:00PM|Break|Break|Break|
+|9:30AM|6:30PM|TBA|TBA|TBA|
+|10:00AM|7:00PM|TBA|TBA|TBA|
+|10:30AM|7:30PM|Closing Keynote Panel|<<<|<<<|
+|11:00AM|8:00PM|Closing Keynote Panel|<<<|<<<|
+
+
 
 ***
 
@@ -38,8 +76,8 @@ This **free virtual event** will feature two tracks:
 ## Key Dates
 * April 7: Call for Papers (CFP) Opens: [https://forms.gle/i637wnnBp9ahrnc37](https://forms.gle/i637wnnBp9ahrnc37)
 * April 20: CFP Closes
-* May 5: Schedule Announcement (expanded details will be posted to this Wiki page)
 * May 5: Registration Opens
+* By May 7: Schedule Announcement (expanded details will be posted to this Wiki page)
 * June 4: Registration Closes
 * June 8 - 10: Event Dates
 
