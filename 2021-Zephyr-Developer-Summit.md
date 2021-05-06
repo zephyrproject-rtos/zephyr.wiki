@@ -5,6 +5,8 @@
 ***
 **REGISTER TODAY AT:  [https://forms.gle/umRgx98MryFjumLW6](https://forms.gle/umRgx98MryFjumLW6)**
 ***
+## Draft Schedule - Subject to change
+***
 # Tuesday, June 8
 |PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
 |-----|-----|-----|-----|-----|
