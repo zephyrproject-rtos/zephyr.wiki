@@ -80,7 +80,7 @@ This **free virtual event** will feature three tracks:
 ## Key Dates
 * April 7: Call for Papers (CFP) Opens
 * April 20: CFP Closes
-* May 5: Registration Opens
+* May 5: Registration Opens > Register at [https://forms.gle/umRgx98MryFjumLW6](https://forms.gle/umRgx98MryFjumLW6)
 * By May 7: Schedule Announcement
 * June 4: Registration Closes
 * June 8 - 10: Event Dates
