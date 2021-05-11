@@ -41,7 +41,7 @@
 |8:00AM|5:00PM|cont'd|Using Zephyr RTOS in an end-to-end IPv6 IoT solution - Jan Geldmacher|Energy-Efficient Zephyr Device Testing System - Chris Vondrachek|
 |8:30AM|5:30PM|cont'd|Taking Zephyr RTOS to the Virtual Edge - Rob Woolley|cont'd|
 |9:00AM|6:00PM|Break|Break|Break|
-|9:30AM|6:30PM|open|Best Practices for Debugging Devices with Zephyr Quickly - Chris Coleman|Developing Hardware for Zephyr - Jared Wolff|
+|9:30AM|6:30PM|open|Best Practices for Debugging Devices with Zephyr Quickly - Chris Coleman and Luka Mustafa|Developing Hardware for Zephyr - Jared Wolff|
 |10:00AM|7:00PM|open|cont'd|Should you make a module? - Jonathan Beri|
 |10:30AM|7:30PM|Closing Keynote: Commercializing Firmware Based on the Zephyr OS|<<<|<<<|
 |11:00AM|8:00PM|cont'd|<<<|<<<|
