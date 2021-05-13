@@ -36,7 +36,7 @@
 # Thursday, June 10
 |PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
 |-----|-----|-----|-----|-----|
-|7:00AM|4:00PM|Common application configuration for boards Mini-Conference|Laird Connectivity’s development journey within Zephyr RTOS and its enablement of faster time to market for wireless product development. - Jonathan Kaye|Integrating RISC-V PMP Support in Zephyr - Kevin Hilman|
+|7:00AM|4:00PM|Common application configuration for boards Mini-Conference|open|Integrating RISC-V PMP Support in Zephyr - Kevin Hilman|
 |7:30AM|4:30PM|cont'd|Using CI-based workflow with Renode in bringing TensorFlow Lite to Zephyr - Peter Zierhoffer|cont'd|
 |8:00AM|5:00PM|cont'd|Using Zephyr RTOS in an end-to-end IPv6 IoT solution - Jan Geldmacher|Energy-Efficient Zephyr Device Testing System - Chris Vondrachek|
 |8:30AM|5:30PM|cont'd|Taking Zephyr RTOS to the Virtual Edge - Rob Woolley|cont'd|
