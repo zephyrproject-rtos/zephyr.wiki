@@ -31,14 +31,14 @@
 |9:30AM|6:30PM|Zephyr for Power Electronics Mini-Conference|Using Visual Trace Diagnostic on Zephyr Applications - Johan Kraft|Demand Paging: when software is bigger than available memory - Daniel Leung|
 |10:00AM|7:00PM|cont'd|Coredump: a brief introduction and demo - Daniel Leung|cont'd|
 |10:30AM|7:30PM|cont'd|Micropython binding to LVGL in Zephyr OS - Zuzana Miklánková|Zephyr Developer Environments (Birds of Feather discussion topic) - Lauren Murphy|
-|11:00AM|8:00PM|cont'd|Lightning Talks: Open-Source Soup - Zephyr + RISC-V + Open FPGA|cont'd|
+|11:00AM|8:00PM|cont'd|Lightning Talks: Open-Source FPGA Soup: Zephyr & RISC-V|cont'd|
 
 # Thursday, June 10
 |PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
 |-----|-----|-----|-----|-----|
 |7:00AM|4:00PM|Common application configuration for boards Mini-Conference|open|Integrating RISC-V PMP Support in Zephyr - Kevin Hilman|
 |7:30AM|4:30PM|cont'd|Using CI-based workflow with Renode in bringing TensorFlow Lite to Zephyr - Peter Zierhoffer|cont'd|
-|8:00AM|5:00PM|cont'd|Using Zephyr RTOS in an end-to-end IPv6 IoT solution - Jan Geldmacher|Energy-Efficient Zephyr Device Testing System - Chris Vondrachek|
+|8:00AM|5:00PM|cont'd|Using Zephyr RTOS in an end-to-end IPv6 IoT solution - Jan Geldmacher|Energy-Efficient Device Testing with Zephyr - Chris Vondrachek|
 |8:30AM|5:30PM|cont'd|Taking Zephyr RTOS to the Virtual Edge - Rob Woolley|cont'd|
 |9:00AM|6:00PM|Break|Break|Break|
 |9:30AM|6:30PM|open|Best Practices for Debugging Devices with Zephyr Quickly - Chris Coleman and Luka Mustafa|Developing Hardware for Zephyr - Jared Wolff|
