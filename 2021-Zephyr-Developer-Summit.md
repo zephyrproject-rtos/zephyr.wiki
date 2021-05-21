@@ -31,7 +31,7 @@
 |9:30AM|6:30PM|Zephyr for Power Electronics Mini-Conference|Using Visual Trace Diagnostic on Zephyr Applications - Johan Kraft|Demand Paging: when software is bigger than available memory - Daniel Leung|
 |10:00AM|7:00PM|cont'd|Coredump: a brief introduction and demo - Daniel Leung|cont'd|
 |10:30AM|7:30PM|cont'd|Micropython binding to LVGL in Zephyr OS - Zuzana Miklánková|Zephyr Developer Environments (Birds of Feather discussion topic) - Lauren Murphy|
-|11:00AM|8:00PM|cont'd|Lightning Talks: Open-Source FPGA Soup: Zephyr & RISC-V|cont'd|
+|11:00AM|8:00PM|cont'd|Open-Source FPGA Soup: Zephyr & RISC-V - Chris Vondrachek|cont'd|
 
 # Thursday, June 10
 |PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
