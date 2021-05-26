@@ -31,7 +31,7 @@ This shows how the phases and milestones of one release overlap with those of th
 | M1      | 2021/12/11  |              |              |
 | M2      | 2021/01/22  | 2021/05/07   | 2021/08/27   | 
 | M3      | 2021/02/05  | 2021/05/21   | 2021/09/24   |
-| M4      | 2021/02/12  | 2021/05/28   | 2021/10/15   |
+| M4      | 2021/02/12  | 2021/06/04   | 2021/10/15   |
 
 In italic, actual schedule.<br>
 
