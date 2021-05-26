@@ -7,75 +7,8 @@
 ***
 ## Draft Schedule - Subject to change
 ***
-# Tuesday, June 8
-|PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
-|-----|-----|-----|-----|-----|
-|7:00AM|4:00PM|Testing Mini-Conference|Zephyr Power Management 101 - Flavio Ceolin|The ESP32 Status on Zephyr - Ricardo Tafas + ESP32: early experiences from the field - Jonathan Beri|
-|7:30AM|4:30PM|cont'd|cont'd|cont'd|
-|8:00AM|5:00PM|cont'd|USB support in Zephyr - Johann Fischer|Weaving Xtensa Yarns with Zephyr, Notes on an Idiosyncratic Architecture - Andy Ross|
-|8:30AM|5:30PM|cont'd|cont'd|cont'd|
-|9:00AM|6:00PM|Break|Break|Break|
-|9:30AM|6:30PM|Safety Mini-Conference|Logging subsystem overview - Krzysztof Chruściński|Golioth: connecting Zephyr-based devices to the cloud - Jonathan Beri|
-|10:00AM|7:00PM|cont'd|cont'd|cont'd|
-|10:30AM|7:30PM|cont'd|A deep dive into the Zephyr 2.5 device model - Marti Bolivar|Machine Learning with TensorFlow Lite Micro on Zephyr - Lauren Murphy|
-|11:00AM|8:00PM|cont'd|cont'd|cont'd|
-
-# Wednesday, June 9
-|PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
-|-----|-----|-----|-----|-----|
-|7:00AM|4:00PM|Device Management Mini-Conference|Real Time in the Real World, Scheduler Details for Practical Problems - Andy Ross|Securing MCUBoot in 5 minutes or less - Jared Wolff|
-|7:30AM|4:30PM|cont'd|cont'd|Using OPC UA with Zephyr - Vincent Lacroix|
-|8:00AM|5:00PM|cont'd|Using Zephyr for hard real-time applications: motor control - Gerard Marull Paretas|Trusted Firmware M in Zephyr - Kevin Townsend|
-|8:30AM|5:30PM|cont'd|cont'd|open|
-|9:00AM|6:00PM|Break|Break|Break|
-|9:30AM|6:30PM|Zephyr for Power Electronics Mini-Conference|Using Visual Trace Diagnostic on Zephyr Applications - Johan Kraft|Demand Paging: when software is bigger than available memory - Daniel Leung|
-|10:00AM|7:00PM|cont'd|Coredump: a brief introduction and demo - Daniel Leung|cont'd|
-|10:30AM|7:30PM|cont'd|Micropython binding to LVGL in Zephyr OS - Zuzana Miklánková|Zephyr Developer Environments (Birds of Feather discussion topic) - Lauren Murphy|
-|11:00AM|8:00PM|cont'd|Open-Source FPGA Soup: Zephyr & RISC-V - Chris Vondrachek|cont'd|
-
-# Thursday, June 10
-|PDT|CEST|Mini-Conference|User/Ecosystem Track|Contributor Track|
-|-----|-----|-----|-----|-----|
-|7:00AM|4:00PM|Common application configuration for boards Mini-Conference|open|Integrating RISC-V PMP Support in Zephyr - Kevin Hilman|
-|7:30AM|4:30PM|cont'd|Using CI-based workflow with Renode in bringing TensorFlow Lite to Zephyr - Peter Zierhoffer|cont'd|
-|8:00AM|5:00PM|cont'd|Using Zephyr RTOS in an end-to-end IPv6 IoT solution - Jan Geldmacher|Energy-Efficient Device Testing with Zephyr - Chris Vondrachek|
-|8:30AM|5:30PM|cont'd|Taking Zephyr RTOS to the Virtual Edge - Rob Woolley|cont'd|
-|9:00AM|6:00PM|Break|Break|Break|
-|9:30AM|6:30PM|open|Best Practices for Debugging Devices with Zephyr Quickly - Chris Coleman and Luka Mustafa|Developing Hardware for Zephyr - Jared Wolff|
-|10:00AM|7:00PM|open|cont'd|Should you make a module? - Jonathan Beri|
-|10:30AM|7:30PM|Closing Keynote Panel: Commercializing Firmware Based on the Zephyr OS|<<<|<<<|
-|11:00AM|8:00PM|cont'd|<<<|<<<|
-
-
-
+![https://zephyrproject.org/wp-content/uploads/sites/38/2021/05/Screen-Shot-2021-05-25-at-4.40.34-PM.png](https://zephyrproject.org/wp-content/uploads/sites/38/2021/05/Screen-Shot-2021-05-25-at-4.40.34-PM.png)
 ***
-
-This **free virtual event** will feature three tracks:
-
-### **Track A: Mini-Conference**
-* This track is designed to let the organizer(s) focus on discussing an open topic with the other key participants.  A successful mini-conference outlines a problem and provides sufficient background so participants can engage in effective discussion.   Examples where this style is used:  Linux Plumbers, Conference Fishbowl Sessions, extended BOF etc.  Goal here is to have an effective discussion session and make progress on an outstanding problem.
-* Some possible topic areas could include:<br>
-> > Firmware<br>
-> > Modules<br>
-> > Networking Stack<br>
-> > Power Management<br>
-> > Toolchain<br>
-> > Topics identified in 2020 developer survey<br>
-
-### **Track B: User/Ecosystem Track**
-* This is designed for sharing knowledge and providing context for other discussions.
-* Some possible topic ideas include:
-> > How is Zephyr being used in products<br>
-> > Demos of tools working with Zephyr<br>
-> > Overview of proposed technologies for inclusion<br>
-> > Summary of what’s happening in subsystems<br>
-> > Updates on west, modules, runtimes, etc.<br>
-> > Security & Safety team updates<br>
-> > Test infrastructure Improvements<br>
-> > BOF topics<br>
-> > Lightning talk on something cool in Zephyr you want to share<br>
-
-### **Track C: Contributor Track**
 
 ***
 
