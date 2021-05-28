@@ -7,7 +7,7 @@
 ***
 ## Draft Schedule - Subject to change
 ***
-![https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/05/Screen-Shot-2021-05-26-at-7.44.01-PM.png](https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/05/Screen-Shot-2021-05-26-at-7.44.01-PM.png)
+![https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/05/Screen-Shot-2021-05-28-at-12.52.10-PM.png](https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/05/Screen-Shot-2021-05-28-at-12.52.10-PM.png)
 ***
 
 ***
