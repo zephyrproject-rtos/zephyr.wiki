@@ -5,8 +5,6 @@
 ***
 **REGISTER TODAY AT:  [https://forms.gle/umRgx98MryFjumLW6](https://forms.gle/umRgx98MryFjumLW6)**
 ***
-## Draft Schedule - Subject to change
-***
 ![https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/06/Screen-Shot-2021-06-04-at-1.36.43-PM.png](https://www.zephyrproject.org/wp-content/uploads/sites/38/2021/06/Screen-Shot-2021-06-04-at-1.36.43-PM.png)
 ***
 
