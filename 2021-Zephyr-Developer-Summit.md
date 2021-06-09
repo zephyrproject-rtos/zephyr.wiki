@@ -5,7 +5,7 @@
 ***
 **Registration for the Zephyr Developer Summit 2021 has closed. Recordings from the event will be posted to the Zephyr Project YouTube channel: https://www.youtube.com/c/ZephyrProject**
 ***
-![https://zephyrproject.org/wp-content/uploads/sites/38/2021/06/Screen-Shot-2021-06-07-at-5.31.38-PM.png](https://zephyrproject.org/wp-content/uploads/sites/38/2021/06/Screen-Shot-2021-06-07-at-5.31.38-PM.png)
+![https://zephyrproject.org/wp-content/uploads/sites/38/2021/06/Screen-Shot-2021-06-09-at-1.48.43-PM.png](https://zephyrproject.org/wp-content/uploads/sites/38/2021/06/Screen-Shot-2021-06-09-at-1.48.43-PM.png)
 ***
 
 ***
