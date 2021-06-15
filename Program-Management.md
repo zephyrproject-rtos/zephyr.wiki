@@ -23,15 +23,26 @@ This shows how the phases and milestones of one release overlap with those of th
 
 ## Actual and planned milestone dates
 
-| Version | 2.5         | 2.6          | 2.7 (LTS2)   |
-|---------|-------------|--------------|--------------|
-| P0      | 2020/06/10  |              |              |
-| P1      | 2020/08/07  |              |              |
-| M0      | 2020/09/27  |              |              |
-| M1      | 2021/12/11  |              |              |
-| M2      | 2021/01/22  | 2021/05/07   | 2021/08/27   | 
-| M3      | 2021/02/05  | 2021/05/21   | 2021/09/24   |
-| M4      | 2021/02/12  | 2021/06/04   | 2021/10/15   |
+| Version | 2.5         | 2.6          | 2.7 (LTS2)   | 3.0          |
+|---------|-------------|--------------|--------------|--------------|
+| M0      | 2020/09/27  |              |              |              |
+| M1      | 2021/12/11  |              |              |              |
+| M2      | 2021/01/22  | 2021/05/07   | 2021/08/27   |              | 
+| M3      | 2021/02/05  | 2021/05/21   | 2021/09/24   |              |
+| M4      | 2021/02/12  | 2021/06/04   | 2021/10/15   | 2022/02/11   |
+
+
+2.7 Release (LTS) Details:
+
+- Feature Freeze: August 27th, 2021
+- Code Freeze: September 24th, 2021 and master opens for 3.0
+- Release Date: October 15th, 2021
+
+3.0 Release:
+
+- Master open for 3.0: September 24th
+- Release Date: February 11th, 2022
+
 
 In italic, actual schedule.<br>
 
