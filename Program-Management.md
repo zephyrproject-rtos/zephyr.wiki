@@ -35,7 +35,7 @@ This shows how the phases and milestones of one release overlap with those of th
 2.7 Release (LTS) Details:
 
 - Feature Freeze: August 27th, 2021
-- Code Freeze: October 8th, 2021 and master opens for 3.0
+- Code Freeze: September 24th, 2021 and master opens for 3.0
 - Release Date: October 15th, 2021
 
 3.0 Release:
