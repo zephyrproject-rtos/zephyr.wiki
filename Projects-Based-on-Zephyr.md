@@ -8,6 +8,7 @@ The following Zephyr based projects are available under an [OSI approved](https:
 * [Libre Solar Charge Controller Firmware](https://github.com/LibreSolar/charge-controller-firmware)
 * [Laird Connectivity Sentrius MG100 Gateway firmware](https://github.com/LairdCP/MG100_firmware)
 * [Open Source Watch toolkit](https://github.com/najnesnaj/pinetime-zephyr)
+* [Golioth SDK for Zephyr](https://github.com/golioth/zephyr-sdk)
 
 ## Other
 The following Zephyr based projects are available under various other licenses not approved by the OSI:
