@@ -21,10 +21,10 @@
 
 * [Questions](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion)
 
-* [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Amain+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
+* [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
-* [Passing PRs requiring review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Amain+review%3Arequired+status%3Asuccess+-label%3ADNM+draft%3Afalse)
+* [Passing PRs requiring review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
-* [Passing PRs for v2.7.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Amain+milestone%3Av2.7.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
+* [Passing PRs for v2.7.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+milestone%3Av2.7.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
-* [Approved passing PRs ready for merge for v2.7.0](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Amain+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse++milestone%3Av2.7.0)
+* [Approved passing PRs ready for merge for v2.7.0](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse++milestone%3Av2.7.0)
