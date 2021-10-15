@@ -9,6 +9,7 @@ The following Zephyr based projects are available under an [OSI approved](https:
 * [Laird Connectivity Sentrius MG100 Gateway firmware](https://github.com/LairdCP/MG100_firmware)
 * [Open Source Watch toolkit](https://github.com/najnesnaj/pinetime-zephyr)
 * [Golioth SDK for Zephyr](https://github.com/golioth/zephyr-sdk)
+* [Anjay LwM2M Library for Zephyr](https://github.com/AVSystem/Anjay-zephyr)
 
 ## Other
 The following Zephyr based projects are available under various other licenses not approved by the OSI:
