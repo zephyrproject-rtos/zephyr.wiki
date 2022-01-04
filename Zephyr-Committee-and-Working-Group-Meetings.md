@@ -46,14 +46,14 @@ The weekly Zephyr API call serves as a discussion forum for stabilization and re
 This weekly meeting reviews and triages open issues and release progress.
 
 * Meets every Tuesday, 10AM-11AM (PT)
-* Chairperson: Maureen Helm (NXP)
+* Chairperson: Anas Nashif (Intel)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU1MmUyMzAtMjc4Yi00YjcwLTlhMWYtNGFkYzgwZDBjZDdl%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 
 ### Zephyr Dev Meeting
 This weekly meeting for discussion on design/development of Zephyr
 
 * Meets every Thursday, 8AM-9AM (PT)
-* Chairperson: Kumar Gala (Linaro)
+* Chairperson: Maureen Helm (Intel)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmMwZDAwMjQtNDQxOC00ZmI3LWEwNzYtNjc2OWI5ZmE0ZjIw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/15KUINNj7Re0GQiWYpqKvO5jgDw8oiQv3SGJfNHGaPOU/edit#heading=h.x36xe8bnwr9r)
 
@@ -61,7 +61,7 @@ This weekly meeting for discussion on design/development of Zephyr
 The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
 
 * Meets every Monday, 6AM-7AM (PT)
-* Chairperson: Hake Huang (NXP) and Maksim Masalski (Intel)
+* Chairperson: Hake Huang (NXP)
 * [Mailing list](https://lists.zephyrproject.org/g/testing-wg/topics)
 * [Calendar](https://lists.zephyrproject.org/g/testing-wg/calendar)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTcwYjc1M2ItYWFmMy00MTM1LTgxNDctM2ZmZGRlMTM5NjNk%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
@@ -80,7 +80,7 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 
 * When: 1st Tuesday of a month from 8AM-9AM (PT)
 * Next meeting: 2nd Feb, 2021
-* Chairperson: Jukka Rissanen (Intel)
+* Chairperson: Robert Lubos (Nordic Semiconductor)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDU5ODRkNzktZDBmNC00MDg5LWI2OWEtNzM0MGZjMDU0Yjgw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting Notes [online document](https://docs.google.com/document/d/1qFsOpvbyLzhflJbbv4Vl__497pKHDoUCy9hjAveyCX0)
 * [Shared Folder](https://drive.google.com/drive/folders/1j6d0FLeOjiMil1Ellb59AsfHdzuWdAAc?usp=sharing)
