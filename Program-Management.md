@@ -32,19 +32,6 @@ This shows how the phases and milestones of one release overlap with those of th
 | M4      | 2021/02/12  | 2021/06/04   | 2021/10/15   | 2022/02/11   | 2022/06/10  |
 
 
-2.7 Release (LTS) Details:
-
-- Feature Freeze: August 27th, 2021
-- main branch opens for 3.0 development: September 24th, 2021
-- Code Freeze: October 8th, 2021 
-- Release Date: October 15th, 2021
-
-3.0 Release:
-
-- Master open for 3.0: September 24th
-- Release Date: February 11th, 2022
-
-
 In italic, actual schedule.<br>
 
 Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
