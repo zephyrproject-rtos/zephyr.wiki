@@ -1,7 +1,7 @@
 **[Wiki Home](Home)**
 
 - [[2021 Zephyr Developer Summit]]
-- [[Zephyr Committee and Working Group Meetings]]
+- [[Zephyr Group Calendars]]
 - [[Zephyr Change Control Board (CCB)]]
 - [[Zephyr Group Calendars]]
 - [[Hackathons and Meetups]]
