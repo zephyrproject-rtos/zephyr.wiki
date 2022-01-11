@@ -32,10 +32,9 @@ This weekly meeting serves as discussion forum for coming up with and for follow
 ### Zephyr API meeting
 The weekly Zephyr API call serves as a discussion forum for stabilization and refining of Zephyr public APIs. Currently focusing in driver APIs but not limited to them.
 
-* Meets every Tuesday, 9AM-10AM (PT)
+* Meets every Tuesday, 8AM-9AM (PT)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWU2MjZlYWEtZDcwMi00MWQzLTgwMjEtNDdkYjQwMjBjMmFj%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
-* Meeting notes are posted in an [online document](https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk).
 * The API items are managed in a [GitHub Project](https://github.com/zephyrproject-rtos/zephyr/projects/18)
   * Note that a separate [project](https://github.com/zephyrproject-rtos/zephyr/projects/15) tracks the current status
     of the APIs, for informative purposes only
