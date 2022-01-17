@@ -59,7 +59,7 @@ This weekly meeting for discussion on design/development of Zephyr
 ### Testing Working Group
 The weekly Testing Working Group call serves as a discussion forum for discussions related to testing the Zephyr project.
 
-* Meets every Monday, 6AM-7AM (PT)
+* Meets every Thursday, 7AM-8AM (PT)
 * Chairperson: Hake Huang (NXP)
 * [Mailing list](https://lists.zephyrproject.org/g/testing-wg/topics)
 * [Calendar](https://lists.zephyrproject.org/g/testing-wg/calendar)
