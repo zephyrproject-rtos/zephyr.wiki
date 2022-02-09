@@ -5,6 +5,7 @@
 - [[Zephyr Change Control Board (CCB)]]
 - [[Hackathons and Meetups]]
 - [[Program Management]]
+- [[TSC Voting Process]]
 - [[Naming Conventions]]
 - [[Continuous Integration]]
 - [[Filters]]
