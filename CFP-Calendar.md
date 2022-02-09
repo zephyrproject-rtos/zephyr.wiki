@@ -3,6 +3,7 @@
 |Event|CFP Deadline|Event Dates|Event Location|Event + CFP Website|                                                                                                                                                                                                                                                                            
 |-----|------------|-----------|--------------|-------|
 |Embedded IoT World Conference|February 11, 2022|April 5 - 7, 2022|Santa Clara, CA|<li>https://tmt.knect365.com/embedded-iot-world/<li>https://tmt.knect365.com/embedded-iot-world/speaking-opportunities/|
+|Open Source North|February 25, 2022|May 24, 2022|St. Paul, MN|<li>https://opensourcenorth.com/<li>https://opensourcenorth.com/call-for-speaker-topics/|
 |cdCon|February 18, 2022|June 7 – 8, 2022|Austin, Texas + Virtual|<li>https://events.linuxfoundation.org/cdcon/<li>https://events.linuxfoundation.org/cdcon/program/cfp/|
 |Zephyr Developer Summit|March 4, 2022|June 7 - 9, 2022|Mountain View, CA + Virtual|<li>https://events.linuxfoundation.org/zephyr-developer-summit/<li>https://linuxfoundation.smapply.io/prog/zephyr_developer_summit_2022/|
 |embedded world 2022|CFP closed|June 21 - 23, 2022|Nuremberg, Germany|<li>https://www.embedded-world.de/en|
