@@ -14,6 +14,17 @@ Should a motion be deemed urgent by the TSC Chair, and assuming quorum requireme
 
 ***
 
+## Voting Options / Abstentions
+Voting Options: "Yes", "No" or "Abstain"
+
+Abstention: A vote cast to abstain shall not have any impact in the positive/yes/+1 nor negative/no/-1 direction of a voting process. An abstention is treated as a neutral zero and will reduce the voting pool to which the passage criteria is applied.
+
+Example: 34 eligible TSC voters. 3 abstain from a vote on a motion. The voting pool is reduced to 31. To pass a majority vote you would need 16 votes in favor to advance the motion (34-3 = 31 x 1/2 = 15.5 = 16) not the original 18. (34 x 1/2 = 17 = 18 for a majority)
+
+(TSC vote to adopt the above policy: https://lists.zephyrproject.org/g/tsc/message/321)
+
+***
+
 ## TSC Suspensions
 As noted under Section 8c of the [Project Charter](https://zephyrproject.org/wp-content/uploads/sites/38/2020/09/CLEAN-LF-Zephyr-Charter-20200624-effective-20200901.pdf), Voting rights for a representative who misses three consecutive meetings are subject to suspension and suspended representatives do not count towards the quorum requirement. A representative’s suspension will end and voting rights restored at the start of the next attended meeting.
 
