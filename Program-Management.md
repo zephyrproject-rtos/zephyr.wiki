@@ -53,8 +53,3 @@ The figures above still reflect a 3 month cadence which applies until and includ
 
 ## Schedule Details
 For more details about the project phases, milestones, etc. see [More Schedule Details](https://github.com/zephyrproject-rtos/zephyr/files/1561049/More.Schedule.Details.pdf)
-
-## TSC In-Meeting Voting
-For items requesting an in-meeting vote of the Zephyr Technical Steering Committee (TSC), assuming quorum requirements have been met, the default voting mechanism will be a verbal motion to determine if there is general consensus. If there are no objections to a motion being brought forward, general consensus is assumed and the motion passes. Should there be any objections raised, the vote will move to email, and be executed using the Voting Guidelines outlined in Section 8 of the [Project Charter](https://zephyrproject.org/wp-content/uploads/sites/38/2020/09/CLEAN-LF-Zephyr-Charter-20200624-effective-20200901.pdf).
-
-Should a motion be deemed urgent by the TSC Chair, and assuming quorum requirements have been met, the Chair may call for a roll call vote in-meeting.
