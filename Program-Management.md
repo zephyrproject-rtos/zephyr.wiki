@@ -29,7 +29,3 @@ The figures above still reflect a 3 month cadence which applies until and includ
 | M3      | 2018/03/02 | 2018/05/23 | 2018/08/29 | 2019/03/15  | 2019/09/03 | 2019/12/03 | 2020/02/29 | 2020/05/22 | *2020/09/24*
 | M4      | 2018/03/09 | 2018/05/30 | 2018/09/05 | 2019/04/16  | 2019/09/06 | 2019/12/09 | 2020/03/10 | 2020/05/29 | *2020/09/27*
 
-
-
-## Schedule Details
-For more details about the project phases, milestones, etc. see [More Schedule Details](https://github.com/zephyrproject-rtos/zephyr/files/1561049/More.Schedule.Details.pdf)
