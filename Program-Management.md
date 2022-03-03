@@ -1,25 +1,4 @@
-_To see larger versions of the images below, right-click on them and open them in a separate browser tab or window._
-
-## Schedule
-### Schedule Milestones
-The following graphic shows the timeline of phases and milestones associated with each release:
-
-![Schedule Milestones Graphic](https://user-images.githubusercontent.com/180017/55962232-79a38c80-5c3e-11e9-909a-b80e273b9ebd.png)
-
-This shows how the phases and milestones of one release overlap with those of the next release:
-
-![Overlapping Release Schedules Graphic](https://user-images.githubusercontent.com/180017/55962263-87f1a880-5c3e-11e9-94c6-710a6611b3bc.png)
-### Milestone Definitions
-
-| Milestone | Also Called                | Definition                                                                                                                                                                                                                                                                            |
-|-----------|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| P0        | Planning Kickoff           | <ul><li>Identify key features and track them in release plan                                                                                                                                                                                                                                                   |
-| P1        |                            | <ul><li>TSC Agrees on Major Features and Schedule                                                                                                                                                                                                                                     |
-| M0        | Merge Window Open          | <ul><li>All features, Sized, and Assigned <li>Merge Window Is Opened                                                                                                                                                                                                                  |
-| M1        | M1 Checkpoint              | <ul><li>Major Features Ready for Code Reviews<li>Test Plans Reviewed and Approved                                                                                                                                                                                                     |
-| M2        | Feature Merge Window Close | <ul><li>Feature Freeze<li>Feature Development Complete (including Code Reviews and Unit Tests Passing)<li>Features per release plan Implemented<li>Feature Merge Window Is Closed<li>Test Development Complete<li>Technical Documentation Created/Updated and Ready for Review<li>CCB Control Starts |
-| M3        | Code Freeze                | <ul><li>Code Freeze<li>Final RC Tagged and Built                                                                                                                                                                                                                                           |
-| M4        | Release                    | <ul><li>TSC Reviews the Release Criteria Report and Approves Release<li>Release Tagged<li>Make the Release                                                                                                                                                                           |
+Please see https://docs.zephyrproject.org/latest/development_process/release_process.html#release-procedure for the definition of the release process and release checkpoints and milestones.                                                                                                                        |
 
 ## Actual and planned milestone dates
 
