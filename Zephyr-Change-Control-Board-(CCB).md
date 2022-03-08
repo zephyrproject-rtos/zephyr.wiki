@@ -1,7 +1,7 @@
 Changes can be submitted to a stable and a released branch in 2 ways:
 
 - Directly submitted to the branch as a pull request with the **Backport** label
-- Pull requests to master with the special label **backport-v1.14-branch** (can be used with any branch) will automatically be back-ported to the specified branch (via the label) and a corresponding PR will created against that branch.
+- Pull requests to `main` with the special label **backport-vx.xx-branch** (can be used with any branch) will automatically be back-ported to the specified branch (via the label) and a corresponding PR will created against that branch.
 
 The following are the candidates for back-porting to stable branches and specifically the LTS branch:
 - Security Bug Fixes
