@@ -1,15 +1,26 @@
 Please see 
-https://docs.zephyrproject.org/latest/project/release_process.html#release-procedure for the definition of the release process and release checkpoints and milestones.                                                                                                                        |
+https://docs.zephyrproject.org/latest/project/release_process.html#release-procedure for the definition of the release process and release checkpoints and milestones.                                                                                                                       
+
 
 ## Actual and planned milestone dates
 
-| Version |  2.7 (LTS2)   | 3.0          | 3.1         |
-|---------|---------------|--------------|-------------|
-| M0      |               |              | 2022/02/22  |
-| M1      |               |              | 2022/03/15  |
-| M2      |  2021/08/27   | 2022/01/21   | 2022/05/13  |
-| M3      |  2021/10/08   | 2022/02/04   | 2022/05/27  |
-| M4      |  2021/10/15   | 2022/02/11   | 2022/06/03  |
+| Version        | 3.1         | 3.2 
+|----------------|-------------|------------
+| Planning       | 2022/02/22  | 
+| Review MS      | 2022/03/15  |
+| Announce       | 2022/05/13  | 2022/09/16
+| Feature Freeze | 2022/05/27  | 2022/09/23
+| RC2            | 2022/06/03  | 2022/09/30
+
+## Actual and planned milestone dates
+
+| Version |  2.7 (LTS2)   | 3.0          | 3.1       
+|---------|---------------|--------------|------------
+| M0      |               |              | 2022/02/22 
+| M1      |               |              | 2022/03/15
+| M2      |  2021/08/27   | 2022/01/21   | 2022/05/13
+| M3      |  2021/10/08   | 2022/02/04   | 2022/05/27
+| M4      |  2021/10/15   | 2022/02/11   | 2022/06/03
 
 
 
