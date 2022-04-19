@@ -2,7 +2,7 @@ Please see
 https://docs.zephyrproject.org/latest/project/release_process.html#release-procedure for the definition of the release process and release checkpoints and milestones.                                                                                                                       
 
 
-## Actual and planned milestone dates
+## Release milestone dates
 
 | Version        | 3.1         | 3.2 
 |----------------|-------------|------------
