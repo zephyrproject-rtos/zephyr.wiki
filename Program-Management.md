@@ -4,7 +4,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-proce
 
 ## Release milestone dates
 
-| Version        | 3.1         | 3.2 
+| Milestone      | 3.1         | 3.2 
 |----------------|-------------|------------
 | Planning       |             | 2022/08/12
 | Review MS      |             | 2022/09/02
