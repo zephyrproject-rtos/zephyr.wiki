@@ -6,8 +6,8 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-proce
 
 | Milestone      | 3.1         | 3.2 
 |----------------|-------------|------------
-| Planning       |             | 2022/08/12
-| Review MS      |             | 2022/09/02
+| Planning       |             | 2022/04/27
+| Review MS      |             | 2022/08/12
 | Announce       | 2022/05/06  | 2022/09/02
 | Feature Freeze | 2022/05/13  | 2022/09/09
 | RC2            | 2022/05/20  | 2022/09/16
