@@ -1,5 +1,5 @@
 Please see 
-https://docs.zephyrproject.org/latest/project/release_process.html#release-procedure for the definition of the release process and release checkpoints and milestones.                                                                                                                       
+https://docs.zephyrproject.org/latest/project/release_process.html#release-milestones for the definition of the release process and release checkpoints and milestones.                                                                                                                       
 
 
 ## Release milestone dates
