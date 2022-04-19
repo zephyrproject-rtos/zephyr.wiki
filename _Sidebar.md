@@ -4,7 +4,7 @@
 - [[Zephyr Group Calendars]]
 - [[Zephyr Change Control Board (CCB)]]
 - [[Hackathons and Meetups]]
-- [[Program Management]]
+- [[Release Management]]
 - [[TSC Voting Process]]
 - [[Naming Conventions]]
 - [[Continuous Integration]]
