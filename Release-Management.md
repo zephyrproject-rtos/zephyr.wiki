@@ -8,7 +8,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 |------------------------------------------|-------------|------------
 | Planning                                 |             | 2022/04/27
 | Review target milestones                 |             | 2022/08/12
-| Pre and Timeline Announcement            | 2022/05/06  | 2022/09/02
+| Release and Timeline Announcement        | 2022/05/06  | 2022/09/02
 | Feature Freeze (RC1)                     | 2022/05/13  | 2022/09/09
 | 2nd Release Candidate (RC2)              | 2022/05/20  | 2022/09/16
 | Hard Freeze (RC3)                        | 2022/05/27  | 2022/09/23
