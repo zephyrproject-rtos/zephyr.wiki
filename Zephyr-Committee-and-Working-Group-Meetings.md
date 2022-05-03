@@ -9,6 +9,11 @@ The latest information about the meetings, their schedule and the details to joi
 
 To subscribe to the Group Calendars for the meetings below, please follow instructions as outlined on https://github.com/zephyrproject-rtos/zephyr/wiki/Zephyr-Group-Calendars
 
+
+## Project Committees
+
+- [[Technical Steering Committee (TSC)]]
+
 ## Meetings
 
 ### Technical Steering Committee (TSC)
