@@ -64,7 +64,6 @@ This weekly meeting for discussion on design/development of Zephyr
 The Zephyr Networking Forum takes place once a month to discuss all networking-related issues, APIs and future work.
 
 * When: 1st Tuesday of a month from 8AM-9AM (PT)
-* Next meeting: 1st Feb, 2022
 * Chairperson: Robert Lubos (Nordic Semiconductor)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDU5ODRkNzktZDBmNC00MDg5LWI2OWEtNzM0MGZjMDU0Yjgw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting Notes [online document](https://docs.google.com/document/d/1qFsOpvbyLzhflJbbv4Vl__497pKHDoUCy9hjAveyCX0)
