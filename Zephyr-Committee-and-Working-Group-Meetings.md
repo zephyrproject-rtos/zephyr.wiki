@@ -14,16 +14,12 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 
 - [[Technical Steering Committee (TSC)]]
 
+## Project Working Groups
+
+- [[Security Working Group]]
+
 ## Meetings
 
-### Technical Steering Committee (TSC)
-The TSC serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.
-
-* Meets every Wednesday, 8AM-9AM (PT)
-* Chairperson: Anas Nashif (Intel)
-* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Y2VjMGFmYzMtMDE1MC00MGQ3LWE2YTAtNGEzNzJiOWIyOTg0%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
-* Meeting agenda is kept in an [online document](https://docs.google.com/document/d/1_sFM1BTLHrwRA9pbNoD7XPHE3OuqXT0P04AlAS2dvTk/edit#heading=h.1eyxg1ff8z2)
-* Meeting notes are posted to the [TSC Mailing List](https://lists.zephyrproject.org/mailman/listinfo/zephyr-tsc) - you can read the archive or subscribe.
 
 ### Zephyr Process Improvement Forum
 This weekly meeting serves as discussion forum for coming up with and for following up on actionable ways of improving processes, our way of working and of organizing ourselves
@@ -90,10 +86,3 @@ The Zephyr Networking Forum takes place once a month to discuss all networking-r
 * Meeting Notes [online document](https://docs.google.com/document/d/1qFsOpvbyLzhflJbbv4Vl__497pKHDoUCy9hjAveyCX0)
 * [Shared Folder](https://drive.google.com/drive/folders/1j6d0FLeOjiMil1Ellb59AsfHdzuWdAAc?usp=sharing)
 
-### Security Working Group
-Zephyr Security Working Group
-
-* When: Meets every other Monday, 7AM-8AM (PT)
-* Chairperson: Flavio Ceolin (Intel)
-* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZThjZjdhZTktMDIxNS00ZmRkLTljMTctOTlhN2IzY2VkYmFm%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
-* Meeting notes are posted in an [online document](https://docs.google.com/document/d/1Xjx7o8ffX4qLieJPqh2Lw38Aa8cDWJC01ndjiZctFqE/edit)
