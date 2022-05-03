@@ -20,7 +20,7 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 - [[Testing Working Group]]
 - [[Toolchain Working Group]]
 
-## Meetings
+## Other Project Meetings
 
 
 ### Zephyr Process Improvement Forum
