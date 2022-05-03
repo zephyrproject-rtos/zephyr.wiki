@@ -1,5 +1,12 @@
 ## Introduction
 
+The security working group discusses security related design and development items of the Zephyr Project. The working group shall be open to all interested individuals who wish to advance the Zephyr security architecture and provide input to the activities of the Security Committee. 
+All items outlined by the Zephyr Project Charter for the Security Committee shall be retained by the Security Committee also including the following items:
+   - Security process decisions
+   - CVE management
+   - What security certifications the project should pursue
+   - Annual budget request
+
 ## Online Meeting
 
 * When: Meets every other Monday, 7AM-8AM (PT)
