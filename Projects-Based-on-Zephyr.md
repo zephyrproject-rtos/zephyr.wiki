@@ -10,6 +10,7 @@ The following Zephyr based projects are available under an [OSI approved](https:
 * [Open Source Watch toolkit](https://github.com/najnesnaj/pinetime-zephyr)
 * [Golioth SDK for Zephyr](https://github.com/golioth/zephyr-sdk)
 * [Anjay LwM2M Library for Zephyr](https://github.com/AVSystem/Anjay-zephyr)
+* [ChromeOS Embedded Controller (EC)](https://chromium.googlesource.com/chromiumos/platform/ec/+/refs/heads/main/docs/zephyr/README.md#Shared-Code)
 
 ## Other
 The following Zephyr based projects are available under various other licenses not approved by the OSI:
