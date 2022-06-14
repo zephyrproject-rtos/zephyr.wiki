@@ -19,6 +19,8 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 - [[Security Working Group]]
 - [[Testing Working Group]]
 - [[Toolchain Working Group]]
+- [[Architecture Working Group]]
+
 
 ## Other Project Meetings
 
