@@ -20,19 +20,9 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 - [[Testing Working Group]]
 - [[Toolchain Working Group]]
 - [[Architecture Working Group]]
-
+- [[Process Working Group]]
 
 ## Other Project Meetings
-
-
-### Zephyr Process Improvement Forum
-This weekly meeting serves as discussion forum for coming up with and for following up on actionable ways of improving processes, our way of working and of organizing ourselves
-
-* Meets every Wednesday, 9AM-10AM (PT)
-* Chairperson: Marti Bolivar (Nordic Semiconductor)
-* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDUxOWQ5NDItZWEyNy00ZTE1LWFlZGQtYmM2MzAwYWE5NTIz%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
-* The "In progress" column of the Process project on [GitHub](https://github.com/zephyrproject-rtos/zephyr/projects/33#column-15975559) tracks the agenda.
-* [Minutes from 2022](https://docs.google.com/document/d/19NHG15lD9hkX96dYGRfNsq-FcVx0gIv-FkH6R5yKkMw/edit#)
 
 ### Zephyr Release Readiness/Bug Triage
 This weekly meeting reviews and triages open issues and release progress.
