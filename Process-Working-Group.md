@@ -9,4 +9,4 @@ The weekly Process Working Group call serves as a discussion forum for improving
 * Mailing list: [tsc](https://lists.zephyrproject.org/g/tsc/topics)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDUxOWQ5NDItZWEyNy00ZTE1LWFlZGQtYmM2MzAwYWE5NTIz%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * The "In progress" column of the [Process project on GitHub](https://github.com/zephyrproject-rtos/zephyr/projects/33#column-15975559) tracks the agenda. Other columns track the overall status.
-* Meeting note are archived in Google Docs: [Minutes from 2022](https://docs.google.com/document/d/19NHG15lD9hkX96dYGRfNsq-FcVx0gIv-FkH6R5yKkMw/edit#)
+* Meeting notes are archived in Google Docs: [Minutes from 2022](https://docs.google.com/document/d/19NHG15lD9hkX96dYGRfNsq-FcVx0gIv-FkH6R5yKkMw/edit#)
