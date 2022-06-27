@@ -3,7 +3,7 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 ## Weekly Meeting
 
-* Meets every Tuesday, 8AM-9AM (PT)
+* Meets every Tuesday, 8AM-9AM (PT) / 17h-18h (CET/CEST)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWU2MjZlYWEtZDcwMi00MWQzLTgwMjEtNDdkYjQwMjBjMmFj%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * The discussion items are managed in a [GitHub Project](https://github.com/zephyrproject-rtos/zephyr/projects/18)
