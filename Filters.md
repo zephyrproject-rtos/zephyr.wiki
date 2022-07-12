@@ -16,11 +16,9 @@
 
 * [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee)
 
-* [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+-label%3A%22feature%22+-label%3A%22RFC%22+-label%3A%22TSC%22+-label%3A%22Backport%22+-label%3A%22Process%22+-label%3A%22feature+request%22+-label%3A%22bug%22+-label%3A%22Enhancement%22+-label%3A%22question%22+-label%3A%22Hardware+Support%22+-label%3A%22Meta%22++sort%3Aupdated-desc+)
+* [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+-label%3A%22feature%22+-label%3A%22RFC%22+-label%3A%22TSC%22+-label%3A%22Backport%22+-label%3A%22Process%22+-label%3A%22feature+request%22+-label%3A%22bug%22+-label%3A%22Enhancement%22+-label%3A%22Hardware+Support%22+-label%3A%22Meta%22++sort%3Aupdated-desc+)
 
 * [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3AEnhancement)
-
-* [Questions](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion)
 
 * [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
