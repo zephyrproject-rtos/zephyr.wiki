@@ -37,11 +37,13 @@ None
 
 **NXP Supporting board test list**
 
-* [frdm_kw41z](https://docs.zephyrproject.org/latest/boards/arm/frdm_kw41z/doc/index.html)
+* [lpcxpresso55s28](https://docs.zephyrproject.org/latest/boards/arm/lpcxpresso55s28/doc/index.html)
 * [lpcxpresso54114_m4](https://docs.zephyrproject.org/latest/boards/arm/lpcxpresso54114/doc/index.html)
 * [mimxrt1060_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1060_evk/doc/index.html)
 * [mimxrt1015_evk](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1015_evk/doc/index.html)
 * [mimxrt685_evk_cm33](https://docs.zephyrproject.org/latest/boards/arm/mimxrt685_evk/doc/index.html)
+* [mimxrt1160_evk_cm7](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1160_evk/doc/index.html)
+* [mimxrt1170_evk_cm7](https://docs.zephyrproject.org/latest/boards/arm/mimxrt1170_evk/doc/index.html)
 
 **Nordic Semicoductor Supporting board test list**
 
