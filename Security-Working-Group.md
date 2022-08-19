@@ -2,7 +2,7 @@
 
 The security working group (WG) discusses security related design and development items of the Zephyr Project. The working group shall be open to all interested individuals who wish to advance the Zephyr security architecture and provide input to the activities of the WG. 
 
-All items outlined by the Zephyr Project Charter for the Security WG shall be retained by the WG, including the following items:
+All items outlined by the Zephyr Project Charter for the Security Committee shall be retained by the WG, including the following items:
 
    - Security process decisions
    - CVE management
