@@ -36,7 +36,7 @@ None
 * [nrf52dk_nrf52832](https://docs.zephyrproject.org/latest/boards/arm/nrf52dk_nrf52832/doc/index.html)
 * [nrf52840dk_nrf52840](https://docs.zephyrproject.org/latest/boards/arm/nrf52840dk_nrf52840/doc/index.html)
 * [nrf9160dk_nrf9160](https://docs.zephyrproject.org/latest/boards/arm/nrf9160dk_nrf9160/doc/index.html)
-* [nrf5240pdk_nrf5340_cpuapp](https://docs.zephyrproject.org/latest/boards/arm/nrf5240pdk_nrf5340_cpuapp/doc/index.html)
+* [nrf5340dk_nrf5340](https://docs.zephyrproject.org/latest/boards/arm/nrf5340dk_nrf5340/doc/index.html)
 
 **STMicroelectronics Supporting board test list Not Active**
 
