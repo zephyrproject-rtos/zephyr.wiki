@@ -8,6 +8,7 @@
   * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+medium%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3)
   * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+low%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3) 
   * [Low with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+low%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3+linked%3Apr)
+  * [Release Blockers](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22Release+Blocker%22)
 
 * [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
 
