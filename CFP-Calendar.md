@@ -8,6 +8,7 @@
 |Capitole du Libre|CFP closed|November 19 - 20, 2022|Toulouse, France|<li>https://capitoledulibre.org/<li>https://cfp.capitoledulibre.org/cdl-2022/cfp/<li>Talks are for the moment only in French.|
 |Open Source Summit Japan|CFP closed|December 5 - 6, 2022|Yokohama, Japan + Virtual|<li>https://events.linuxfoundation.org/open-source-summit-japan/<li>https://events.linuxfoundation.org/open-source-summit-japan/program/cfp/|
 |embedded world 2023|CFP closes October 7|March 14 - 16, 2023|Nuremberg, Germany|<li>https://www.embedded-world.de/en<li>https://events.weka-fachmedien.de/embedded-world-conference/home/<li>https://call-for-papers.weka-fachmedien.de/frontend/index.php?sub=312|
+|RSA Conference|CFP closes October 6|April 24 - 27, 2023|San Francisco, CA|<li>https://www.rsaconference.com/<li>https://www.rsaconference.com/usa/call-for-submissions|
 
 ***
 
