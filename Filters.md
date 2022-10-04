@@ -21,7 +21,7 @@
 
 * [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3AEnhancement)
 
-* [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
+* [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse) ([NO backports](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse+NOT+backport+in:title))
 
 * [Passing PRs requiring review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
