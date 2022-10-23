@@ -34,3 +34,9 @@
   * [Passing PRs for v3.3.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+milestone%3Av3.3.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
   * [Approved passing PRs ready for merge for v3.3.0](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse++milestone%3Av3.3.0)
+
+## Continuous Integration
+
+* [Daily Bug Snapshot](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/bug_snapshot.yaml?query=event%3Aschedule)
+* [Bi-hourly Documentation Build](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/doc-build.yml?query=event%3Aschedule)
+* [Bi-weekly Full Twister Run](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/twister.yaml?query=event%3Aschedule)
