@@ -1,0 +1,41 @@
+***
+:calendar: **Upcoming Events:** A list of upcoming events that the Zephyr Project will be participating in / presented at can be found at https://www.zephyrproject.org/events/
+***
+# Zephyr Project Meetups/Events: Available Support<br>
+The Zephyr community is growing quickly, including our meetups across the globe. This page serves as a guide for those who are interested in starting, or presenting Zephyr at a local meetup. We’ll work to build this out with the community over time. We strongly encourage and support the community in presenting Zephyr. Below please find currently available resources/templates:
+***
+:globe_with_meridians: **_Where to Present_**
+* While the community is certainly welcome to start up new Zephyr meetup groups, consider leveraging existing IoT / Open Source Meetups
+> * Search [https://www.meetup.com/topics/internet-of-things/](https://www.meetup.com/topics/internet-of-things/) or [https://www.meetup.com/topics/opensource/](https://www.meetup.com/topics/opensource/). Or look at [https://www.meetup.com/topics/](https://www.meetup.com/topics/) > Tech for additional Groups near you
+> * Contact the Meetup Organizer and offer to present on the Zephyr RTOS
+***
+:money_with_wings: **_Zephyr Project Sponsorship_**
+* The Zephyr Project will fund/sponsor the talk in which Zephyr is scheduled to be presented
+> * Up to $250 for F&B (and/or stickers), once per Meetup group, per quarter
+> * Zephyr stickers can be ordered from the Zephyr Store. Region specific stores: https://www.zephyrproject.org/store/.
+> * Submit receipt/s to [meetups@zephyrproject.org](mailto:meetups@zephyrproject.org), along with URL of the Meetup event (showing Zephyr as a featured topic), and completed reimbursement form ([Excel](https://docs.google.com/spreadsheets/d/1fWlPzF0efXzx7f661CUjT9gyR95ZLE_Z/edit?usp=sharing&ouid=100976442441899872814&rtpof=true&sd=true), [PDF](https://drive.google.com/file/d/1jYC9tsUkj3eA5HFDlG-Y6V-kLs-SFW94/view?usp=sharing))
+***
+:mega: **_Meetup Marketing & Promotion_**
+* Let us help drive traffic to your event! Email [pr@zephyrproject.org](mailto:pr@zephyrproject.org) once Meetup has been scheduled
+* Announce your Meetup in the Zephyr Events category of the Project Discord (http://chat.zephyrproject.org/)
+* Post-event, please consider doing a blog about the event
+> * pr@zephyrproject.org can provide a template / example to leverage
+***
+:open_file_folder: **_Content_**
+* A Zephyr Project Overview Deck is available under the Resources tab on https://www.zephyrproject.org/ (coming soon)
+> * If you need a Google Slides / PPT version, please email meetups@zephyrproject.org
+> * We encourage groups to post Past Presentation Decks below (photos optional) for the Community to leverage
+> * If you videotape your Meetup presentation, please share it with pr@zephyrproject.org so that we may consider for addition to the Zephyr YouTube (https://www.youtube.com/c/ZephyrProject)
+***
+:raising_hand: **_Suggestions_**
+* We certainly welcome additions/edits/feedback to this page as best practices are learned from the Community
+***
+:question: **_Questions_**
+* We certainly welcome additions/edits/feedback to this page as best practices are learned from the Community
+***
+# Past Meetups<br>
+The list below shows a sample of the community footprint. While we encourage groups to post photos/presentations post-Meetup, not all make it here.<br>
+**We encourage community members to add yours below**<br>
+***
+Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
+***
