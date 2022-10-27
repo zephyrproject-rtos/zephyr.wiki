@@ -3,7 +3,6 @@
 - [[Zephyr Committee and Working Group Meetings]]
 - [[Zephyr Group Calendars]]
 - [[Zephyr Change Control Board (CCB)]]
-- [[Hackathons and Meetups]]
 - [[Release Management]]
 - [[TSC Voting Process]]
 - [[Naming Conventions]]
