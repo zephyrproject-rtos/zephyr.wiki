@@ -27,4 +27,4 @@ The release management team meets weekly to triage bugs and assess release readi
     * Unassigned bugs
     * Issues without category
 * Review backports
-* Review release goals
+* Review release progress
