@@ -16,3 +16,15 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 
 Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
+
+
+## Release Management Meetings
+
+The release management team meets weekly to triage bugs and assess release readiness following the below agenda:
+
+* Triage bugs
+    * Bugs without priority
+    * Unassigned bugs
+    * Issues without category
+* Review backports
+* Review release goals
