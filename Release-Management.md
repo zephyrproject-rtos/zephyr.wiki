@@ -4,7 +4,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 ## Release milestone dates
 
-| Milestone                                | 3.1         | 3.2        | 3.3        | 3.4        | 3.5        | 3.6
+| Milestone                                | 3.1         | 3.2        | 3.3        | 3.4        | 3.5        | 3.6 (LTS)
 |------------------------------------------|-------------|------------|------------|------------|------------|------------|
 | Planning                                 |             | 2022/04/27 | 2022/08/26 |            |            |
 | Review target milestones                 |             | 2022/08/12 | 2022/12/16 |            |            |
