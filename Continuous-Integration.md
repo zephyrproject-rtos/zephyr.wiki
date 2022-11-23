@@ -10,7 +10,7 @@ At the moment we run the following tests:
 * Check for new documentation warnings and errors
 * Run basic sanitycheck using a pre-defined set of boards and configurations
 
-All tests are executed to completion, meaning that the tests continue to run even if one or many fail. The results of tests are reported with all logs and errors message on the CI status page. On a a Linux system you can run ``scripts/twister`` locally. To run all the other tests clone https://github.com/zephyrproject-rtos/ci-tools/ and run ``scripts/check_compliance.py``
+All tests are executed to completion, meaning that the tests continue to run even if one or many fail. The results of tests are reported with all logs and errors message on the CI status page. On a Linux system you can run ``scripts/twister`` locally. To run all the other tests run ``scripts/ci/check_compliance.py -c HEAD~n..`` where `n` is the number of commits you're submitting.
 
 ## Daily Checks
 
