@@ -26,7 +26,7 @@ Example: 34 eligible TSC voters. 3 abstain from a vote on a motion. The voting p
 ***
 
 ## TSC Suspensions
-As noted under Section 8c of the [Project Charter](https://zephyrproject.org/wp-content/uploads/sites/38/2020/09/CLEAN-LF-Zephyr-Charter-20200624-effective-20200901.pdf), Voting rights for a representative who misses three consecutive meetings are subject to suspension and suspended representatives do not count towards the quorum requirement. A representative’s suspension will end and voting rights restored at the start of the next attended meeting.
+As noted under Section 8b of the [Project Charter](https://zephyrproject.org/wp-content/uploads/sites/38/2020/09/CLEAN-LF-Zephyr-Charter-20200624-effective-20200901.pdf), Voting rights for a representative who misses three consecutive meetings are subject to suspension and suspended representatives do not count towards the quorum requirement. A representative’s suspension will end and voting rights restored at the start of the next attended meeting.
 
 ~~The TSC enforces the suspension policy for voting members who miss three consecutive TSC weekly meetings. Multi-day meetings (F2F events) are counted as "one" meeting.~~
 The TSC voted on February 16, 2022 to discontinue default enforcement of the suspension policy.
