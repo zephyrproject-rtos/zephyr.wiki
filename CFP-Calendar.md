@@ -7,6 +7,7 @@
 |RSA Conference|CFP closed|April 24 - 27, 2023|San Francisco, CA|<li>https://www.rsaconference.com/<li>https://www.rsaconference.com/usa/call-for-submissions|
 |Open Source Summit NA 2023|February 5, 2023|May 10 - 12, 2023|Vancouver, Canada|<li>https://events.linuxfoundation.org/open-source-summit-north-america/<li>https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/#overview|
 |Embedded Open Source Summit (EOSS) including Zephyr Developer Summit|February 10, 2023|June 27 - 30, 2023|Prague, Czech Republic|<li>https://events.linuxfoundation.org/embedded-open-source-summit/<li>https://events.linuxfoundation.org/embedded-open-source-summit/program/cfp/|
+|Open Source Summit EU 2023|CFP Opening Soon|September 19 - 21, 2023|Bilbao, Spain|<li>https://events.linuxfoundation.org/open-source-summit-europe/|
 
 ***
 
