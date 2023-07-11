@@ -12,7 +12,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | Feature Freeze (RC1)                     | 2022/05/16  | 2022/09/09 | 2023/01/27 | 2023/05/26 |            |
 | 2nd Release Candidate (RC2)              | 2022/05/20  | 2022/09/16 | 2023/02/03 | 2023/06/02 |            |
 | Hard Freeze (RC3)                        | 2022/05/27  | 2022/09/23 | 2023/02/10 | 2023/06/09 |            |
-| Release                                  | 2022/06/03  | 2022/09/30 | 2023/02/17 | 2023/06/16 | 2023/10/03 | 2024/02/02 |
+| Release                                  | 2022/06/03  | 2022/09/30 | 2023/02/17 | 2023/06/16 | 2023/10/20 | 2024/02/23 |
 
 
 Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
