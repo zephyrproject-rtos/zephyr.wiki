@@ -38,7 +38,7 @@ This weekly meeting reviews and triages open issues and release progress.
 This weekly meeting for discussion on design/development of Zephyr
 
 * Meets every Thursday, 8AM-9AM (PT)
-* Chairperson: Maureen Helm (Intel)
+* Chairperson: Maureen Helm (Analog Devices)
 * Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmMwZDAwMjQtNDQxOC00ZmI3LWEwNzYtNjc2OWI5ZmE0ZjIw%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1QiKTm0OeG-iswPv9OoiyEkuoWqnkbMJD1A3BKM_PuRk/edit#heading=h.xv4tb2nc9rvi)
 
