@@ -15,6 +15,7 @@ The following Zephyr based projects are available under an [OSI approved](https:
 * [Blixt Zero solid state circuit breaker](https://github.com/blixttech/zero-firmware)
 * [ChromeOS Embedded Controller (EC)](https://chromium.googlesource.com/chromiumos/platform/ec/+/refs/heads/main/docs/zephyr/README.md#Shared-Code)
 * [ZSWatch](https://github.com/jakkra/ZSWatch)
+* [FindMyCat - The Open-Source Pet Tracker](https://www.findmycat.io/)
 
 ## Other
 The following Zephyr based projects are available under various other licenses not approved by the OSI:
