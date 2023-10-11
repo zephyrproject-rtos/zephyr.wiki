@@ -24,6 +24,7 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 - [[Process Working Group]]
 - [[Networking Working Group]]
 - [[Safety Working Group]]
+- [[Sensor Working Group]]
 
 ## Other Project Meetings
 
