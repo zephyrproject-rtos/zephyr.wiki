@@ -4,7 +4,7 @@ This monthly meeting serves as a discussion forum for anything related to sensor
 
 # Online meeting
 
-* Kick-off: Monday, October 23 - 9AM-10AM (PT)
+* Kick-off: Monday, October 23 from 9AM-10AM (PT)
 * WG Meeting: TBD
 * Chairperson: TBD
 * Mailing list: [sensors-wg](https://lists.zephyrproject.org/g/sensors-wg)
