@@ -36,6 +36,7 @@ The Zephyr community is growing quickly, including our meetups across the globe.
 # Past Meetups<br>
 The list below shows a sample of the community footprint. While we encourage groups to post photos/presentations post-Meetup, not all make it here.<br>
 **We encourage community members to add yours below**<br>
+1. Munich, Germany (October 19, 2023) - [Registration Site](https://cvent.me/xdyX4R), [Post-Event Blog](https://zephyrproject.org/photos-from-the-zephyr-meetup-in-munich/)
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
