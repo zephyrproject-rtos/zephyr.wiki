@@ -33,7 +33,7 @@ This weekly meeting reviews and triages open issues and release progress.
 
 * Meets every Tuesday, 9AM-10AM (PT)
 * Chairpersons: Henrik Brix Andersen (Vestas), Maureen Helm (Analog Devices)
-* Online conference link and phone: [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU1MmUyMzAtMjc4Yi00YjcwLTlhMWYtNGFkYzgwZDBjZDdl%40thread.v2/0?context=%7b%22Tid%22%3a%22af0096d9-700c-411a-b795-b3dd7122bad2%22%2c%22Oid%22%3a%22841a7c92-7816-4faf-9887-5e334e88f6d8%22%7d)
+* Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/94385089101?password=314f1226-6113-4705-9772-c97bbd8dc497)
 
 ### Zephyr Dev Meeting
 This weekly meeting for discussion on design/development of Zephyr
