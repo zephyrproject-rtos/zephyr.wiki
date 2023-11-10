@@ -48,5 +48,5 @@ This weekly meeting for discussion on Bluetooth Host, Mesh, Audio and Controller
 
 * Meets every Thursday, 12:30-13:30 (GMT+1)
 * Chairperson: Carles Cufí (Nordic)
-* Online conference link and phone: [Teams meeting](https://eur03.safelinks.protection.outlook.com/ap/t-59584e83/?url=https%3A%2F%2Fteams.microsoft.com%2Fl%2Fmeetup-join%2F19%253ameeting_NWU3OGJkNmMtZjIzZi00OWU5LTgzNjItZTVjNTlkYTVmNWYy%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%2522af0096d9-700c-411a-b795-b3dd7122bad2%2522%252c%2522Oid%2522%253a%2522841a7c92-7816-4faf-9887-5e334e88f6d8%2522%257d&data=05%7C01%7Ccarles.cufi%40nordicsemi.no%7C7ef4b7d2b75e4a0d81ae08db4cc66d09%7C28e5afa2bf6f419a8cf6b31c6e9e5e8d%7C0%7C0%7C638188187337091521%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jut2XPZBdc3os9mzoAQ9vpOu4r7GoRSYmLEzqhV8Z2o%3D&reserved=0)
+* Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95679393478?password=35da2e5b-4772-41db-81fc-0909044f3d15)
 * Meeting minutes: TBD
