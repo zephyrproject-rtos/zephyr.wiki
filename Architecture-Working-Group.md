@@ -9,7 +9,6 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 * The discussion items are managed in a [GitHub Project](https://github.com/zephyrproject-rtos/zephyr/projects/18)
   * Note that a separate [project](https://github.com/zephyrproject-rtos/zephyr/projects/15) tracks the current status
     of the APIs, for informative purposes only
-* To get an item (issue or Pull Request) included for discussion please add it to the project, and it will then be listed 
-  in the Triage column
+* To get an item (issue or Pull Request) included for discussion please add the label 'Architecture Review' to the issue which will add it the project in the TODO column.
 * Full meeting details here: https://lists.zephyrproject.org/g/devel/calendar
 * Minutes: https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk/edit
