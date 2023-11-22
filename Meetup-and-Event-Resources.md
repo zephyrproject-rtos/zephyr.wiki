@@ -2,7 +2,11 @@
 :calendar: **Upcoming Events:** A list of upcoming events that the Zephyr Project will be participating in / presented at can be found at https://www.zephyrproject.org/events/
 ***
 # Zephyr Project Meetups/Events: Available Support<br>
-The Zephyr community is growing quickly, including our meetups across the globe. This page serves as a guide for those who are interested in starting, or presenting Zephyr at a local meetup. We’ll work to build this out with the community over time. We strongly encourage and support the community in presenting Zephyr. Below please find currently available resources/templates:
+The Zephyr community is growing quickly, including our meetups across the globe. This page serves as a guide for those who are interested in starting, or presenting Zephyr at a local meetup. We’ll work to build this out with the community over time. We strongly encourage and support the community in presenting Zephyr.
+
+To alert us to an upcoming Zephyr meetup you are planning/would like to plan -- so that we may help promote your event, as well as offer resources such as event registration and event sponsorship (funding), please complete the following form: https://forms.gle/t5LFGSw6ejSmevNz9
+
+
 ***
 ✅ **_Items for Consideration / Checklist for hosting a successful Meetup style event_**
 > 1. Identify other Members/Community Members interested in helping to organize the event (co-organizers) // Discord can be a good resource for this
