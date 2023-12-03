@@ -4,7 +4,6 @@ This monthly meeting serves as a discussion forum for anything related to safety
 
 # Online meeting
 
-* Kick-off: March 28th, 2023
 * Meets every other Tuesday, 7AM-8AM (PT)
 * Chairperson: Simon Hein (Baumer)
 * Mailing list: [safety-wg](https://lists.zephyrproject.org/g/safety-wg)
