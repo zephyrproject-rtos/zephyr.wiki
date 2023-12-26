@@ -41,7 +41,7 @@ This weekly meeting for discussion on design/development of Zephyr
 * Meets every Thursday, 8AM-9AM (PT)
 * Chairperson: Maureen Helm (Analog Devices)
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/96166651399?password=519fc7bf-76b6-40b8-826a-dc8dab63dee4)
-* Meeting notes are posted in an [online document](https://docs.google.com/document/d/1QiKTm0OeG-iswPv9OoiyEkuoWqnkbMJD1A3BKM_PuRk/edit#heading=h.xv4tb2nc9rvi)
+* Meeting notes are posted in an [online document](https://docs.google.com/document/d/1e0IZaQiJMp0Wq63BpkE213wtDOyHzwllHaD_GsJ5dz4/edit#heading=h.xv4tb2nc9rvi)
 
 ### Zephyr Bluetooth Meeting
 This weekly meeting for discussion on Bluetooth Host, Mesh, Audio and Controller topics
