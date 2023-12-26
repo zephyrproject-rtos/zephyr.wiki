@@ -17,5 +17,5 @@ The following topics are part of the safety working group:
 * Chairperson: Simon Hein (Baumer)
 * Mailing list: [safety-wg](https://lists.zephyrproject.org/g/safety-wg)
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95140294824?password=a727e28d-fc7d-4ef5-bc2b-1f7e157931da)
-* Meeting Notes [online document](https://docs.google.com/document/d/1Ao0n_ql8nVzjWDYZfVfxQq0yu6-rnvLb4FQK6lfYsWk)
+* Meeting Notes [online document](https://docs.google.com/document/d/1HROTlAcp5TpzBdpAXIc2D7zmCvyFsg4NC4WTB5WK3oU/edit#heading=h.s8n3zq5dqe9f)
 * Github [Project](https://github.com/orgs/zephyrproject-rtos/projects/23)
