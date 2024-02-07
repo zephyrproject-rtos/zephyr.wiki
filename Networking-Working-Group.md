@@ -4,7 +4,7 @@ This monthly meeting serves as a discussion forum for anything related to networ
 
 # Online meeting
 
-* Meets every 1st Tuesday of a month from 8AM-9AM (PT)
+* Meets every 2nd Monday of a month from 8AM-9AM (PT)
 * Chairperson: Robert Lubos (Nordic Semiconductor)
 * Mailing list: [networking](https://lists.zephyrproject.org/g/networking/topics)
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95631042913?password=94e6485f-be36-4d53-b7ea-c5af83b7d4d2)
