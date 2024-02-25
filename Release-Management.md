@@ -6,12 +6,12 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 | Milestone                                | 3.5        | 3.6        | 3.7 (LTS)  | 4.0
 |------------------------------------------|------------|------------|------------|------------|
-| Planning                                 | 2023/05/20 | 2023/09/22 | 2024/01/12 | 
-| Review target milestones                 | 2023/09/08 | 2024/01/05 | 2024/05/10 |
-| Release and Timeline Announcement        | 2023/09/15 | 2024/01/19 | 2024/05/31 |
-| Feature Freeze (RC1)                     | 2023/09/29 | 2024/02/02 | 2024/06/14 |
-| 2nd Release Candidate (RC2)              | 2023/10/06 | 2024/02/09 | 2024/06/28 |
-| Hard Freeze (RC3)                        | 2023/10/13 | 2024/02/16 | 2024/07/12 | 
+| Planning                                 | 2023/05/20 | 2023/09/22 | 2024/01/12 | 2024/06/26
+| Review target milestones                 | 2023/09/08 | 2024/01/05 | 2024/05/10 | 2024/10/11
+| Release and Timeline Announcement        | 2023/09/15 | 2024/01/19 | 2024/05/31 | 2024/11/01
+| Feature Freeze (RC1)                     | 2023/09/29 | 2024/02/02 | 2024/06/14 | 2024/11/08
+| 2nd Release Candidate (RC2)              | 2023/10/06 | 2024/02/09 | 2024/06/28 | 2024/11/15
+| Hard Freeze (RC3)                        | 2023/10/13 | 2024/02/16 | 2024/07/12 | 2024/11/22
 | Release                                  | 2023/10/20 | 2024/02/23 | 2024/07/26 | 2024/11/29
 | End Of Life                              | 2024/07/26 |
 
