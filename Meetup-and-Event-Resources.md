@@ -12,14 +12,14 @@ To alert us to an upcoming Zephyr meetup you are planning/would like to plan -- 
 > 1. Identify other Members/Community Members interested in helping to organize the event (co-organizers) // Discord can be a good resource for this
 > 2. Identify a venue to host // Finding a company to host at their office can save on budget (oftentimes no cost)
 > 3. Determine an event date // 3-4+ weeks out is recommended, to allow time to assemble website, agenda and promote
-> 4. Build agenda // does not need to be 100% final when you launch registration site. Try to keep presentations short // See example Agenda at https://cvent.me/xdyX4R
+> 4. Build agenda // does not need to be 100% final when you launch registration site. Try to keep presentations short // See example Agenda at https://cvent.me/rL82ZA
 > 5. Feed attendees // Don't forget to order food/drink. See Project Sponsorship below for available funding.
 > 6. Promote! // see Marketing & Promotion below
 > 7. Take photos at the event // A post-event Blog can help showcase Zephyr momentum in the region.
 ***
 💻 **_Event Registration_**
 * For Zephyr Members looking to organize a Meetup style event, we are able to assist in providing a simple registration site
-> * Example site: https://cvent.me/xdyX4R
+> * Example site: https://cvent.me/rL82ZA
 > * Contact info@zephyrproject.org to get started
 ***
 :globe_with_meridians: **_Where to Present_**
@@ -55,6 +55,7 @@ To alert us to an upcoming Zephyr meetup you are planning/would like to plan -- 
 The list below shows a sample of the community footprint. While we encourage groups to post photos/presentations post-Meetup, not all make it here.<br>
 **We encourage community members to add yours below**<br>
 1. Munich, Germany (October 19, 2023) - [Registration Site](https://cvent.me/xdyX4R), [Post-Event Blog](https://zephyrproject.org/photos-from-the-zephyr-meetup-in-munich/)
+2. Bangalore, India (February 23, 2024) - [Registration Site](https://cvent.me/rL82ZA)
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
