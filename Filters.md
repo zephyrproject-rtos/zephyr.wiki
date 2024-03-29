@@ -23,19 +23,13 @@
 
 * [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3AEnhancement)
 
-* [Approved passing PRs ready for merge](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse) ([NO backports](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse+base%3Amain))
+* [Merge list](https://merge-list.zephyrproject.io/)
+  * [Passing PRs for v3.7.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+milestone%3Av3.7.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
+  * [old filter](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
 * [Passing PRs requiring review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
 * [Passing PRs partially reviewed](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+-review%3Achanges_requested+-review%3Anone+status%3Asuccess+-label%3ADNM+draft%3Afalse)
-
-* Release specific
-
-  * [Approved passing PRs ready for merge NO backports NO v3.7.0](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse+-milestone%3Av3.7.0+base%3Amain)
-
-  * [Passing PRs for v3.6.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+milestone%3Av3.6.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
-
-  * [Approved passing PRs ready for merge for v3.6.0](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse++milestone%3Av3.6.0)
 
 ## Continuous Integration
 
