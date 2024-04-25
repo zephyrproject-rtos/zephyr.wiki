@@ -1,6 +1,6 @@
 # Introduction
 
-This weekly meeting serves as a discussion forum for anything related to sensors in the Zephyr project.
+This bi-weekly meeting serves as a discussion forum for anything related to sensors in the Zephyr project.
 
 # Online meeting
 
