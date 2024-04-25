@@ -1,3 +1,5 @@
+# This Page is out of date
+
 ## Board Test Status
 
 [Daily_Report](https://testing.zephyrproject.org/daily_tests/index.html)
