@@ -55,8 +55,11 @@ To alert us to an upcoming Zephyr meetup you are planning/would like to plan -- 
 The list below shows a sample of the community footprint. While we encourage groups to post photos/presentations post-Meetup, not all make it here.<br>
 **We encourage community members to add yours below**<br>
 1. Munich, Germany (October 19, 2023) - [What to expect blog](https://www.zephyrproject.org/zephyr-project-meetup-in-munich-germany-what-to-expect/), [Post-Event Blog](https://zephyrproject.org/photos-from-the-zephyr-meetup-in-munich/)
+
 2. Cologne, Germany ( January 18, 2024) - [Zephyr Project Meetup in Cologne, Germany: What to expect](https://www.zephyrproject.org/recap-zephyr-meetup-cologne/),[Recap Blog: Zephyr Meetup in Cologne, Germany](https://www.zephyrproject.org/recap-zephyr-meetup-cologne/)
-3. Bangalore, India (February 23, 2024) - [Registration Site](https://cvent.me/rL82ZA), [Recap: Zephyr Project Meetup in Bangalore, India (https://www.zephyrproject.org/recap-zephyr-meetup-in-bangalore/)
+
+3. Bangalore, India (February 23, 2024) - [Registration Site](https://cvent.me/rL82ZA), [Recap: Zephyr Project Meetup in Bangalore, India] (https://www.zephyrproject.org/recap-zephyr-meetup-in-bangalore/)
+
 4. Berlin, Germany ( April 5, 2024) - [Zephyr Project Meetup in Berlin, Germany: What to expect](https://www.zephyrproject.org/zephyr-project-meetup-in-berlin-germany-what-to-expect/), [Recap of Zephyr meetup in Berlin, Germany](https://www.zephyrproject.org/recap-of-zephyr-meetup-in-berlin-germany/)
 
 ***
