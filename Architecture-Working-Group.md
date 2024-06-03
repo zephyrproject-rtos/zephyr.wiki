@@ -5,6 +5,9 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 * Meets every Tuesday, 8AM-9AM (PT) / 17h-18h (CET/CEST)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
+* Co-chair:
+* Core WG Members:
+* Next Election: TBD
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/94658931419?password=b060b3b0-84f2-496b-9f6a-8acd9eeab5d8)
 * The discussion items are managed in a [GitHub Project](https://github.com/orgs/zephyrproject-rtos/projects/35)
   * Note that a separate [project](https://github.com/orgs/zephyrproject-rtos/projects/35) tracks the current status
