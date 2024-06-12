@@ -1,3 +1,6 @@
+# This page was replaced by https://docs.zephyrproject.org/latest/project/tsc.html#voting
+
+
 ## Voting - Charter
 Voting in the Zephyr Project is defined under Section 8 of the [Project Charter](https://zephyrproject.org/wp-content/uploads/sites/38/2020/09/CLEAN-LF-Zephyr-Charter-20200624-effective-20200901.pdf).
 
