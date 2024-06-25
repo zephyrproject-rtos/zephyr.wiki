@@ -18,16 +18,88 @@ Co-chair nominations:
 
 ## Testing Working Group
 
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
+
 ## Toolchain Working Group
+
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
 
 ## Architecture Working Group
 
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
+
 ## Process Working Group
+
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
 
 ## Networking Working Group
 
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
+
 ## Safety Working Group
+
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
 
 ## Sensors Working Group
 
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
+
 ## Release Working Group
+
+Working Group member nominations:
+- \<add your name here\>
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
