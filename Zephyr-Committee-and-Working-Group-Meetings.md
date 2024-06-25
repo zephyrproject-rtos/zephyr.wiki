@@ -7,6 +7,10 @@ More details about working groups and their operations can be found here: https:
 
 The latest information about the meetings, their schedule and the details to join can be found using the Group Calendars described below. The rest of the information in this page is a duplicate and subject to removal.
 
+## Working Group Formation
+
+See the current status of working groups, status, nominations and election schedule: [[Working Group Elections]]
+
 ## Zephyr Project Group Calendars
 
 To subscribe to the Group Calendars for the meetings below, please follow instructions as outlined on https://github.com/zephyrproject-rtos/zephyr/wiki/Zephyr-Group-Calendars
