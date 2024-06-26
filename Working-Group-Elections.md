@@ -20,8 +20,8 @@ Depending on the working group and number of nominations submitted, an election 
 Working Group member nominations:
 - \<add your name here\>
 
-Chair nominations:
-- \<add your name here\>
+Chair:
+- Chair of the Security Committee
 
 Co-chair nominations:
 - \<add your name here\>
@@ -86,8 +86,8 @@ Co-chair nominations:
 Working Group member nominations:
 - \<add your name here\>
 
-Chair nominations:
-- \<add your name here\>
+Chair:
+- Chair of the Safety Committee
 
 Co-chair nominations:
 - \<add your name here\>
