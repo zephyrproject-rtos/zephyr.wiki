@@ -31,6 +31,7 @@ Depending on the working group and number of nominations submitted, an election 
 Working Group member nominations:
 - Hake Huang \<NXP\>
 - Maciej Perkowski \<Nordic Semiconductor\>
+- Yves Vandervennet \<NXP\>
 
 Chair nominations:
 - \<add your name here\>
