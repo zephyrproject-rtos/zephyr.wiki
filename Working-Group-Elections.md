@@ -17,13 +17,13 @@ Depending on the working group and number of nominations submitted, an election 
 
 ## Security Working Group
 
-Working Group member nominations:
+**Working Group member nominations:**
 - \<add your name here\>
 
-Chair:
+**Chair:**
 - Chair of the Security Committee
 
-Co-chair nominations:
+**Co-chair nominations:**
 - \<add your name here\>
 
 ## Testing Working Group
