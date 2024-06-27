@@ -29,7 +29,7 @@ Depending on the working group and number of nominations submitted, an election 
 ## Testing Working Group
 
 Working Group member nominations:
-- Hake Huang <NXP>
+- Hake Huang \<NXP\>
 
 Chair nominations:
 - \<add your name here\>
