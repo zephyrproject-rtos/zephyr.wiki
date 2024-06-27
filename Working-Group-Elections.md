@@ -5,7 +5,7 @@ For more details on the process and eligibility, see https://docs.zephyrproject.
 
 To be able to nominate yourself, you must be a Zephyr project [Collaborator](https://docs.zephyrproject.org/latest/project/project_roles.html#collaborator) and be able to participate both online (WG meetings) and offline (discord, email, etc.) in WG discussions and decision making. Decisions made in a working group require a consensus with a 60% quorum, so your continuous participation in the working group activity is essential for its success.
 
-Elections and term dates will be set once nominations for a WG are complete. At least 5 members required for each group, ideally from different organisations. The number of nominations for each group is unlimited as long as the above requirements are fullfilled. 
+Elections and term dates will be set once nominations for a WG are complete. At least 5 members required for each group, ideally from different organisations. The number of nominations for each group is unlimited as long as the above requirements are fullfilled. Please add your name in one or more of the working groups below to nominate yourself.
 
 ## Nomination Deadline
 
