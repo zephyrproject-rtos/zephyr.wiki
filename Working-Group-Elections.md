@@ -62,7 +62,7 @@ Co-chair nominations:
 ## Process Working Group
 
 Working Group member nominations:
-- Anas Nashif, David Leach, Simon Hein, Keith Short, Fabio Baltieri .
+- Anas Nashif, David Leach, Simon Hein, Keith Short, Fabio Baltieri, ...
 
 Chair nominations:
 - Keith Short
