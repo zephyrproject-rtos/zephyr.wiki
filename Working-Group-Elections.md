@@ -89,6 +89,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Simon Hein \<Baumer\>
 - Nicole Pappler \<AlektoMetis\>
+- Peter Christ \<Carl Zeiss AG\>
 
 Chair:
 - Chair of the Safety Committee
