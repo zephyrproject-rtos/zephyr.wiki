@@ -87,7 +87,8 @@ Co-chair nominations:
 ## Safety Working Group
 
 Working Group member nominations:
-- \<add your name here\>
+- Simon Hein \<Baumer\>
+- Nicole Pappler \<AlektoMetis\>
 
 Chair:
 - Chair of the Safety Committee
