@@ -90,6 +90,7 @@ Working Group member nominations:
 - Simon Hein \<Baumer\>
 - Nicole Pappler \<AlektoMetis\>
 - Peter Christ \<Carl Zeiss AG\>
+- Tobias Kästner \<UL Methodpark\>
 
 Chair:
 - Chair of the Safety Committee
