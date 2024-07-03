@@ -67,10 +67,14 @@ Co-chair nominations:
 ## Process Working Group
 
 Working Group member nominations:
-- Anas Nashif, David Leach, Simon Hein, Keith Short, Fabio Baltieri, ...
+- Anas Nashif (Intel)
+- David Leach (NXP)
+- Simon Hein (Baumer)
+- Keith Short (Google)
+- Fabio Baltieri (Google)
 
 Chair nominations:
-- Keith Short
+- Keith Short (Google)
 
 Co-chair nominations:
 - \<add your name here\>
