@@ -107,10 +107,13 @@ Co-chair nominations:
 ## Sensors Working Group
 
 Working Group member nominations:
-- \<add your name here\>
+- Tom Burdick (Intel)
+- Yuval Peress (Google)
+- Luis Ubieda (Croxel)
+- Maureen Helm (Analog)
 
 Chair nominations:
-- \<add your name here\>
+- Tom Burdick (Intel)
 
 Co-chair nominations:
 - \<add your name here\>
