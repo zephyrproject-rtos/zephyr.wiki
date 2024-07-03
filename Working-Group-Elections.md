@@ -57,6 +57,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
+- Anas Nashif (Intel)
 
 Chair nominations:
 - \<add your name here\>
@@ -122,6 +123,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
+- Anas Nashif (Intel)
 
 Chair nominations:
 - \<add your name here\>
