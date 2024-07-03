@@ -56,13 +56,13 @@ Co-chair nominations:
 ## Architecture Working Group
 
 Working Group member nominations:
-- \<add your name here\>
+- Henrik Brix Andersen (Vestas Wind Systems A/S)
 
 Chair nominations:
 - \<add your name here\>
 
 Co-chair nominations:
-- \<add your name here\>
+- Henrik Brix Andersen (Vestas Wind Systems A/S)
 
 ## Process Working Group
 
