@@ -62,6 +62,7 @@ Working Group member nominations:
 - Carles Cufí (Nordic Semiconductor)
 - Johan Hedberg (Silicon Labs)
 - Bjarki Arge Andreasen (Nordic Semiconductor)
+- Erwan Gouriou (STMicroelectronics)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
