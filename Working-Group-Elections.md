@@ -134,3 +134,14 @@ Chair nominations:
 
 Co-chair nominations:
 - \<add your name here\>
+
+## Bluetooth Working Group
+
+Working Group member nominations:
+- Carles Cufí (Nordic Semiconductor)
+
+Chair nominations:
+- \<add your name here\>
+
+Co-chair nominations:
+- \<add your name here\>
