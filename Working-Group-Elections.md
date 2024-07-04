@@ -86,13 +86,14 @@ Co-chair nominations:
 ## Networking Working Group
 
 Working Group member nominations:
-- \<add your name here\>
+- Jukka Rissanen \<Nordic Semiconductor\>
+- Robert Lubos \<Nordic Semiconductor\>
 
 Chair nominations:
-- \<add your name here\>
+- Jukka Rissanen \<Nordic Semiconductor\>
 
 Co-chair nominations:
-- \<add your name here\>
+- Robert Lubos \<Nordic Semiconductor\>
 
 ## Safety Working Group
 
