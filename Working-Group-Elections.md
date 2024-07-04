@@ -58,6 +58,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
 - Anas Nashif (Intel)
+- Johann Fischer (Nordic Semiconductor)
 
 Chair nominations:
 - \<add your name here\>
@@ -73,6 +74,7 @@ Working Group member nominations:
 - Simon Hein (Baumer)
 - Keith Short (Google)
 - Fabio Baltieri (Google)
+- Johann Fischer (Nordic Semiconductor)
 
 Chair nominations:
 - Keith Short (Google)
