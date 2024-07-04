@@ -59,6 +59,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
 - Anas Nashif (Intel)
 - Johann Fischer (Nordic Semiconductor)
+- Carles Cufí (Nordic Semiconductor)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
