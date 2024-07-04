@@ -60,6 +60,7 @@ Working Group member nominations:
 - Anas Nashif (Intel)
 - Johann Fischer (Nordic Semiconductor)
 - Carles Cufí (Nordic Semiconductor)
+- Johan Hedberg (Silicon Labs)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
@@ -128,6 +129,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
 - Anas Nashif (Intel)
+- Johan Hedberg (Silicon Labs)
 
 Chair nominations:
 - \<add your name here\>
