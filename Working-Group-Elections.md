@@ -61,7 +61,7 @@ Working Group member nominations:
 - Johann Fischer (Nordic Semiconductor)
 
 Chair nominations:
-- \<add your name here\>
+- Carles Cufí (Nordic Semiconductor)
 
 Co-chair nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
