@@ -91,6 +91,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Jukka Rissanen \<Nordic Semiconductor\>
 - Robert Lubos \<Nordic Semiconductor\>
+- Jérôme Pouiller \<Silicon Labs\>
 
 Chair nominations:
 - Jukka Rissanen \<Nordic Semiconductor\>
