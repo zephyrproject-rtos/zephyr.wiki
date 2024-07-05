@@ -1,1 +1,1 @@
-not empty
+This a test of a MOTD. Do not merge! <b>AAAAAAHHHH!!!1</b>
