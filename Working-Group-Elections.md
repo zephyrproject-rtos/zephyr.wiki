@@ -45,10 +45,10 @@ Co-chair nominations:
 ## Toolchain Working Group
 
 Working Group member nominations:
-- \<add your name here\>
+- Torsten Tejlmand Rasmussen (Nordic Semiconductor)
 
 Chair nominations:
-- \<add your name here\>
+- Torsten Tejlmand Rasmussen (Nordic Semiconductor)
 
 Co-chair nominations:
 - \<add your name here\>
