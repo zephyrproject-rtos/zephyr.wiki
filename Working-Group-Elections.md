@@ -154,6 +154,7 @@ Working Group member nominations:
 - Pavel Vasilyev (Nordic Semiconductor)
 - Aleksander Khromykh (Nordic Semiconductor)
 - Vinayak Chettimada (Nordic Semiconductor)
+- Luis Ubieda (Croxel)
 
 Chair nominations:
 - \<add your name here\>
