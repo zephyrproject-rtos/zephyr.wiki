@@ -133,6 +133,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
 - Anas Nashif (Intel)
 - Johan Hedberg (Silicon Labs)
+- Bjarki Arge Andreasen (Nordic Semiconductor)
 
 Chair nominations:
 - \<add your name here\>
