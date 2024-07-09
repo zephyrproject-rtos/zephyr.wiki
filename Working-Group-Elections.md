@@ -63,6 +63,8 @@ Working Group member nominations:
 - Johan Hedberg (Silicon Labs)
 - Bjarki Arge Andreasen (Nordic Semiconductor)
 - Erwan Gouriou (STMicroelectronics)
+- Daniel DeGrasse (NXP)
+- Declan Snyder (NXP)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
@@ -92,6 +94,7 @@ Working Group member nominations:
 - Jukka Rissanen \<Nordic Semiconductor\>
 - Robert Lubos \<Nordic Semiconductor\>
 - Jérôme Pouiller \<Silicon Labs\>
+- David Leach \<NXP\>
 
 Chair nominations:
 - Jukka Rissanen \<Nordic Semiconductor\>
@@ -134,6 +137,7 @@ Working Group member nominations:
 - Anas Nashif (Intel)
 - Johan Hedberg (Silicon Labs)
 - Bjarki Arge Andreasen (Nordic Semiconductor)
+- David Leach (NXP)
 
 Chair nominations:
 - \<add your name here\>
