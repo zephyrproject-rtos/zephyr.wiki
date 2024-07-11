@@ -128,7 +128,7 @@ Chair nominations:
 - Tom Burdick (Intel)
 
 Co-chair nominations:
-- \<add your name here\>
+- Luis Ubieda (Croxel)
 
 ## Release Working Group
 
