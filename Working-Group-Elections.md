@@ -20,6 +20,7 @@ Depending on the working group and number of nominations submitted, an election 
 ## Security Working Group
 
 **Working Group member nominations:**
+- Christian Schlotter \<Carl Zeiss AG\>
 - \<add your name here\>
 
 **Chair:**
