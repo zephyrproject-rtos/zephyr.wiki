@@ -21,7 +21,7 @@ Depending on the working group and number of nominations submitted, an election 
 
 **Working Group member nominations:**
 - Christian Schlotter \<Carl Zeiss AG\>
-- \<add your name here\>
+- Flavio Ceolin \<Intel\>
 
 **Chair:**
 - Chair of the Security Committee
