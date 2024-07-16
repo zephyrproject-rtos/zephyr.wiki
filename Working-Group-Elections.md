@@ -11,7 +11,7 @@ Note that attending a working group continues to be open to everyone as before, 
 
 ## Nomination Deadline
 
-Deadline for nominations is Friday, July 12th.
+Deadline for nominations is Wed, July 31st.
 
 ## Elections
 
