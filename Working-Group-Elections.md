@@ -67,6 +67,7 @@ Working Group member nominations:
 - Daniel DeGrasse (NXP)
 - Declan Snyder (NXP)
 - Chris Friedt (Tenstorrent)
+- Maureen Helm (Analog Devices)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
@@ -83,6 +84,7 @@ Working Group member nominations:
 - Keith Short (Google)
 - Fabio Baltieri (Google)
 - Johann Fischer (Nordic Semiconductor)
+- Maureen Helm (Analog Devices)
 
 Chair nominations:
 - Keith Short (Google)
@@ -140,6 +142,7 @@ Working Group member nominations:
 - Johan Hedberg (Silicon Labs)
 - Bjarki Arge Andreasen (Nordic Semiconductor)
 - David Leach (NXP)
+- Maureen Helm (Analog Devices)
 
 Chair nominations:
 - \<add your name here\>
