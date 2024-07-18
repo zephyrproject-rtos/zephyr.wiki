@@ -23,6 +23,7 @@ Depending on the working group and number of nominations submitted, an election 
 - Christian Schlotter \<Carl Zeiss AG\>
 - Flavio Ceolin \<Intel\>
 - Tomi Fontanilles \<Nordic Semiconductor\>
+- Valerio Setti \<Baylibre\>
 
 **Chair:**
 - Chair of the Security Committee
