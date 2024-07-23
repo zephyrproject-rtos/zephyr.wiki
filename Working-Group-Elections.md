@@ -70,6 +70,7 @@ Working Group member nominations:
 - Declan Snyder (NXP)
 - Chris Friedt (Tenstorrent)
 - Maureen Helm (Analog Devices)
+- Jukka Rissanen (Nordic Semiconductor)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
