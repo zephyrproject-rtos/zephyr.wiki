@@ -71,6 +71,7 @@ Working Group member nominations:
 - Chris Friedt (Tenstorrent)
 - Maureen Helm (Analog Devices)
 - Jukka Rissanen (Nordic Semiconductor)
+- Jamie McCrae (Nordic Semiconductor)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
