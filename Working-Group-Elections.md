@@ -25,10 +25,10 @@ Depending on the working group and number of nominations submitted, an election 
 - Tomi Fontanilles \<Nordic Semiconductor\>
 - Valerio Setti \<Baylibre\>
 
-**Chair:**
+Chair nominations:
 - Chair of the Security Committee
 
-**Co-chair nominations:**
+Co-chair nominations:
 - Tomi Fontanilles \<Nordic Semiconductor\>
 
 ## Testing Working Group
