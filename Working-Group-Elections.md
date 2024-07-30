@@ -29,7 +29,7 @@ Depending on the working group and number of nominations submitted, an election 
 - Chair of the Security Committee
 
 **Co-chair nominations:**
-- \<add your name here\>
+- Tomi Fontanilles \<Nordic Semiconductor\>
 
 ## Testing Working Group
 
