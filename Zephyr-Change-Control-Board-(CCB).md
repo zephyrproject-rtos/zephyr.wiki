@@ -8,10 +8,9 @@ The following are the candidates for back-porting to stable branches and specifi
 - Functional Bug Fixes
 - Usability Bug Fixes and improvements
 - Documentation and Test Improvements 
-- Standalone and drop-in hardware support without any change to existing code.
 
 **Important**
-> All changes to stable releases SHALL have a bug open documenting the issue being fixed and the severity of the bug. 
+> All changes to stable releases SHALL have a bug open documenting the issue being fixed and the severity of the bug.
 
 Everything has to go through the CCB. Security fixes and bugfixes are non-contentious (though they still need go be approved by the CCB). Anything else needs approval from the CCB upon request from a particular developer, and will require justification and discussion. 
 
