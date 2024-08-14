@@ -2,7 +2,7 @@
 
 - [[Zephyr Committee and Working Groups]]
 - [[Zephyr Group Calendars]]
-- [[Zephyr Change Control Board (CCB)]]
+- [[Change Control and Backports to stable branches]]
 - [[Release Management]]
 - [[TSC Voting Process]]
 - [[Naming Conventions]]
