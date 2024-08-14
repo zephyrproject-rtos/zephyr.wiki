@@ -10,7 +10,7 @@ The following are the candidates for back-porting to stable branches and specifi
 - Documentation and Test Improvements 
 
 **Important**
-> All changes to stable releases SHALL have a bug open documenting the issue being fixed and the severity of the bug.
+> All changes to stable releases SHALL have a reference to an issue or a published advisory documenting the issue the backport is fixing and the severity of the issue or advisory.
 
 Everything has to go through the CCB. Security fixes and bugfixes are non-contentious (though they still need go be approved by the CCB). Anything else needs approval from the CCB upon request from a particular developer, and will require justification and discussion. 
 
