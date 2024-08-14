@@ -4,7 +4,7 @@ This weekly meeting reviews and triages open issues and release progress.
 ## Weekly Meeting
 
 * Meets every Tuesday, 9AM-10AM (PT)
-* Chairpersons: Anas Nashif (Intel), Alberto Escolar (Nordic)
+* Chairpersons: Dan Kalowsky (Ampere), Mahesh Mahadevan (Nordic)
 * Co-chair:
 * Core WG Members:
 * Next Election: TBD
