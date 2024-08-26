@@ -12,7 +12,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | Feature Freeze (RC1)                     | 2024/06/14 | 2024/10/25 |              |              |              |
 | 2nd Release Candidate (RC2)              | 2024/06/28 | 2024/11/01 |              |              |              |
 | Hard Freeze (RC3)                        | 2024/07/12 | 2024/11/08 |              |              |              |
-| Release                                  | 2024/07/26 | 2024/11/15 | 2025/03/14   | 2025/07/19   | 2025/11/14   |
+| Release                                  | 2024/07/26 | 2024/11/15 | 2025/03/14   | 2025/07/18   | 2025/11/14   |
 | End Of Life                              | 2027/01/26 |            |              |              |              |
 
 ## Previous Releases
