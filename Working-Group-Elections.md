@@ -24,6 +24,7 @@ Depending on the working group and number of nominations submitted, an election 
 - Flavio Ceolin \<Intel\>
 - Tomi Fontanilles \<Nordic Semiconductor\>
 - Valerio Setti \<Baylibre\>
+- David Leach \<NXP\>
 
 Chair nominations:
 - Chair of the Security Committee
