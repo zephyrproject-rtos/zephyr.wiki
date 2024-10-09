@@ -69,6 +69,7 @@ Working Group member nominations:
 - Erwan Gouriou (STMicroelectronics)
 - Daniel DeGrasse (NXP)
 - Declan Snyder (NXP)
+- Mahesh Mahadevan (NXP)
 - Chris Friedt (Tenstorrent)
 - Maureen Helm (Analog Devices)
 - Jukka Rissanen (Nordic Semiconductor)
@@ -148,6 +149,7 @@ Working Group member nominations:
 - Bjarki Arge Andreasen (Nordic Semiconductor)
 - David Leach (NXP)
 - Maureen Helm (Analog Devices)
+- Mahesh Mahadevan (NXP)
 
 Chair nominations:
 - \<add your name here\>
