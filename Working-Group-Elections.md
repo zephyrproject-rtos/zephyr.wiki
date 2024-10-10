@@ -76,6 +76,7 @@ Working Group member nominations:
 - Jukka Rissanen (Nordic Semiconductor)
 - Jamie McCrae (Nordic Semiconductor)
 - Jiafei Pan (NXP)
+- Andrej Butok (NXP)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
