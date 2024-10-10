@@ -25,6 +25,7 @@ Depending on the working group and number of nominations submitted, an election 
 - Tomi Fontanilles \<Nordic Semiconductor\>
 - Valerio Setti \<Baylibre\>
 - David Leach \<NXP\>
+- Andrej Butok \<NXP\>
 
 Chair nominations:
 - Chair of the Security Committee
