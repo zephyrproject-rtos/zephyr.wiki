@@ -108,7 +108,7 @@ Working Group member nominations:
 - Robert Lubos \<Nordic Semiconductor\>
 - Jérôme Pouiller \<Silicon Labs\>
 - David Leach \<NXP\>
-- Pieter De Gendt \<Pieter De Gendt\>
+- Pieter De Gendt \<Basalte\>
 
 Chair nominations:
 - Jukka Rissanen \<Nordic Semiconductor\>
