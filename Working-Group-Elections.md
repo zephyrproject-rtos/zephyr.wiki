@@ -165,7 +165,6 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Johan Hedberg (Silicon Labs)
-- Jonathan Rico (Nordic Semiconductor)
 - Emil Gydesen (Nordic Semiconductor)
 - Aleksander Wasaznik (Nordic Semiconductor) 
 - Carles Cufí (Nordic Semiconductor)
