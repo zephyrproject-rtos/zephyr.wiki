@@ -17,6 +17,12 @@ Deadline for nominations is October 29th.
 
 Depending on the working group and number of nominations submitted, an election process will take place to select the members of the WG and the chair/co-chair.
 
+- Once all nominations are in, each group will review the nominations and agree on the following:
+
+  - Number of voting members (minimum of 5)
+  - Multiple voting memebers of the same organisation. Some groups may agree to allow multiple members from the same organisation. This will impact the number of total members, i.e. if a group decides to allow having max. 2 members from the same organisation, the minimum number of voting members will at least 10. This is going to be a rare case and might only be applied to 1 or 2 working groups.
+  - In the cases where the number of nominations exceeds the minimal member (5), a vote will be required. All nominees will be able to cast a vote using the ranking vote method.
+
 ## Security Working Group
 
 **Working Group member nominations:**
