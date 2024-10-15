@@ -46,6 +46,7 @@ Working Group member nominations:
 - Hake Huang \<NXP\>
 - Yves Vandervennet \<NXP\>
 - Maciej Perkowski \<Nordic Semiconductor\>
+- Anas Nashif \<Intel\>
 
 
 Chair nominations:
@@ -59,6 +60,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
 - Stephanos Ioannidis (Centrinix)
+- Anas Nashif \<Intel\>
 
 Chair nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
