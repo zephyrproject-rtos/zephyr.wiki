@@ -47,6 +47,7 @@ Working Group member nominations:
 - Yves Vandervennet \<NXP\>
 - Maciej Perkowski \<Nordic Semiconductor\>
 - Anas Nashif \<Intel\>
+- Stephanos Ioannidis \<Centrinix\>
 
 
 Chair nominations:
