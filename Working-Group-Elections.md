@@ -58,12 +58,13 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
+- Stephanos Ioannidis (Centrinix)
 
 Chair nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
 
 Co-chair nominations:
-- \<add your name here\>
+- Stephanos Ioannidis (Centrinix)
 
 ## Architecture Working Group
 
@@ -85,6 +86,7 @@ Working Group member nominations:
 - Jiafei Pan (NXP)
 - Andrej Butok (NXP)
 - Pieter De Gendt (Basalte)
+- Stephanos Ioannidis (Centrinix)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
@@ -162,6 +164,7 @@ Working Group member nominations:
 - David Leach (NXP)
 - Maureen Helm (Analog Devices)
 - Mahesh Mahadevan (NXP)
+- Stephanos Ioannidis (Centrinix)
 
 Chair nominations:
 - \<add your name here\>
