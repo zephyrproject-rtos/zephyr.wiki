@@ -111,7 +111,7 @@ Chair nominations:
 - Keith Short (Google)
 
 Co-chair nominations:
-- \<add your name here\>
+- Anas Nashif (Intel)
 
 ## Networking Working Group
 
