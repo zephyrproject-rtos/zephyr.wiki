@@ -190,6 +190,7 @@ Working Group member nominations:
 - Aleksander Khromykh (Nordic Semiconductor)
 - Vinayak Chettimada (Nordic Semiconductor)
 - Luis Ubieda (Croxel)
+- Wolfgang Puffitsch (Oticon)
 
 Chair nominations:
 - \<add your name here\>
