@@ -193,7 +193,7 @@ Working Group member nominations:
 - Wolfgang Puffitsch (Oticon)
 
 Chair nominations:
-- \<add your name here\>
+- Johan Hedberg (Silicon Labs)
 
 Co-chair nominations:
 - \<add your name here\>
