@@ -196,4 +196,4 @@ Chair nominations:
 - Johan Hedberg (Silicon Labs)
 
 Co-chair nominations:
-- \<add your name here\>
+- Aleksander Wasaznik (Nordic Semiconductor)
