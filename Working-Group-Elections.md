@@ -169,6 +169,7 @@ Working Group member nominations:
 - Maureen Helm (Analog Devices)
 - Mahesh Mahadevan (NXP)
 - Stephanos Ioannidis (Centrinix)
+- Dan Kalowsky (Ampere Computing)
 
 Chair nominations:
 - \<add your name here\>
