@@ -160,7 +160,7 @@ Co-chair nominations:
 - Luis Ubieda (Croxel)
 
 ## Release Working Group
-
+- Fabio Baltieri (Google)
 Working Group member nominations:
 - Henrik Brix Andersen (Vestas Wind Systems A/S)
 - Anas Nashif (Intel)
@@ -171,6 +171,7 @@ Working Group member nominations:
 - Mahesh Mahadevan (NXP)
 - Stephanos Ioannidis (Centrinix)
 - Dan Kalowsky (Ampere Computing)
+- Fabio Baltieri (Google)
 
 Chair nominations:
 - \<add your name here\>
