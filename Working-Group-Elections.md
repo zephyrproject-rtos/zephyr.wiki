@@ -152,6 +152,7 @@ Working Group member nominations:
 - Yuval Peress (Google)
 - Luis Ubieda (Croxel)
 - Maureen Helm (Analog)
+- Al Semjonovs (Google)
 
 Chair nominations:
 - Tom Burdick (Intel)
