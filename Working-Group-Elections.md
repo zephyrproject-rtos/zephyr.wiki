@@ -91,6 +91,7 @@ Working Group member nominations:
 - Andrej Butok (NXP)
 - Pieter De Gendt (Basalte)
 - Stephanos Ioannidis (Centrinix)
+- Fabio Baltieri (Google)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
