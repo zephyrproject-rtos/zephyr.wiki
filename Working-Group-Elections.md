@@ -93,6 +93,7 @@ Working Group member nominations:
 - Pieter De Gendt (Basalte)
 - Stephanos Ioannidis (Centrinix)
 - Fabio Baltieri (Google)
+- Tom Burdick (Intel)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
