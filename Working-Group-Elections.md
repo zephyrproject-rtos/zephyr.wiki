@@ -156,6 +156,7 @@ Working Group member nominations:
 - Luis Ubieda (Croxel)
 - Maureen Helm (Analog)
 - Al Semjonovs (Google)
+- Benjamin Perseghetti (NXP)
 
 Chair nominations:
 - Tom Burdick (Intel)
