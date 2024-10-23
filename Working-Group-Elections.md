@@ -63,6 +63,7 @@ Working Group member nominations:
 - Stephanos Ioannidis (Centrinix)
 - Anas Nashif \<Intel\>
 - Danny Ørndrup (Oticon)
+- Daniel Leung (Intel)
 
 Chair nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
@@ -94,6 +95,7 @@ Working Group member nominations:
 - Stephanos Ioannidis (Centrinix)
 - Fabio Baltieri (Google)
 - Tom Burdick (Intel)
+- Daniel Leung (Intel)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
