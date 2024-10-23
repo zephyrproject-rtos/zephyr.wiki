@@ -62,6 +62,7 @@ Working Group member nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
 - Stephanos Ioannidis (Centrinix)
 - Anas Nashif \<Intel\>
+- Danny Ørndrup (Oticon)
 
 Chair nominations:
 - Torsten Tejlmand Rasmussen (Nordic Semiconductor)
