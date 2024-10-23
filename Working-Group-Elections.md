@@ -151,6 +151,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Tom Burdick (Intel)
+- Lauren Murphy (Intel)
 - Yuval Peress (Google)
 - Luis Ubieda (Croxel)
 - Maureen Helm (Analog)
