@@ -49,6 +49,7 @@ Working Group member nominations:
 - Maciej Perkowski \<Nordic Semiconductor\>
 - Anas Nashif \<Intel\>
 - Stephanos Ioannidis \<Centrinix\>
+- Dmitrii Golovanov \<Intel>
 
 
 Chair nominations:
