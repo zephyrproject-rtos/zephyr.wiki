@@ -51,7 +51,7 @@ Working Group member nominations:
 
 
 Chair nominations:
-- \<add your name here\>
+- Maciej Perkowski \<Nordic Semiconductor\>
 
 Co-chair nominations:
 - \<add your name here\>
