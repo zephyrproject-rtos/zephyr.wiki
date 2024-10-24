@@ -33,6 +33,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Valerio Setti \<Baylibre\>
 - David Leach \<NXP\>
 - Andrej Butok \<NXP\>
+- Ruud Derwig \<Synopsys\>
 
 Chair nominations:
 - Chair of the Security Committee
