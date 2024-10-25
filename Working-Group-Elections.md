@@ -144,6 +144,7 @@ Working Group member nominations:
 - Nicole Pappler \<AlektoMetis\>
 - Peter Christ \<Carl Zeiss AG\>
 - Tobias Kästner \<Inovex\>
+- Alexey Brodkin \<Synopsys\>
 
 Chair:
 - Chair of the Safety Committee
