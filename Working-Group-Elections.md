@@ -98,6 +98,7 @@ Working Group member nominations:
 - Fabio Baltieri (Google)
 - Tom Burdick (Intel)
 - Daniel Leung (Intel)
+- Benjamin Cabé (Linux Foundation)
 
 Chair nominations:
 - Carles Cufí (Nordic Semiconductor)
@@ -115,6 +116,7 @@ Working Group member nominations:
 - Fabio Baltieri (Google)
 - Johann Fischer (Nordic Semiconductor)
 - Maureen Helm (Analog Devices)
+- Benjamin Cabé (Linux Foundation)
 
 Chair nominations:
 - Keith Short (Google)
@@ -182,6 +184,7 @@ Working Group member nominations:
 - Stephanos Ioannidis (Centrinix)
 - Dan Kalowsky (Ampere Computing)
 - Fabio Baltieri (Google)
+- Benjamin Cabé (Linux Foundation)
 
 Chair nominations:
 - \<add your name here\>
