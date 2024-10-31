@@ -195,15 +195,13 @@ Co-chair nominations:
 ## Bluetooth Working Group
 
 Working Group member nominations:
+
 - Johan Hedberg (Silicon Labs)
-- Emil Gydesen (Nordic Semiconductor)
 - Aleksander Wasaznik (Nordic Semiconductor) 
 - Carles Cufí (Nordic Semiconductor)
 - Szymon Janc (Codecoup)
 - Lyle Zhu (NXP Semiconductors)
-- Théo Battrel (Nordic Semiconductor)
 - Pavel Vasilyev (Nordic Semiconductor)
-- Aleksander Khromykh (Nordic Semiconductor)
 - Vinayak Chettimada (Nordic Semiconductor)
 - Luis Ubieda (Croxel)
 - Wolfgang Puffitsch (Oticon)
