@@ -1,6 +1,3 @@
-
-### Zephyr Bluetooth Working Group
-
 This weekly meeting for discussion on Bluetooth Host, Mesh, Audio and Controller topics
 
 * Meets every Thursday, 12:30-13:30 (GMT+1)
