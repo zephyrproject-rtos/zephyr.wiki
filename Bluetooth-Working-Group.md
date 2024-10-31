@@ -1,0 +1,9 @@
+
+### Zephyr Bluetooth Working Group
+
+This weekly meeting for discussion on Bluetooth Host, Mesh, Audio and Controller topics
+
+* Meets every Thursday, 12:30-13:30 (GMT+1)
+* Chairperson: Carles Cufí (Nordic)
+* Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95679393478?password=35da2e5b-4772-41db-81fc-0909044f3d15)
+* Meeting minutes: TBD
