@@ -56,7 +56,7 @@ Chair nominations:
 - Maciej Perkowski \<Nordic Semiconductor\>
 
 Co-chair nominations:
-- \<add your name here\>
+-  Hake Huang \<NXP\>
 
 ## Toolchain Working Group
 
