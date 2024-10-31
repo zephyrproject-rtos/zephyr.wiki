@@ -32,6 +32,7 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 - [[Safety Working Group]]
 - [[Sensors Working Group]]
 - [[Release Working Group]]
+- [[Bluetooth Working Group]]
 
 
 ## Other Project Meetings
