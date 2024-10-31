@@ -45,10 +45,3 @@ This weekly meeting for discussion on design/development of Zephyr
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/96166651399?password=519fc7bf-76b6-40b8-826a-dc8dab63dee4)
 * Meeting notes are posted in an [online document](https://docs.google.com/document/d/1e0IZaQiJMp0Wq63BpkE213wtDOyHzwllHaD_GsJ5dz4/edit#heading=h.xv4tb2nc9rvi)
 
-### Zephyr Bluetooth Meeting
-This weekly meeting for discussion on Bluetooth Host, Mesh, Audio and Controller topics
-
-* Meets every Thursday, 12:30-13:30 (GMT+1)
-* Chairperson: Carles Cufí (Nordic)
-* Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95679393478?password=35da2e5b-4772-41db-81fc-0909044f3d15)
-* Meeting minutes: TBD
