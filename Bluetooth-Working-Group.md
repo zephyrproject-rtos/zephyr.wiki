@@ -1,6 +1,6 @@
 ## Introduction
 
-TBD
+The Bluetooth Working Group serves as a forum to discuss any topics related to Zephyr Bluetooth support. The recurring agenda is to go through latest issues and pull requests. Other topics are often discussed as well and anyone is free to propose items to the agenda. The working group is open to anyone with an interest in Zephyr Bluetooth support.
 
 ## Online Meeting
 
