@@ -11,3 +11,13 @@ This weekly meeting for discussion on Bluetooth Host, Mesh, Audio and Controller
 * Co-chair: Aleksander Wasaznik (Nordic Semiconductor)
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95679393478?password=35da2e5b-4772-41db-81fc-0909044f3d15)
 * Meeting minutes: [Bluetooth WG Meeting Minutes](https://docs.google.com/document/d/16qyYSJIGhrp4V8apa5Q5DtSrdhAQjwRpIdBJRFn7YP4/edit?usp=sharing)
+
+## (Voting) Members
+
+* Johan Hedberg (Silicon Labs)
+* Aleksander Wasaznik (Nordic Semiconductor) 
+* Szymon Janc (Codecoup)
+* Lyle Zhu (NXP Semiconductors)
+* Vinayak Chettimada (Nordic Semiconductor)
+* Luis Ubieda (Croxel)
+* Wolfgang Puffitsch (Oticon)
