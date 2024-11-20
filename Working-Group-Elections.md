@@ -146,6 +146,7 @@ Working Group member nominations:
 - Peter Christ \<Carl Zeiss AG\>
 - Tobias Kästner \<Inovex\>
 - Alexey Brodkin \<Synopsys\>
+- Yves Vandervennet \<NXP\>
 
 Chair:
 - Chair of the Safety Committee
