@@ -85,7 +85,6 @@ Working Group member nominations:
 - Erwan Gouriou (STMicroelectronics)
 - Daniel DeGrasse (NXP)
 - Declan Snyder (NXP)
-- Mahesh Mahadevan (NXP)
 - Chris Friedt (Tenstorrent)
 - Florian Grandel (no affiliation)
 - Maureen Helm (Analog Devices)
