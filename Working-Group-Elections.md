@@ -83,7 +83,7 @@ Working Group member nominations:
 - Johan Hedberg (Silicon Labs)
 - Bjarki Arge Andreasen (Nordic Semiconductor)
 - Erwan Gouriou (STMicroelectronics)
-- Daniel DeGrasse (NXP)
+- Daniel DeGrasse (Tenstorrent)
 - Declan Snyder (NXP)
 - Chris Friedt (Tenstorrent)
 - Maureen Helm (Analog Devices)
