@@ -152,7 +152,7 @@ Chair:
 - Chair of the Safety Committee
 
 Co-chair nominations:
-- \<add your name here\>
+- Tobias Kästner \<Inovex\>
 
 ## Sensors Working Group
 
