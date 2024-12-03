@@ -86,7 +86,6 @@ Working Group member nominations:
 - Daniel DeGrasse (NXP)
 - Declan Snyder (NXP)
 - Chris Friedt (Tenstorrent)
-- Florian Grandel (no affiliation)
 - Maureen Helm (Analog Devices)
 - Jukka Rissanen (Nordic Semiconductor)
 - Jamie McCrae (Nordic Semiconductor)
