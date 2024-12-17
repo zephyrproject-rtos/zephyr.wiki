@@ -5,9 +5,8 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 * Meets every Tuesday, 8AM-9AM (PT) / 17h-18h (CET/CEST)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
-* Co-chair:
-* Core WG Members:
-* Next Election: TBD
+* Co-chair: Henrik Brix Andersen (Vestas Wind Systems A/S)
+* Next Election: December 2025
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/94658931419?password=b060b3b0-84f2-496b-9f6a-8acd9eeab5d8)
 * The discussion items are managed in a [GitHub Project](https://github.com/orgs/zephyrproject-rtos/projects/35)
   * Note that a separate [project](https://github.com/orgs/zephyrproject-rtos/projects/35) tracks the current status
@@ -15,3 +14,19 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 * To get an item (issue or Pull Request) included for discussion please add the label **Architecture Review** to the issue which will add it to the project in the Todo column.
 * Full meeting details here: https://lists.zephyrproject.org/g/devel/calendar
 * Minutes: https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk/edit
+
+
+## Current members (as of December 2024)
+
+* Henrik Brix Andersen (Vestas Wind Systems A/S) (co-chair)
+* Pieter De Gendt (Basalte)
+* Stephanos Ioannidis (Centrinix)
+* Fabio Baltieri (Google)
+* Benjamin Cabé (Linux Foundation)
+* Anas Nashif (Intel)
+* Carles Cufí (Nordic Semiconductor) (chair)
+* Johan Hedberg (Silicon Labs)
+* Erwan Gouriou (STMicroelectronics)
+* Maureen Helm (Analog Devices)
+* Chris Friedt (Tenstorrent)
+* Declan Snyder (NXP)
