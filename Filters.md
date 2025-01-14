@@ -17,7 +17,7 @@
 
 * [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee)
 
-* [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+-label%3A%22feature%22+-label%3A%22RFC%22+-label%3A%22TSC%22+-label%3A%22Backport%22+-label%3A%22Process%22+-label%3A%22feature+request%22+-label%3A%22bug%22+-label%3A%22Enhancement%22+-label%3A%22Hardware+Support%22+-label%3A%22Meta%22+-label%3A%22known+issue%22-label%3A%22Safety%22+-label%3A%22Role+Nomination%22+sort%3Aupdated-desc+)
+* [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+-label%3A%22feature%22+-label%3A%22RFC%22+-label%3A%22TSC%22+-label%3A%22Backport%22+-label%3A%22Process%22+-label%3A%22feature+request%22+-label%3A%22bug%22+-label%3A%22Enhancement%22+-label%3A%22Hardware+Support%22+-label%3A%22Meta%22+-label%3A%22known+issue%22+-label%3A%22Safety%22+-label%3A%22Role+Nomination%22+sort%3Aupdated-desc+)
 
 * [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
 
