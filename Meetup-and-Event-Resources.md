@@ -19,7 +19,7 @@ To alert us to an upcoming Zephyr meetup you are planning/would like to plan -- 
 ***
 💻 **_Event Registration_**
 * For Zephyr Members looking to organize a Meetup style event, we are able to assist in providing a simple registration site
-> * Example site: https://cvent.me/rL82ZA
+> * Example site: https://www.zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-hamburg-germany-oct-17-2024/
 > * Contact info@zephyrproject.org to get started
 ***
 :globe_with_meridians: **_Where to Present_**
