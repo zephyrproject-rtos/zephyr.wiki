@@ -12,15 +12,14 @@ To alert us to an upcoming Zephyr meetup you are planning/would like to plan -- 
 > 1. Identify other Members/Community Members interested in helping to organize the event (co-organizers) // Discord can be a good resource for this
 > 2. Identify a venue to host // Finding a company to host at their office can save on budget (oftentimes no cost)
 > 3. Determine an event date // 3-4+ weeks out is recommended, to allow time to assemble website, agenda and promote
-> 4. Build agenda // does not need to be 100% final when you launch registration site. Try to keep presentations short // See example Agenda at https://cvent.me/rL82ZA
+> 4. Build agenda // does not need to be 100% final when you launch registration site. Try to keep presentations short 
 > 5. Feed attendees // Don't forget to order food/drink. See Project Sponsorship below for available funding.
 > 6. Promote! // see Marketing & Promotion below
 > 7. Take photos at the event // A post-event Blog can help showcase Zephyr momentum in the region.
 ***
 💻 **_Event Registration_**
 * For Zephyr Members looking to organize a Meetup style event, we are able to assist in providing a simple registration site
-> * Example site: https://www.zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-hamburg-germany-oct-17-2024/
-> * Contact info@zephyrproject.org to get started
+> * Contact meetups@zephyrproject.org to get started
 ***
 :globe_with_meridians: **_Where to Present_**
 * While the community is certainly welcome to start up new Zephyr meetup groups, consider leveraging existing IoT / Open Source Meetups
