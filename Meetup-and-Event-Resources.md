@@ -69,6 +69,15 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 8. Austin, Texas (July 11, 2024) - [Zephyr Project Meetup in Austin, Texas: Recap blog](https://zephyrproject.org/recap-of-zephyr-meetup-in-austin/)
 
+9. Munich, Germany (September 26, 2024) - [Zephyr Project Meetup in Munich, Germany: What to expect blog](https://zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-munich-germany-sep-26-2024/)
+
+10. Austin, Texas (October 9, 2024) - [Zephyr Project Meetup in Austin, Texas: What to expect blog](https://zephyrproject.org/sneak-peek-whats-in-store-for-the-zephyr-project-meetup-in-austin-texas-october-9-2024/), [Recap blog: Zephyr Meetup in Austin, Texas](https://www.zephyrproject.org/breaking-new-ground-in-open-source-zephyr-project-meetup-austin-texas-recap/)
+
+11. Hamburg, Germany (October 17, 2024) - [Zephyr Project Meetup in Hamburg, Germany: What to expect blog](https://zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-hamburg-germany-oct-17-2024/)
+
+12. Aarhus, Denmark (November 12, 2024) - [Zephyr Project Meetup in Aarhus, Denmark: What to expect blog](https://zephyrproject.org/zephyr-meet-up-at-mjolner-informatics-in-aarhus-denmark-12-11-2024/)
+
+13. Zürich, Switzerland (November 21, 2024) - [Zephyr Project Meetup in Zürich, Switzerland: What to expect blog](https://www.zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-zurich-switzerland-november-21-2024/), [Recap blog: Zephyr Meetup: Zürich, Switzerland](https://www.zephyrproject.org/blog-recap-of-the-zephyr-project-meetup-zurich-switzerland/)
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
