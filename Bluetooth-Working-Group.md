@@ -42,9 +42,9 @@ The Bluetooth Working Group serves as a forum to discuss any topics related to Z
 |       | April 3 |
 | ----- | ------- |
 |  9:30 | LE Power Control (Oticon) |
-| 10:00 | Memory Budget Management (brainstorming + presentation from Demant) |
+| 10:00 | Memory Budget Management (brainstorming + presentation from Oticon) |
 | 11:00 | Coffee |
-| 11:15 | Future of AutoPTS (Demant + Sjanc?) |
+| 11:15 | Future of AutoPTS (Oticon+ Sjanc?) |
 | 11:45 | ??? |
 | 12:30 | Lunch |
 | 13:30 | Consolidated view on spec updates (Asbjørn or Rasmus) |
