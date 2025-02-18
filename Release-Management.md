@@ -15,7 +15,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 3.2 |  Sep 2022 | 3.2.0 | 8 Months (06/2023) | Fabio /  |   |
 | 3.1 |  Jun 2022 | 3.1.0 | 8 Months (02/2023) | Carles / Marti |   |
 | 3.0 |  Feb 2022 | 3.0.0 | 8 Months (11/2022) | Dan  |   |
-| 2.7 |  Oct 2021 | 2.7.5 | LTS (01/2025) | Chris |
+| 2.7 |  Oct 2021 | 2.7.6 | LTS (01/2025) | Chris |
 
 ## Release milestone dates
 
