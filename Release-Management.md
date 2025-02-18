@@ -12,7 +12,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 3.5 |  Oct 2023 | 3.5.0 | 8 Months (07/2024) | Johan / |   |
 | 3.4 |  Jun 2023 | 3.4.0 | 8 Months (02/2024) | Anas / Josh |   |
 | 3.3 |  Feb 2023 | 3.3.0 | 8 Months (11/2023) | Stephanos / Lauren |   |
-| 3.2 |  Sep 2022 | 3.2.0 | 8 Months (06/2023) | Fabio /  |   |
+| 3.2 |  Sep 2022 | 3.2.0 | 8 Months (06/2023) | Fabio / Mahesh |   |
 | 3.1 |  Jun 2022 | 3.1.0 | 8 Months (02/2023) | Carles / Marti |   |
 | 3.0 |  Feb 2022 | 3.0.0 | 8 Months (11/2022) | Dan  |   |
 | 2.7 |  Oct 2021 | 2.7.6 | LTS (01/2025) | Chris / Anas |
