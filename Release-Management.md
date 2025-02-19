@@ -5,7 +5,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
-| 4.1 |  Mar 2025 |  | 8 Months (11/2025) | Benjamin / Fabio |
+| 4.1 |  Mar 2025 |  | Development | Benjamin / Fabio |
 | 4.0 |  Nov 2024 | 4.0.0 | 8 Months (7/2025) | Dan / Mahesh |
 | 3.7 |  Jul 2024 | 3.7.1 | LTS (7/2029) | Anas / Alberto |
 | 3.6 |  Feb 2024 | 3.6.0 | EOL | Brix / Maureen |
@@ -27,7 +27,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 1.13 |  Sep 2018 | 1.13.0 | EOL | Anas |
 
 
-## Release milestone dates
+## 4.1 Release milestone dates
 
 | Milestone                                | 3.7 (LTS)  | 4.0        |      4.1     |      4.2     |     4.3      |
 |------------------------------------------|------------|------------|--------------|--------------|--------------|
@@ -39,19 +39,6 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | Hard Freeze (RC3)                        | 2024/07/12 | 2024/11/08 | 2025/02/28   |              |              |
 | Release                                  | 2024/07/26 | 2024/11/15 | 2025/03/07   | 2025/07/18   | 2025/11/14   |
 | End Of Life                              | 2027/01/26 | 2025/07/18 |              |              |              |
-
-## Previous Releases
-
-| Milestone                                | 3.1         | 3.2        | 3.3        | 3.4        | 3.5        | 3.6        |
-|------------------------------------------|-------------|------------|------------|------------|------------|------------|
-| Planning                                 |             | 2022/04/27 | 2022/08/26 | 2023/02/01 | 2023/05/20 | 2023/09/22 |
-| Review target milestones                 |             | 2022/08/12 | 2022/12/16 | 2023/05/05 | 2023/09/08 | 2024/01/05 |
-| Release and Timeline Announcement        | 2022/05/06  | 2022/09/02 | 2023/01/06 | 2023/05/19 | 2023/09/15 | 2024/01/19 |
-| Feature Freeze (RC1)                     | 2022/05/16  | 2022/09/09 | 2023/01/27 | 2023/05/26 | 2023/09/29 | 2024/02/02 |
-| 2nd Release Candidate (RC2)              | 2022/05/20  | 2022/09/16 | 2023/02/03 | 2023/06/02 | 2023/10/06 | 2024/02/09 |
-| Hard Freeze (RC3)                        | 2022/05/27  | 2022/09/23 | 2023/02/10 | 2023/06/09 | 2023/10/13 | 2024/02/16 |
-| Release                                  | 2022/06/03  | 2022/09/30 | 2023/02/17 | 2023/06/16 | 2023/10/20 | 2024/02/23 |
-| End Of Life                              | Ended       | Ended      | Ended      | Ended      | Ended     | Ended |
 
 Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
 
