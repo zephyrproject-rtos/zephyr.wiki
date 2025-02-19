@@ -3,19 +3,29 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 ## Release Activity
 
-| Release Version |  Release Date | Current Version | Support Level | Status | Maintainer |
-|-----------------|---------------|-----------------|---------------|------------|------------|
-| 4.1 |  Mar 2025 |  | 8 Months (11/2025) | Development | Benjamin / Fabio |
-| 4.0 |  Nov 2024 | 4.0.0 | 8 Months (7/2025) | Supported | Dan / Mahesh |
-| 3.7 |  Jul 2024 | 3.7.1 | LTS (7/2029) | Supported | Anas / Alberto |
-| 3.6 |  Feb 2024 | 3.6.0 | 8 Months (11/2024) | EOL | Brix / Maureen |
-| 3.5 |  Oct 2023 | 3.5.0 | 8 Months (07/2024) | EOL | Johan / Fabio |
-| 3.4 |  Jun 2023 | 3.4.0 | 8 Months (02/2024) | EOL | Anas / Josh |
-| 3.3 |  Feb 2023 | 3.3.0 | 8 Months (11/2023) | EOL | Stephanos / Lauren |
-| 3.2 |  Sep 2022 | 3.2.0 | 8 Months (06/2023) | EOL | Fabio / Mahesh |
-| 3.1 |  Jun 2022 | 3.1.0 | 8 Months (02/2023) | EOL | Carles / Marti |
-| 3.0 |  Feb 2022 | 3.0.0 | 8 Months (11/2022) | EOL | Dan  |
-| 2.7 |  Oct 2021 | 2.7.6 | LTS (01/2025) | EOL | Chris / Anas |
+| Release Version |  Release Date | Current Version | Support Level | Maintainer |
+|-----------------|---------------|-----------------|---------------|------------|
+| 4.1 |  Mar 2025 |  | 8 Months (11/2025) | Benjamin / Fabio |
+| 4.0 |  Nov 2024 | 4.0.0 | 8 Months (7/2025) | Dan / Mahesh |
+| 3.7 |  Jul 2024 | 3.7.1 | LTS (7/2029) | Anas / Alberto |
+| 3.6 |  Feb 2024 | 3.6.0 | EOL | Brix / Maureen |
+| 3.5 |  Oct 2023 | 3.5.0 | EOL | Johan / Fabio |
+| 3.4 |  Jun 2023 | 3.4.0 | EOL | Anas / Josh |
+| 3.3 |  Feb 2023 | 3.3.0 | EOL | Stephanos / Lauren |
+| 3.2 |  Sep 2022 | 3.2.0 | EOL | Fabio / Mahesh |
+| 3.1 |  Jun 2022 | 3.1.0 | EOL | Carles / Marti |
+| 3.0 |  Feb 2022 | 3.0.0 | EOL | Dan  |
+| 2.7 |  Oct 2021 | 2.7.6 | EOL | Chris / Anas |
+| 2.6 |  Jun 2021 | 2.6.0 | EOL | Kumar |
+| 2.5 |  Feb 2021 | 2.5.0 | EOL | Anas |
+| 2.4 |  Sep 2020 | 2.4.0 | EOL | Maureen |
+| 2.3 |  Jun 2020 | 2.3.0 | EOL | Carles |
+| 2.2 |  Feb 2020 | 2.2.0 | EOL | Johan |
+| 2.1 |  Dec 2019 | 2.1.0 | EOL | David |
+| 2.0 |  Sep 2019 | 2.0.0 | EOL | Ioannis |
+| 1.14 |  Apr 2019 | 1.14.3 | EOL | Kumar |
+| 1.13 |  Sep 2018 | 1.13.0 | EOL | Anas |
+
 
 ## Release milestone dates
 
