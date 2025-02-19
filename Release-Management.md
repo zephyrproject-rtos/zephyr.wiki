@@ -23,7 +23,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 2.2 |  Feb 2020 | 2.2.0 | EOL | Johan |
 | 2.1 |  Dec 2019 | 2.1.0 | EOL | David |
 | 2.0 |  Sep 2019 | 2.0.0 | EOL | Ioannis |
-| 1.14 |  Apr 2019 | 1.14.3 | EOL | Kumar |
+| 1.14 |  Apr 2019 | 1.14.3 | EOL - LTS | Kumar |
 | 1.13 |  Sep 2018 | 1.13.0 | EOL | Anas |
 
 
