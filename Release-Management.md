@@ -40,7 +40,18 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | Release                                  | 2025/03/07   | 
 | End Of Life                              | 2025/11      |
 
-Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
+
+## Future Releases
+
+
+| Release Version |  Release Date | Support Level | Maintainer |
+|-----------------|---------------|---------------|------------|
+| 4.2 |  Jul 2025 | 8 Month |  |
+| 4.3 |  Nov 2025 | 8 Month |  |
+| 4.4 |  Mar 2026 | 8 Month |  |
+| 4.5 |  Jul 2026 | 8 Month |  |
+| 4.6 |  Nov 2026 | 8 Month |  |
+| 4.7 |  Mar 2027 | LTS |  |
 
 
 ## Release management meetings
