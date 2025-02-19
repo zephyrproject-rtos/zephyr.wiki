@@ -54,6 +54,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 4.6 |  Nov 2026 | 8 Month |  |
 | 4.7 |  Mar 2027 | LTS |  |
 
+* Dates are tenative and subject to change.
 
 ## Release management meetings
 
