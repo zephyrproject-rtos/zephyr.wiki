@@ -29,16 +29,16 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 ## 4.1 Release milestone dates
 
-| Milestone                                | 3.7 (LTS)  | 4.0        |      4.1     |      4.2     |     4.3      |
-|------------------------------------------|------------|------------|--------------|--------------|--------------|
-| Planning                                 | 2024/01/12 | 2024/06/26 |              |              |              |
-| Review target milestones                 | 2024/05/10 | 2024/10/11 | 2025/01/31   |              |              |
-| Release and Timeline Announcement        | 2024/05/31 | 2024/10/18 | 2025/02/07   |              |              |
-| Feature Freeze (RC1)                     | 2024/06/14 | 2024/10/25 | 2025/02/14   |              |              |
-| 2nd Release Candidate (RC2)              | 2024/06/28 | 2024/11/01 | 2025/02/21   |              |              |
-| Hard Freeze (RC3)                        | 2024/07/12 | 2024/11/08 | 2025/02/28   |              |              |
-| Release                                  | 2024/07/26 | 2024/11/15 | 2025/03/07   | 2025/07/18   | 2025/11/14   |
-| End Of Life                              | 2027/01/26 | 2025/07/18 |              |              |              |
+| Milestone                                |    Date      | 
+|------------------------------------------|--------------|
+| Planning                                 |              |
+| Review target milestones                 | 2025/01/31   |
+| Release and Timeline Announcement        | 2025/02/07   |
+| Feature Freeze (RC1)                     | 2025/02/14   | 
+| 2nd Release Candidate (RC2)              | 2025/02/21   |
+| Hard Freeze (RC3)                        | 2025/02/28   | 
+| Release                                  | 2025/03/07   | 
+| End Of Life                              | 2025/11      |
 
 Note, as per the TSC F2F of 2019/10/31, releases after and including 2.4 have a 4 month cadence.<br>
 
