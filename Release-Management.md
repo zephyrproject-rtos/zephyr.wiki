@@ -1,6 +1,22 @@
 Please see 
 https://docs.zephyrproject.org/latest/project/release_process.html#release-milestones and https://docs.zephyrproject.org/latest/releases/ for the definition of the release process and release checkpoints and milestones.                                                                                                                       
 
+
+
+## 4.1 Release milestone dates
+
+| Milestone                                |    Date      | 
+|------------------------------------------|--------------|
+| Planning                                 |              |
+| Review target milestones                 | 2025/01/31   |
+| Release and Timeline Announcement        | 2025/02/07   |
+| Feature Freeze (RC1)                     | 2025/02/14   | 
+| 2nd Release Candidate (RC2)              | 2025/02/21   |
+| Hard Freeze (RC3)                        | 2025/02/28   | 
+| Release                                  | 2025/03/07   | 
+| End Of Life                              | 2025/11      |
+
+
 ## Release Activity
 
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
@@ -25,21 +41,6 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 2.0 |  Sep 2019 | 2.0.0 | EOL | Ioannis |
 | 1.14 |  Apr 2019 | 1.14.3 | EOL - LTS | Kumar |
 | 1.13 |  Sep 2018 | 1.13.0 | EOL | Anas |
-
-
-## 4.1 Release milestone dates
-
-| Milestone                                |    Date      | 
-|------------------------------------------|--------------|
-| Planning                                 |              |
-| Review target milestones                 | 2025/01/31   |
-| Release and Timeline Announcement        | 2025/02/07   |
-| Feature Freeze (RC1)                     | 2025/02/14   | 
-| 2nd Release Candidate (RC2)              | 2025/02/21   |
-| Hard Freeze (RC3)                        | 2025/02/28   | 
-| Release                                  | 2025/03/07   | 
-| End Of Life                              | 2025/11      |
-
 
 ## Future Releases
 
