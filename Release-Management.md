@@ -22,8 +22,8 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
 | 4.1 |  Mar 2025 |  | Development | Benjamin / Fabio |
-| 4.0 |  Nov 2024 | 4.0.0 | 8 Months (7/2025) | Dan / Mahesh |
-| 3.7 |  Jul 2024 | 3.7.1 | LTS (7/2029) | Anas / Alberto |
+| **4.0** |  Nov 2024 | 4.0.0 | 8 Months (7/2025) | Dan / Mahesh |
+| **3.7** |  Jul 2024 | 3.7.1 | LTS (7/2029) | Anas / Alberto |
 | 3.6 |  Feb 2024 | 3.6.0 | EOL | Brix / Maureen |
 | 3.5 |  Oct 2023 | 3.5.0 | EOL | Johan / Fabio |
 | 3.4 |  Jun 2023 | 3.4.0 | EOL | Anas / Josh |
