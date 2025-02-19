@@ -31,7 +31,7 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 | 3.2 |  Sep 2022 | 3.2.0 | EOL | Fabio / Mahesh |
 | 3.1 |  Jun 2022 | 3.1.0 | EOL | Carles / Marti |
 | 3.0 |  Feb 2022 | 3.0.0 | EOL | Dan  |
-| 2.7 |  Oct 2021 | 2.7.6 | EOL | Chris / Anas |
+| 2.7 |  Oct 2021 | 2.7.6 | EOL - LTS | Chris / Anas |
 | 2.6 |  Jun 2021 | 2.6.0 | EOL | Kumar |
 | 2.5 |  Feb 2021 | 2.5.0 | EOL | Anas |
 | 2.4 |  Sep 2020 | 2.4.0 | EOL | Maureen |
