@@ -9,8 +9,8 @@ Future release cycle dates are tentative dates and may change.
 |------------------------------------------|------------|------------|------------|
 | Planning                                 |            |            |            |
 | Review target milestones                 | **2025/01/31** |            |            |
-| Release and Timeline Announcement        | **2025/02/07** | _2025/06/21_ | _2025/07/17_ |
-| Feature Freeze (RC1)                     | **2025/02/14** | _2025/06/27_ | _2025/07/24_ |
+| Release and Timeline Announcement        | **2025/02/07** | _2025/06/21_ | _2025/10/17_ |
+| Feature Freeze (RC1)                     | **2025/02/14** | _2025/06/27_ | _2025/10/24_ |
 | 2nd Release Candidate (RC2)              | **2025/02/21** | _2025/07/04_ | _2025/10/31_ |
 | Hard Freeze (RC3)                        | **2025/02/28** | _2025/07/11_ | _2025/11/07_ |
 | Release                                  | **2025/03/07** | _2025/07/18_ | _2025/11/14_ |
