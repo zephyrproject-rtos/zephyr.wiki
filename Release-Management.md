@@ -1,21 +1,20 @@
 Please see 
 https://docs.zephyrproject.org/latest/project/release_process.html#release-milestones and https://docs.zephyrproject.org/latest/releases/ for the definition of the release process and release checkpoints and milestones.                                                                                                                       
 
+## Release milestone dates
 
+Future release cycle dates are tentative dates and may change.
 
-## 4.1 Release milestone dates
-
-| Milestone                                |    Date      | 
-|------------------------------------------|--------------|
-| Planning                                 |              |
-| Review target milestones                 | 2025/01/31   |
-| Release and Timeline Announcement        | 2025/02/07   |
-| Feature Freeze (RC1)                     | 2025/02/14   | 
-| 2nd Release Candidate (RC2)              | 2025/02/21   |
-| Hard Freeze (RC3)                        | 2025/02/28   | 
-| Release                                  | 2025/03/07   | 
-| End Of Life                              | 2025/11      |
-
+| Milestone                                |    **4.1**     |    _4.2_     |     _4.3_    |
+|------------------------------------------|------------|------------|------------|
+| Planning                                 |            |            |            |
+| Review target milestones                 | **2025/01/31** |            |            |
+| Release and Timeline Announcement        | **2025/02/07** | _2025/06/21_ | _2025/07/17_ |
+| Feature Freeze (RC1)                     | **2025/02/14** | _2025/06/27_ | _2025/07/24_ |
+| 2nd Release Candidate (RC2)              | **2025/02/21** | _2025/07/04_ | _2025/10/31_ |
+| Hard Freeze (RC3)                        | **2025/02/28** | _2025/07/11_ | _2025/11/07_ |
+| Release                                  | **2025/03/07** | _2025/07/18_ | _2025/11/14_ |
+| End Of Life                              | **v4.3**  |            |            |
 
 ## Release Activity
 
