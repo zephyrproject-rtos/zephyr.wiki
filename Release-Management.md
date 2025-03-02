@@ -14,7 +14,7 @@ Future release cycle dates are tentative dates and may change.
 | 2nd Release Candidate (RC2)              | **2025/02/21** | _2025/07/04_ | _2025/10/31_ |
 | Hard Freeze (RC3)                        | **2025/02/28** | _2025/07/11_ | _2025/11/07_ |
 | Release                                  | **2025/03/07** | _2025/07/18_ | _2025/11/14_ |
-| End Of Life                              | **v4.3**  |            |            |
+| End Of Life                              |   |            |            |
 
 ## Release Activity
 
