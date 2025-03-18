@@ -28,7 +28,7 @@ The Bluetooth Working Group serves as a forum to discuss any topics related to Z
 |       | April 2 |
 | ----- | ------- |
 |  9:30 | Welcome |
-|  9:45 | Dynamic registering of GATT services (Fredrik or Emil) |
+|  9:45 | Dynamic registering of GATT services (Fredrik) |
 | 10:45 | Coffee |
 | 11:00 | Redesign of callback: Avoid blocking stack on callbacks (brainstorming session + presentation from Oticon + presentation from Aleksander) |
 | 12:30 | Lunch |
@@ -45,8 +45,8 @@ The Bluetooth Working Group serves as a forum to discuss any topics related to Z
 | 11:00 | Coffee |
 | 11:15 | Future of AutoPTS (Oticon+ Sjanc?) |
 | 12:30 | Lunch |
-| 13:30 | Consolidated view on spec updates (Asbjørn or Rasmus) |
-| 14:30 | Overview of SHP (formerly AHP) (Rasmus or Asbjørn) |
+| 13:30 | Consolidated view on spec updates (Rasmus) |
+| 14:30 | Overview of SHP (formerly AHP) (Rasmus) |
 | 15:00 | Closing |
 
 </body>
