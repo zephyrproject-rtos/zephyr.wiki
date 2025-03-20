@@ -49,6 +49,5 @@ The Bluetooth Working Group serves as a forum to discuss any topics related to Z
 | 14:30 | Overview of SHP (formerly AHP) (Rasmus) |
 | 15:00 | Closing |
 
-</body>
-
-</html>
+* Topics which still need to be scheduled in somewhere
+  * HCI interface (H:4 format, userspace consideration, etc)
