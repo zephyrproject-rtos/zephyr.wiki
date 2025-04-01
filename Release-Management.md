@@ -20,7 +20,7 @@ Future release cycle dates are tentative dates and may change.
 
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
-| 4.3 |  Nov 2025 | | Future |  | Johan
+| 4.3 |  Nov 2025 | |  |  | Johan
 | 4.2 |  Jul 2025 | | Development |  | Dan/ Chris
 | **4.1** |  Mar 2025 | 4.1.0 | 8 Months (11/2025) | Benjamin / Fabio |
 | **4.0** |  Nov 2024 | 4.0.0 | 8 Months (7/2025) | Dan / Mahesh |
