@@ -10,7 +10,7 @@ The main responsibilities of the safety committee are:
 ## Weekly Meeting
 
 * Meets every Tuesday, 7AM-8AM (PT)
-* Chairperson: Simon Hein (Baumer)
+* Chairperson: Stéphane Parenti
 * Online conference link/phone, Meeting agenda and notes:  _**Members only**_
 
 ## How to get in contact
