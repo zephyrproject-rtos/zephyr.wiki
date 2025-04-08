@@ -9,7 +9,7 @@ The main responsibilities of the safety committee are:
 
 ## Weekly Meeting
 
-* Meets every Tuesday, 7AM-8AM (PT)
+* Meets every other Tuesday, 7AM-8AM (PT)
 * Chairperson: Stéphane Parenti
 * Online conference link/phone, Meeting agenda and notes:  _**Members only**_
 
