@@ -19,8 +19,8 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 ## Project Committees
 
 - [[Technical Steering Committee (TSC)]]
-- [[Marketing Committee](https://github.com/zephyrproject-rtos/zephyr/wiki/Marketing-Committee)]
-- [[Security Committee](https://github.com/zephyrproject-rtos/zephyr/wiki/Security-Committee)]
+- [Marketing Committee](https://github.com/zephyrproject-rtos/zephyr/wiki/Marketing-Committee)
+- [Security Committee](https://github.com/zephyrproject-rtos/zephyr/wiki/Security-Committee)
 - [[Safety Committee]]
 
 ## Project Working Groups
