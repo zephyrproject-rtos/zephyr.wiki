@@ -19,6 +19,8 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 ## Project Committees
 
 - [[Technical Steering Committee (TSC)]]
+- [Marketing Committee]
+- [Security Committee]
 - [[Safety Committee]]
 
 ## Project Working Groups
