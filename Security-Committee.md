@@ -11,10 +11,9 @@ The main responsibilities of the security committee are:
 
 Meets bi-weekly on Mondays, 7AM-8AM (PT)
 
-Security Committee Chair: 
-* David Brown (Linaro)
-Security Architect: 
-* Flavio Ceolin (Hubble Network)
+Security Committee Chair: David Brown (Linaro)
+
+Security Architect: Flavio Ceolin (Hubble Network)
 
 **This meeting is not open to the public.**
 
