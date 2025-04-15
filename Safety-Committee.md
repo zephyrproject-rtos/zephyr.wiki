@@ -11,6 +11,7 @@ The main responsibilities of the safety committee are:
 
 * Meets every other Tuesday, 7AM-8AM (PT)
 * Chairperson: Stéphane Parenti
+* Safety Architect: Tobias Kaestner
 * Online conference link/phone, Meeting agenda and notes:  _**Members only**_
 
 ## How to get in contact
