@@ -6,6 +6,9 @@ The Marketing Committee serves as the marketing and outreach body for the projec
 ## Weekly Meeting
 
 Meets on the 1st and 3rd Thursday of each month, 8AM-9AM (PT)
+
 Chairperson: Michael Gielda (Antmicro)
+
 Online conference link and phone:[ LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/91071256451?password=96948ffd-91d8-46bc-88fb-5b5b4385973e)
-Meeting agenda is kept in an[ online document](https://docs.google.com/document/d/1zmuOLOhWjwxkigxOibgu2LbjbwRnltbPhrYwmr7JFC8/edit?tab=t.0)
+
+Meeting agenda is kept in an [online document](https://docs.google.com/document/d/1zmuOLOhWjwxkigxOibgu2LbjbwRnltbPhrYwmr7JFC8/edit?tab=t.0)
