@@ -1,1 +1,1 @@
-Checkpatch does not seem to be running properly, check #release.
+Checkpatch compliance does not seem to be running properly, check #release.
