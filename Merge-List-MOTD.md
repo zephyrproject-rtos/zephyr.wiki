@@ -1,1 +1,1 @@
-empty
+Please make sure to perform a fresh run of "Compliance Checks / Run compliance checks on patch series (PR)" before merging.
