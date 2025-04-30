@@ -14,7 +14,8 @@
 |Embedded World Conference & Exhibition, China|CFP closed|June 11-13, 2025|Shanghai, China|<li>https://www.embedded-world.com.cn/en/index<li>https://call-for-papers.weka-fachmedien.de/frontend/index.php?sub=352
 |Open Source Summit North America 2025|CFP closed|June 23-25, 2025|Denver, Colorado|<li>https://events.linuxfoundation.org/open-source-summit-north-america/program/schedule/
 |Open Source Summit, India|CFP closed|August 5, 2025|Hyderabad, India|<li>https://events.linuxfoundation.org/open-source-summit-india/program/schedule-at-a-glance/
-|Open Source Summit Europe / Zephyr Developer Summit|CFP closes on Apr. 14, 2025|Aug 25-27, 2025|Amsterdam, Netherlands|<li>https://events.linuxfoundation.org/open-source-summit-europe/</li><li> https://events.linuxfoundation.org/open-source-summit-europe/program/cfp/</li>|
+|Open Source Summit Europe / Zephyr Developer Summit|CFP closes on Apr. 14, 2025|August 25-27, 2025|Amsterdam, Netherlands|<li>https://events.linuxfoundation.org/open-source-summit-europe/</li><li> https://events.linuxfoundation.org/open-source-summit-europe/program/cfp/</li>|
+|Zephyr in Science and Education|CFP closes on May 31, 2025|September 23 - 24,2025|Jena, Germany|<li>https://www.zephyrproject.org/event/zephyr-in-science-and-education/<li>https://www.zephyr-sceduconf.org/zise25
 |Open Source Summit, Korea|CFP closes on June 30 (Monday) at 3:59 PM KST|November 4-5, 2025|Seoul, South Korea|<li>https://events.linuxfoundation.org/open-source-summit-korea/<li>https://events.linuxfoundation.org/open-source-summit-korea/program/cfp/
 |Embedded World, North America|CFP closes on July 25, 2025|November 4-6, 2025|Anaheim, California|<li>https://embedded-world-na.com/<li>https://embedded-world-na.com/conference-program/call-for-papers/
 |Open Source India|CFP open|November 5-6, 2025|Bangalore, India|<li>https://www.opensourceindia.in/<li>https://docs.google.com/forms/d/e/1FAIpQLSfp2kMcjE4DyRNOsRbhOBXUhlCpAGO1H896ToPIc19OG3K5sg/viewform)
