@@ -24,7 +24,7 @@ The working group discusses, including but not limited to:
   * Minutes: [Live Minutes](https://docs.google.com/document/d/1HROTlAcp5TpzBdpAXIc2D7zmCvyFsg4NC4WTB5WK3oU/edit#heading=h.s8n3zq5dqe9f)
 
 ### Weekly requirements workshop
-  * Date/Time: 7AM-9AM (PT) / 10AM-12AM (EST) / 4PM-6PM (CET)
+  * Date/Time: Every Monday, 7AM-9AM (PT) / 10AM-12AM (EST) / 4PM-6PM (CET)
   * Link: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/98731002652?password=ffc181c1-aa15-4333-9c77-379f4aec7608)
   * Minutes: [Live Minutes](https://docs.google.com/document/d/1rd6BitpAoxQ6WCCNv4aoT4HuGprVY0Et4yNJeb6i-AQ/edit?usp=drive_link)
 
