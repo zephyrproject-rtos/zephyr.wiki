@@ -35,6 +35,8 @@
 
 * [Passing PRs partially reviewed](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+-review%3Achanges_requested+-review%3Anone+status%3Asuccess+-label%3ADNM+draft%3Afalse)
 
+* [Binary Blob Added PRs](https://github.com/zephyrproject-rtos/zephyr/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen+label%3A%22Binary+Blobs+Added%22)
+
 ## Continuous Integration
 
 * [Daily Bug Snapshot](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/bug_snapshot.yaml?query=event%3Aschedule)
