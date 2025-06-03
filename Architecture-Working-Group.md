@@ -17,7 +17,9 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 ## Weekly secondary meeting (DRAFT)
 
-* The secondary weekly meeting takes place every Thursday, 8AM-9AM (PT) / 17h-18h (CET/CEST)
+* The secondary weekly meeting takes place every Thursday, in weekly alternating times:
+  * UTC 15:00-16:00
+  * UTC 12:00-13:00
 * This is a meeting dedicated to topics that have already been introduced/presented in the main (Tuesday) meeting but require additional discussion time
   * Because they are complex in nature
   * Because they are long-running and require progress updates
