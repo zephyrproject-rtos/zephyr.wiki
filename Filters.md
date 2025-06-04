@@ -4,11 +4,11 @@
   * [Dashboard](https://stats.zephyrproject.org/testing/d/K57-gHUGk/bug-tracking-experimental?orgId=1&refresh=5m)
 
 * By Priority
-  * [High](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+high%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3)
-  * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+medium%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3)
-  * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+low%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3) 
-  * [Low with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22priority%3A+low%22+sort%3Aupdated-desc+-milestone%3Av1.14.1+-milestone%3Av1.14.2+-milestone%3Av1.14.3+linked%3Apr)
-  * [Release Blockers](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3Abug+label%3A%22Release+Blocker%22)
+  * [High](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20label%3A%22priority%3A%20high%22%20sort%3Aupdated-desc%20type%3ABug)
+  * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20label%3A%22priority%3A%20medium%22%20sort%3Aupdated-desc%20type%3ABug)
+  * [Low](is:open label:"priority: low" sort:updated-desc type:Bug ) 
+  * [Low with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22priority%3A%20low%22%20sort%3Aupdated-desc%20linked%3Apr)
+  * [Release Blockers](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22Release%20Blocker%22)
 
 * [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
 
