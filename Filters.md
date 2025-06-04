@@ -21,7 +21,7 @@
 
 * [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
 
-* [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3AEnhancement)
+* [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?q=sort%3Aupdated-desc%20is%3Aopen%20is%3Aissue%20type%3AEnhancement)
 
 * [SDK-NG issues](https://github.com/zephyrproject-rtos/sdk-ng/issues)
 
