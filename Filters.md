@@ -13,7 +13,7 @@
 * [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
 
 
-* [Bugs without Priority](https://github.com/zephyrproject-rtos/zephyr/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3Abug%20-label%3A%22priority%3A%20high%22%20-label%3A%22priority%3A%20medium%22%20-label%3A%22priority%3A%20low%22%20) 
+* [Bugs without Priority](https://github.com/zephyrproject-rtos/zephyr/issues?q=sort%3Aupdated-desc%20is%3Aopen%20is%3Aissue%20type%3ABug%20-label%3A%22priority%3A%20high%22%20-label%3A%22priority%3A%20medium%22%20-label%3A%22priority%3A%20low%22) 
 
 * [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Abug+no%3Aassignee)
 
