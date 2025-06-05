@@ -15,7 +15,7 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 * Full meeting details here: https://lists.zephyrproject.org/g/devel/calendar
 * Minutes: https://docs.google.com/document/d/1lv-8B5QE2m4FjBcvfqAXFIgQfW5oz6306zJ7GIZIWCk/edit
 
-## Weekly secondary meeting (DRAFT)
+## Weekly secondary meeting
 
 * The secondary weekly meeting takes place every Thursday, in weekly alternating times:
   * UTC 15:00-16:00
