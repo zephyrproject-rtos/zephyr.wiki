@@ -1,7 +1,7 @@
 ## Introduction
 The weekly Architecture Working Group call serves as a discussion forum for discussions related to APIs, guidelines and architectural decisions of the Zephyr project.
 
-## Weekly Meeting
+## Weekly primary meeting
 
 * Meets every Tuesday, 8AM-9AM (PT) / 17h-18h (CET/CEST)
 * Chairperson: Carles Cufí (Nordic Semiconductor)
