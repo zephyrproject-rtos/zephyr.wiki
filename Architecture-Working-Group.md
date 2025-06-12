@@ -20,7 +20,7 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 * The secondary weekly meeting takes place every Thursday, in weekly alternating times:
   * UTC 15:00-16:00
     * [LFX meeting 99076670471](https://zoom-lfx.platform.linuxfoundation.org/meeting/99076670471?password%3D07d11f9b-c16f-42de-acfb-4b2bb869743c)
-* UTC 12:00-13:00
+  * UTC 12:00-13:00
     * [LFX meeting 94694009417](https://zoom-lfx.platform.linuxfoundation.org/meeting/94694009417?password%3D884f2544-edf3-45f2-b151-a8e3066156ae)
 
 * This is a meeting dedicated to topics that have already been introduced/presented in the main (Tuesday) meeting but require additional discussion time
