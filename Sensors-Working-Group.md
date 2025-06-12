@@ -6,7 +6,7 @@ This bi-weekly meeting serves as a discussion forum for anything related to sens
 
 * When: Meets every Monday, 7AM-8AM (PT)
 * Chairperson: Tom Burdick (Intel)
-* Co-chair:
+* Co-chair: Luis Ubieda (Croxel)
 * Core WG Members:
 * Next Election: TBD
 * Mailing list: [sensors-wg](https://lists.zephyrproject.org/g/sensors-wg)
