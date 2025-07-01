@@ -14,7 +14,7 @@ The working group discusses, including but not limited to:
 * Elected members
   * Chairperson: Stéphane Parenti (Wind River)
   * Safety manager: Nicole Pappler (AlektoMetis)
-  * Safety architect: Tobias Kästner (Inovex )
+  * Safety architect: Tobias Kästner (Inovex)
 ## Meetings
   * [Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/zep?view=week) to register
 
