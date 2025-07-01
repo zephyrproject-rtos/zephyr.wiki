@@ -35,10 +35,10 @@ The working group discusses, including but not limited to:
 ## Current topic of interest
 ### Requirements
   * Requirements [to be added](https://github.com/orgs/zephyrproject-rtos/projects/23?pane=issue&itemId=28916071&issue=zephyrproject-rtos%7Czephyr%7C68005) 
-    * [Requirement adding] https://github.com/zephyrproject-rtos/reqmgmt/wiki/Requirement-adding
-    * [Requirements source](https://github.com/zephyrproject-rtos/reqmgmt/tree/main/docs)
-    * [Guideline](https://docs.zephyrproject.org/latest/safety/safety_requirements.html#guidelines) to follow
-    * [Requirements Doc.](https://zephyrproject-rtos.github.io/reqmgmt/)
+  * [Requirement adding](https://github.com/zephyrproject-rtos/reqmgmt/wiki/Requirement-adding)
+  * [Requirements source](https://github.com/zephyrproject-rtos/reqmgmt/tree/main/docs)
+  * [Guideline](https://docs.zephyrproject.org/latest/safety/safety_requirements.html#guidelines) to follow
+  * [Requirements Doc.](https://zephyrproject-rtos.github.io/reqmgmt/)
 
 
 ## Voting group members
