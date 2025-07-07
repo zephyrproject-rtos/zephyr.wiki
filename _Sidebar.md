@@ -1,6 +1,5 @@
 **[Wiki Home](Home)**
 
-- [[Safety FAQ]]
 - [[Zephyr Committee and Working Groups]]
 - [[Zephyr Group Calendars]]
 - [[Change Control and Backports to stable branches]]
