@@ -5,9 +5,12 @@ The working group is open for everyone who is interested to advance the Zephyr s
 
 The working group discusses, including but not limited to:
 * Working towards a auditable code base for safety certification.
-* Safety processes: Design, Development, Reviews, Safetry analyses, Tests and Tools
+* Safety processes: Design, Development, Reviews, Safety analyses, Tests and Tools
 * Requirements and quality processes needed to achieve a auditable code base.
 
+# FAQ
+
+For more information, go to the Zephyr [Safety FAQ](https://github.com/zephyrproject-rtos/zephyr/wiki/Safety-FAQ)
 
 # Working group details
 * Mailing list: [safety-wg](https://lists.zephyrproject.org/g/safety-wg)
