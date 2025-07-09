@@ -22,7 +22,7 @@ When starting a merge batch, there are a few best practices to follow designed t
     * Merging of a revert to correct CI is an exception.
 * The CI should be in a completed state (see exceptions above), as denoted by a red X or green check on the merge-list page.
     * Disrupting a CI job can impact the ability to get a clean status on the main branch.
-    * A typical merge batch CI run to completion can range between 2 hours and 5-6 hours depending on the time of the day.
+    * A typical merge batch CI run to completion takes 1 to 2 hours depending on the time of the day.
 * Outstanding hotfixes should be prioritized first.
 * PRs should be merged from oldest (lowest) to most recent (top of page) to minimize rebase conflicts
 
