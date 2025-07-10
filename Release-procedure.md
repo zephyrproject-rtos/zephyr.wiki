@@ -1,1 +1,0 @@
-This content has moved to [Release Procedure](https://docs.zephyrproject.org/latest/development_process/release_process.html#release-procedure)
