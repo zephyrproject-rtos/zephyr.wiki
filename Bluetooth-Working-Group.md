@@ -4,7 +4,7 @@ The Bluetooth Working Group serves as a forum to discuss any topics related to Z
 
 ## Online Meeting
 
-* Meets every Thursday, 12:30-13:30 (GMT+1)
+* Meets every Thursday, 12:30-13:30 CET/CEST
 * Chairperson: Johan Hedberg (Silicon Labs)
 * Co-chair: Aleksander Wasaznik (Nordic Semiconductor)
 * Online conference link and phone: [LFX meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/95679393478?password=35da2e5b-4772-41db-81fc-0909044f3d15)
