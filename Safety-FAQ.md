@@ -7,7 +7,7 @@ You will find some of these standards mentioned in the scope section below.
 These standards include, but not limited to, definition of: terminology, activities to be performed, organizational/project requirements, independence requirements, evidence of lifecycle execution requirements…
 Safety lifecycle activities are added on top of the typical software lifecycle activities to ensure that the software is operating as designed as well as designed to prevent and/or reduce the risk of failures and/or mitigate their effect.
 
-# Why does Zephyr needs safety?
+# Why does Zephyr need safety?
 > Some companies are looking at using Zephyr for applications in machinery, automotive, appliances, medical, which is why the Zephyr RTOS project is looking at strengthening and enhancing its software lifecycle to comply with the respective industry standards. 
 
 # Why IEC 61508?
