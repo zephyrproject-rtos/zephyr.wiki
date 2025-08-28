@@ -9,3 +9,4 @@
 - [[Continuous Integration]]
 - [[Filters]]
 - [[Dashboards]]
+- [[Safety FAQ]]
