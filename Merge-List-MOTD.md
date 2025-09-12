@@ -1,1 +1,1 @@
-Let us try to get https://github.com/zephyrproject-rtos/zephyr/pull/92805 as the first in on the next merge batch, before more conflicts arise.
+empty
