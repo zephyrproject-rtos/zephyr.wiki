@@ -1,8 +1,5 @@
 ## Issues
 
-* Dashboard (Grafana)
-  * [Dashboard](https://stats.zephyrproject.org/testing/d/K57-gHUGk/bug-tracking-experimental?orgId=1&refresh=5m)
-
 * By Priority
   * [High](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20label%3A%22priority%3A%20high%22%20sort%3Aupdated-desc%20type%3ABug)
   * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20label%3A%22priority%3A%20medium%22%20sort%3Aupdated-desc%20type%3ABug)
