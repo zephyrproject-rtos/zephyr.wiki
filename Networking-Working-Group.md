@@ -5,8 +5,8 @@ This monthly meeting serves as a discussion forum for anything related to networ
 # Online meeting
 
 * Meets every 2nd Monday of a month from 8AM-9AM (PT)
-* Chairperson: Robert Lubos (Nordic Semiconductor)
-* Co-chair:
+* Chairperson: Jukka Rissanen (Nordic Semiconductor)
+* Co-chair: Robert Lubos (Nordic Semiconductor)
 * Core WG Members:
 * Next Election: TBD
 * Mailing list: [networking](https://lists.zephyrproject.org/g/networking/topics)
