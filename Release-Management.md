@@ -47,16 +47,15 @@ Future release cycle dates are tentative dates and may change.
 
 ## Future Releases
 
-
 | Release Version |  Release Date | Support Level | Maintainer |
 |-----------------|---------------|---------------|------------|
-| 4.3 |  Nov 2025 | 8 Month |  |
-| 4.4 |  Mar 2026 | 8 Month |  |
-| 4.5 |  Jul 2026 | 8 Month |  |
-| 4.6 |  Nov 2026 | 8 Month |  |
+| 4.3 |  Nov 2025 | 8 Months |  |
+| 4.4 |  Mar 2026 | 8 Months |  |
+| 4.5 |  Jul 2026 | 8 Months |  |
+| 4.6 |  Nov 2026 | 8 Months |  |
 | 4.7 |  Mar 2027 | LTS |  |
 
-* Dates are tenative and subject to change.
+* Dates are tentative and subject to change.
 
 ## Release management meetings
 
