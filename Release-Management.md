@@ -5,17 +5,17 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 Future release cycle dates are tentative dates and may change.
 
-| Milestone                                |    **_4.2_**    |     _4.3_    |
-|------------------------------------------|-----------------|--------------|
-| Planning                                 |                 |              |
-| Review target milestones                 |                 |              |
-| Release and Timeline Announcement        |  _2025/06/21_   | _2025/10/10_ |
-| Release and Timeline Reminder            |                 | _2025/10/17_ |
-| Feature Freeze (RC1)                     |  _2025/06/27_   | _2025/10/24_ |
-| 2nd Release Candidate (RC2)              |  _2025/07/08_   | _2025/10/31_ |
-| Hard Freeze (RC3)                        |  _2025/07/11_   | _2025/11/07_ |
-| Release                                  |  _2025/07/18_   | _2025/11/14_ |
-| End Of Life                              |  _2026/03/18_   |              |
+| Milestone                                |        _4.3_    |
+|------------------------------------------|-----------------|
+| Planning                                 |                 |
+| Review target milestones                 |                 |
+| Release and Timeline Announcement        |  _2025/10/10_   |
+| Release and Timeline Reminder            |  _2025/10/17_   |
+| Feature Freeze (RC1)                     |  _2025/10/24_   |
+| 2nd Release Candidate (RC2)              |  _2025/10/31_   |
+| Hard Freeze (RC3)                        |  _2025/11/07_   |
+| Release                                  |  _2025/11/14_   |
+| End Of Life                              |                 |
 
 ## Release Activity
 
