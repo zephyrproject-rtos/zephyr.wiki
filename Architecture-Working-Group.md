@@ -3,7 +3,7 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 ## Weekly primary meeting
 
-* Meets every Tuesday, 8AM-9AM (PT) / 17h-18h (CET/CEST)
+* Meets every Tuesday, UTC 15:00-16:00 (8AM-9AM (PT) / 17h-18h (CET/CEST))
 * Chairperson: Carles Cufí (Nordic Semiconductor)
 * Co-chair: Henrik Brix Andersen (Vestas Wind Systems A/S)
 * Next Election: December 2025
