@@ -11,7 +11,7 @@ Note that attending a working group continues to be open to everyone as before, 
 
 ## Nomination Deadline
 
-Deadline for nominations is October 29th.
+Deadline for nominations is December 3rd.
 
 ## Elections
 
@@ -27,163 +27,96 @@ Once all nominations are in, each group will review the nominations and agree on
 ## Security Working Group
 
 **Working Group member nominations:**
-- Christian Schlotter \<Carl Zeiss AG\>
-- Flavio Ceolin \<Intel\>
-- Tomi Fontanilles \<Nordic Semiconductor\>
-- Valerio Setti \<Baylibre\>
-- David Leach \<NXP\>
-- Andrej Butok \<NXP\>
-- Ruud Derwig \<Synopsys\>
+- You name here (@github handle)
 
 Chair nominations:
 - Chair of the Security Committee
 
 Co-chair nominations:
-- Tomi Fontanilles \<Nordic Semiconductor\>
+- You name here (@github handle)
 
 ## Testing Working Group
 
 Working Group member nominations:
-- Hake Huang \<NXP\>
-- Yves Vandervennet \<NXP\>
-- Maciej Perkowski \<Nordic Semiconductor\>
-- Anas Nashif \<Intel\>
-- Stephanos Ioannidis \<Centrinix\>
-- Dmitrii Golovanov \<Intel>
+- You name here (@github handle)
 
 
 Chair nominations:
-- Maciej Perkowski \<Nordic Semiconductor\>
+- You name here (@github handle)
 
 Co-chair nominations:
--  Hake Huang \<NXP\>
+- You name here (@github handle)
 
 ## Toolchain Working Group
 
 Working Group member nominations:
-- Torsten Tejlmand Rasmussen (Nordic Semiconductor)
-- Stephanos Ioannidis (Centrinix)
-- Anas Nashif \<Intel\>
-- Danny Ørndrup (Oticon)
-- Daniel Leung (Intel)
+- You name here (@github handle)
 
 Chair nominations:
-- Torsten Tejlmand Rasmussen (Nordic Semiconductor)
+- You name here (@github handle)
 
 Co-chair nominations:
-- Stephanos Ioannidis (Centrinix)
+- You name here (@github handle)
 
 ## Architecture Working Group
 
 Working Group member nominations:
-- Henrik Brix Andersen (Vestas Wind Systems A/S)
-- Pieter De Gendt (Basalte)
-- Stephanos Ioannidis (Centrinix)
-- Fabio Baltieri (Google)
-- Benjamin Cabé (Linux Foundation)
-- Anas Nashif (Intel)
-- Carles Cufí (Nordic Semiconductor)
-- Johan Hedberg (Silicon Labs)
-- Erwan Gouriou (STMicroelectronics)
-- Maureen Helm (Analog Devices)
-- Chris Friedt (Tenstorrent)
-- Declan Snyder (NXP)
-- Daniel DeGrasse (Tenstorrent)
-- Andrej Butok (NXP)
-- Jiafei Pan (NXP)
-- Bjarki Arge Andreasen (Nordic Semiconductor)
-- Johann Fischer (Nordic Semiconductor)
-- Jukka Rissanen (Nordic Semiconductor)
-- Jamie McCrae (Nordic Semiconductor)
-- Daniel Leung (Intel)
-- Tom Burdick (Intel)
+- You name here (@github handle)
 
 Chair nominations:
-- Carles Cufí (Nordic Semiconductor)
+- You name here (@github handle)
 
 Co-chair nominations:
-- Henrik Brix Andersen (Vestas Wind Systems A/S)
+- You name here (@github handle)
 
 ## Process Working Group
 
 Working Group member nominations:
-- Anas Nashif (Intel)
-- David Leach (NXP)
-- Simon Hein (Baumer)
-- Keith Short (Google)
-- Fabio Baltieri (Google)
-- Johann Fischer (Nordic Semiconductor)
-- Maureen Helm (Analog Devices)
-- Benjamin Cabé (Linux Foundation)
+- You name here (@github handle)
 
 Chair nominations:
-- Keith Short (Google)
+- You name here (@github handle)
 
 Co-chair nominations:
-- Anas Nashif (Intel)
+- You name here (@github handle)
 
 ## Networking Working Group
 
 Working Group member nominations:
-- Jukka Rissanen \<Nordic Semiconductor\>
-- Robert Lubos \<Nordic Semiconductor\>
-- Jérôme Pouiller \<Silicon Labs\>
-- David Leach \<NXP\>
-- Pieter De Gendt \<Basalte\>
+- You name here (@github handle)
 
 Chair nominations:
-- Jukka Rissanen \<Nordic Semiconductor\>
+- You name here (@github handle)
 
 Co-chair nominations:
-- Robert Lubos \<Nordic Semiconductor\>
+- You name here (@github handle)
 
 ## Safety Working Group
 
 Working Group member nominations:
-- Simon Hein \<Baumer\>
-- Nicole Pappler \<AlektoMetis\>
-- Peter Christ \<Carl Zeiss AG\>
-- Tobias Kästner \<Inovex\>
-- Alexey Brodkin \<Synopsys\>
-- Yves Vandervennet \<NXP\>
+- You name here (@github handle)
 
 Chair:
-- Chair of the Safety Committee
+- You name here (@github handle)
 
 Co-chair nominations:
-- Tobias Kästner \<Inovex\>
+- You name here (@github handle)
 
 ## Sensors Working Group
 
 Working Group member nominations:
-- Tom Burdick (Intel)
-- Lauren Murphy (Intel)
-- Yuval Peress (Google)
-- Luis Ubieda (Croxel)
-- Maureen Helm (Analog)
-- Al Semjonovs (Google)
-- Benjamin Perseghetti (NXP)
+- You name here (@github handle)
 
 Chair nominations:
-- Tom Burdick (Intel)
+- You name here (@github handle)
 
 Co-chair nominations:
-- Luis Ubieda (Croxel)
+- You name here (@github handle)
 
 ## Release Working Group
 
 Working Group member nominations:
-- Henrik Brix Andersen (Vestas Wind Systems A/S)
-- Anas Nashif (Intel)
-- Johan Hedberg (Silicon Labs)
-- Bjarki Arge Andreasen (Nordic Semiconductor)
-- David Leach (NXP)
-- Maureen Helm (Analog Devices)
-- Mahesh Mahadevan (NXP)
-- Stephanos Ioannidis (Centrinix)
-- Dan Kalowsky (Ampere Computing)
-- Fabio Baltieri (Google)
-- Benjamin Cabé (Linux Foundation)
+- You name here (@github handle)
 
 Chair nominations:
 - \<add your name here\>
@@ -195,18 +128,10 @@ Co-chair nominations:
 
 Working Group member nominations:
 
-- Johan Hedberg (Silicon Labs)
-- Aleksander Wasaznik (Nordic Semiconductor) 
-- Carles Cufí (Nordic Semiconductor)
-- Szymon Janc (Codecoup)
-- Lyle Zhu (NXP Semiconductors)
-- Pavel Vasilyev (Nordic Semiconductor)
-- Vinayak Chettimada (Nordic Semiconductor)
-- Luis Ubieda (Croxel)
-- Wolfgang Puffitsch (Oticon)
+- You name here (@github handle)
 
 Chair nominations:
-- Johan Hedberg (Silicon Labs)
+- You name here (@github handle)
 
 Co-chair nominations:
-- Aleksander Wasaznik (Nordic Semiconductor)
+- You name here (@github handle)
