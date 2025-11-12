@@ -1,7 +1,7 @@
 For more details on the process and eligibility, see https://docs.zephyrproject.org/latest/project/working_groups.html
 
 
-This page is for the 2nd cycle of WG (2025-2026)
+This page is for the 2nd cycle of WG (2025-2026). Still WIP and subject to TSC approval.
 
 # Nominations
 
