@@ -1,6 +1,8 @@
 For more details on the process and eligibility, see https://docs.zephyrproject.org/latest/project/working_groups.html
 
 
+This page is for the 2nd cycle of WG (2025-2026)
+
 # Nominations
 
 To be able to nominate yourself as a voting member of the working group, you must be a Zephyr project [Collaborator](https://docs.zephyrproject.org/latest/project/project_roles.html#collaborator) and be able to participate both online (WG meetings) and offline (discord, email, etc.) in WG discussions and decision making. Decisions made in a working group require a consensus with a 60% quorum, so your continuous participation in the working group activities is essential for its success.
