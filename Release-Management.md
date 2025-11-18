@@ -24,9 +24,9 @@ Future release cycle dates are tentative dates and may change.
 | 4.6 |  April 2027 | | Planned |  |
 | 4.5 |  October 2026 | | Planned |  |
 | 4.4 |  April 2026 | | Planned |  |
-| 4.3 |  Nov 2025 | 4.3.0 | 12 Month (10/2026) | Johan / Chris |
+| **4.3** |  Nov 2025 | 4.3.0 | 12 Month (10/2026) | Johan / Chris |
 | **4.2** |  Jul 2025 | 4.2.1 | 8 Months (03/2026) | Dan K. / Daniel D. |
-| **4.1** |  Mar 2025 | 4.1.0 | 8 Months (11/2025) | Benjamin / Fabio |
+| 4.1 |  Mar 2025 | 4.1.0 | EOL | Benjamin / Fabio |
 | 4.0 |  Nov 2024 | 4.0.0 | EOL | Dan / Mahesh |
 | **3.7** |  Jul 2024 | 3.7.1 | LTS (7/2029) | Anas / Alberto |
 | 3.6 |  Feb 2024 | 3.6.0 | EOL | Brix / Maureen |
