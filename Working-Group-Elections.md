@@ -126,6 +126,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
+- Dan Kalowsky (@dkalowsk)
 - You name here (@github handle)
 
 Chair nominations:
