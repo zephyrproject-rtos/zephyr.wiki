@@ -26,8 +26,6 @@ Once all nominations are in, each group will review the nominations and agree on
 - Number of voting members (minimum of 5)
 - In the cases where the number of nominations exceeds the minimal member (5), the TSC will decide if a vote is required or if the list of nomination should be accepted as is.
 - In cases where a vote is deemded necessary, the TSC will vote for the members of a WG using the [Ranked voting](https://en.wikipedia.org/wiki/Ranked_voting) method. (TBD: Each TSC member ranks their top X candidates out of the list of nominees. Multiple representatives from the same organisation are allowed.)
-  - You do not need to be a TSC member to nominate yourself
-  - TSC members can nominate themselves to any working group.
 - Each group is required to communicate the results to the TSC for confirmation.
 
 ## Security Working Group
