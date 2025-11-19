@@ -42,6 +42,7 @@ Co-chair nominations:
 ## Testing Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - You name here (@github handle)
 
 
@@ -54,6 +55,7 @@ Co-chair nominations:
 ## Toolchain Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - You name here (@github handle)
 
 Chair nominations:
@@ -65,6 +67,7 @@ Co-chair nominations:
 ## Architecture Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - You name here (@github handle)
 
 Chair nominations:
@@ -76,6 +79,7 @@ Co-chair nominations:
 ## Process Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - You name here (@github handle)
 
 Chair nominations:
@@ -120,6 +124,7 @@ Co-chair nominations:
 ## Release Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - You name here (@github handle)
 
 Chair nominations:
