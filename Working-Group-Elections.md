@@ -68,6 +68,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
+- Pieter De Gendt (@pdgendt)
 - You name here (@github handle)
 
 Chair nominations:
