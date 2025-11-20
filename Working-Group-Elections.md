@@ -103,6 +103,7 @@ Co-chair nominations:
 ## Networking Working Group
 
 Working Group member nominations:
+- Pieter De Gendt (@pdgendt)
 - You name here (@github handle)
 
 Chair nominations:
