@@ -142,6 +142,7 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Johan Hedberg (@jhedberg)
+- Wolfgang Puffitsch (@wopu-ot)
 - You name here (@github handle)
 
 Chair nominations:
