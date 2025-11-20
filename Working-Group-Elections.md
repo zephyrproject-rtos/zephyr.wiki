@@ -90,9 +90,11 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Alberto Escolar (@aecolar)
 - Fabio Baltieri (@fabiobaltieri)
+- Keith Short (@keith-zephyr)
 - You name here (@github handle)
 
 Chair nominations:
+- Keith Short (@keith-zephyr)
 - You name here (@github handle)
 
 Co-chair nominations:
