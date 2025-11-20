@@ -71,6 +71,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Pieter De Gendt (@pdgendt)
 - Johan Hedberg (@jhedberg)
+- Alberto Escolar (@aecolar)
 - You name here (@github handle)
 
 Chair nominations:
@@ -83,6 +84,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
+- Alberto Escolar (@aecolar)
 - You name here (@github handle)
 
 Chair nominations:
@@ -130,6 +132,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Dan Kalowsky (@dkalowsk)
 - Johan Hedberg (@jhedberg)
+- Alberto Escolar (@aecolar)
 - You name here (@github handle)
 
 Chair nominations:
