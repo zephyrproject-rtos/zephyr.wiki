@@ -74,12 +74,14 @@ Working Group member nominations:
 - Alberto Escolar (@aecolar)
 - Erwan Gouriou (@erwango)
 - Fabio Baltieri (@fabiobaltieri)
+- Henrik Brix Andersen (@henrikbrixandersen)
 - You name here (@github handle)
 
 Chair nominations:
 - You name here (@github handle)
 
 Co-chair nominations:
+- Henrik Brix Andersen (@henrikbrixandersen)
 - You name here (@github handle)
 
 ## Process Working Group
@@ -137,6 +139,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg)
 - Alberto Escolar (@aecolar)
 - Fabio Baltieri (@fabiobaltieri)
+- Henrik Brix Andersen (@henrikbrixandersen)
 - You name here (@github handle)
 
 Chair nominations:
