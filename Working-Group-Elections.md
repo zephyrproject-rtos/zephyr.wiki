@@ -31,6 +31,7 @@ Once all nominations are in, each group will review the nominations and agree on
 ## Security Working Group
 
 **Working Group member nominations:**
+- Valerio Setti (@valeriosetti)
 - You name here (@github handle)
 
 Chair nominations:
