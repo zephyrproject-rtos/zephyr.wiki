@@ -144,6 +144,7 @@ Working Group member nominations:
 
 - Johan Hedberg (@jhedberg)
 - Wolfgang Puffitsch (@wopu-ot)
+- Vinayak Chettimada (@cvinayak)
 - You name here (@github handle)
 
 Chair nominations:
