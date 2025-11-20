@@ -72,6 +72,7 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Johan Hedberg (@jhedberg)
 - Alberto Escolar (@aecolar)
+- Erwan Gouriou (@erwango)
 - You name here (@github handle)
 
 Chair nominations:
