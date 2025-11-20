@@ -73,6 +73,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg)
 - Alberto Escolar (@aecolar)
 - Erwan Gouriou (@erwango)
+- Fabio Baltieri (@fabiobaltieri)
 - You name here (@github handle)
 
 Chair nominations:
@@ -86,6 +87,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Alberto Escolar (@aecolar)
+- Fabio Baltieri (@fabiobaltieri)
 - You name here (@github handle)
 
 Chair nominations:
@@ -134,6 +136,7 @@ Working Group member nominations:
 - Dan Kalowsky (@dkalowsk)
 - Johan Hedberg (@jhedberg)
 - Alberto Escolar (@aecolar)
+- Fabio Baltieri (@fabiobaltieri)
 - You name here (@github handle)
 
 Chair nominations:
