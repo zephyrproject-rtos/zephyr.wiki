@@ -69,6 +69,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Pieter De Gendt (@pdgendt)
+- Johan Hedberg (@jhedberg)
 - You name here (@github handle)
 
 Chair nominations:
@@ -127,6 +128,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Dan Kalowsky (@dkalowsk)
+- Johan Hedberg (@jhedberg)
 - You name here (@github handle)
 
 Chair nominations:
@@ -139,9 +141,11 @@ Co-chair nominations:
 
 Working Group member nominations:
 
+- Johan Hedberg (@jhedberg)
 - You name here (@github handle)
 
 Chair nominations:
+- Johan Hedberg (@jhedberg)
 - You name here (@github handle)
 
 Co-chair nominations:
