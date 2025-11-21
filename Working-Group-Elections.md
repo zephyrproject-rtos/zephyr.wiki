@@ -131,6 +131,7 @@ Co-chair nominations:
 ## Sensors Working Group
 
 Working Group member nominations:
+- Luis Ubieda (@ubieda)
 - You name here (@github handle)
 
 Chair nominations:
