@@ -75,6 +75,7 @@ Working Group member nominations:
 - Erwan Gouriou (@erwango)
 - Fabio Baltieri (@fabiobaltieri)
 - Henrik Brix Andersen (@henrikbrixandersen)
+- Jamie McCrae (@nordicjm)
 - You name here (@github handle)
 
 Chair nominations:
