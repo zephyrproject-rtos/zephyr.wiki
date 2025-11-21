@@ -79,6 +79,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Jamie McCrae (@nordicjm)
 - Benjamin Cabé (@kartben)
+- Tom Burdick (@teburd)
 - You name here (@github handle)
 
 Chair nominations:
@@ -132,10 +133,11 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Luis Ubieda (@ubieda)
+- Tom Burdick (@teburd)
 - You name here (@github handle)
 
 Chair nominations:
-- You name here (@github handle)
+- Tom Burdick (@teburd)
 
 Co-chair nominations:
 - You name here (@github handle)
@@ -150,6 +152,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Benjamin Cabé (@kartben)
+- Tom Burdick (@teburd)
 - You name here (@github handle)
 
 Chair nominations:
