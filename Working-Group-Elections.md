@@ -81,6 +81,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Tom Burdick (@teburd)
 - Carles Cufí (@carlescufi)
+- Maureen Helm (@MaureenHelm)
 - You name here (@github handle)
 
 Chair nominations:
@@ -99,6 +100,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Keith Short (@keith-zephyr)
 - Benjamin Cabé (@kartben)
+- Maureen Helm (@MaureenHelm)
 - You name here (@github handle)
 
 Chair nominations:
@@ -136,6 +138,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Luis Ubieda (@ubieda)
 - Tom Burdick (@teburd)
+- Maureen Helm (@MaureenHelm)
 - You name here (@github handle)
 
 Chair nominations:
@@ -155,6 +158,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Benjamin Cabé (@kartben)
 - Tom Burdick (@teburd)
+- Maureen Helm (@MaureenHelm)
 - You name here (@github handle)
 
 Chair nominations:
