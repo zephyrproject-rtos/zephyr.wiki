@@ -78,6 +78,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Jamie McCrae (@nordicjm)
+- Benjamin Cabé (@kartben)
 - You name here (@github handle)
 
 Chair nominations:
@@ -94,6 +95,7 @@ Working Group member nominations:
 - Alberto Escolar (@aecolar)
 - Fabio Baltieri (@fabiobaltieri)
 - Keith Short (@keith-zephyr)
+- Benjamin Cabé (@kartben)
 - You name here (@github handle)
 
 Chair nominations:
@@ -146,6 +148,7 @@ Working Group member nominations:
 - Alberto Escolar (@aecolar)
 - Fabio Baltieri (@fabiobaltieri)
 - Henrik Brix Andersen (@henrikbrixandersen)
+- Benjamin Cabé (@kartben)
 - You name here (@github handle)
 
 Chair nominations:
