@@ -80,9 +80,11 @@ Working Group member nominations:
 - Jamie McCrae (@nordicjm)
 - Benjamin Cabé (@kartben)
 - Tom Burdick (@teburd)
+- Carles Cufí (@carlescufi)
 - You name here (@github handle)
 
 Chair nominations:
+- Carles Cufí (@carlescufi)
 - You name here (@github handle)
 
 Co-chair nominations:
