@@ -146,6 +146,7 @@ Chair nominations:
 
 Co-chair nominations:
 - Luis Ubieda (@ubieda)
+- You name here (@github handle)
 
 ## Release Working Group
 
