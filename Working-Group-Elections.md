@@ -145,7 +145,7 @@ Chair nominations:
 - Tom Burdick (@teburd)
 
 Co-chair nominations:
-- You name here (@github handle)
+- Luis Ubieda (@ubieda)
 
 ## Release Working Group
 
