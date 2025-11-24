@@ -83,6 +83,7 @@ Working Group member nominations:
 - Carles Cufí (@carlescufi)
 - Maureen Helm (@MaureenHelm)
 - Jukka Rissanen (@jukkar)
+- Johann Fischer (@jfischer-no)
 - You name here (@github handle)
 
 Chair nominations:
@@ -102,6 +103,7 @@ Working Group member nominations:
 - Keith Short (@keith-zephyr)
 - Benjamin Cabé (@kartben)
 - Maureen Helm (@MaureenHelm)
+- Johann Fischer (@jfischer-no)
 - You name here (@github handle)
 
 Chair nominations:
