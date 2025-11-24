@@ -33,6 +33,7 @@ Once all nominations are in, each group will review the nominations and agree on
 **Working Group member nominations:**
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
+- Aksel Mellbye (@asmellby)
 - You name here (@github handle)
 
 Chair nominations:
