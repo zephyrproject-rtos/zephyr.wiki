@@ -82,6 +82,7 @@ Working Group member nominations:
 - Tom Burdick (@teburd)
 - Carles Cufí (@carlescufi)
 - Maureen Helm (@MaureenHelm)
+- Jukka Rissanen (@jukkar)
 - You name here (@github handle)
 
 Chair nominations:
@@ -114,9 +115,11 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
+- Jukka Rissanen (@jukkar)
 - You name here (@github handle)
 
 Chair nominations:
+- Jukka Rissanen (@jukkar)
 - You name here (@github handle)
 
 Co-chair nominations:
