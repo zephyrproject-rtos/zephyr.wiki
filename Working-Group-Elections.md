@@ -120,6 +120,7 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Jukka Rissanen (@jukkar)
 - Robert Lubos (@rlubos)
+- Jérôme Pouiller (@jerome-pouiller)
 - You name here (@github handle)
 
 Chair nominations:
