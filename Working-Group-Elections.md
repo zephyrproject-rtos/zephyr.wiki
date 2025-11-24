@@ -85,6 +85,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm)
 - Jukka Rissanen (@jukkar)
 - Johann Fischer (@jfischer-no)
+- Jérôme Pouiller (@jerome-pouiller)
 - You name here (@github handle)
 
 Chair nominations:
