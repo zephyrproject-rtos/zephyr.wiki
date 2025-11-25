@@ -139,6 +139,7 @@ Working Group member nominations:
 - You name here (@github handle)
 
 Chair:
+- Stephane Parenti (@parphane)
 - You name here (@github handle)
 
 Co-chair nominations:
