@@ -173,6 +173,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Tom Burdick (@teburd)
 - Maureen Helm (@MaureenHelm)
+- Chris Friedt (@cfriedt)
 - You name here (@github handle)
 
 Chair nominations:
