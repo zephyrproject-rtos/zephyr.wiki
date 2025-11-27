@@ -193,12 +193,9 @@ Working Group member nominations:
 - Emil Gydesen (@Thalley)
 - Lyle Zhu (@lylezhu2012)
 - Szymon Janc (@sjanc)
-- You name here (@github handle)
 
 Chair nominations:
 - Johan Hedberg (@jhedberg)
-- You name here (@github handle)
 
 Co-chair nominations:
 - Aleksander Wasaznik (@alwa-nordic)
-- You name here (@github handle)
