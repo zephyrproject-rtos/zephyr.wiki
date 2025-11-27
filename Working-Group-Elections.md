@@ -124,6 +124,7 @@ Working Group member nominations:
 - Jukka Rissanen (@jukkar)
 - Robert Lubos (@rlubos)
 - Jérôme Pouiller (@jerome-pouiller)
+- Chaitanya Tata (@krish2718)
 - You name here (@github handle)
 
 Chair nominations:
