@@ -34,6 +34,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
 - Aksel Mellbye (@asmellby)
+- Mehmet Ariman (@mehmetariman)
 - You name here (@github handle)
 
 Chair nominations:
