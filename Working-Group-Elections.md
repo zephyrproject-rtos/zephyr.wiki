@@ -148,6 +148,7 @@ Chair:
 
 Co-chair nominations:
 - Tobias Kaestner (@tobiaskaestner)
+- You name here (@github handle)
 
 ## Sensors Working Group
 
