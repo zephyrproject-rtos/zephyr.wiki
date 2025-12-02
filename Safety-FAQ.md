@@ -29,7 +29,7 @@ All artifacts still need to be created/updated to meet safety standards requirem
 For the moment, there is no publicly available dashboard to show overall progress on the Zephyr RTOS certification effort.
 
 # When will Zephyr RTOS be certified / qualified for use in safety critical applications?
-> As of 2025, Zephyr RTOS safety committee chair, safety manager and safety architect are targeting the end of 2026 to get the Zephyr practice and artifacts up to an acceptable standard. The success of this target depends heavily on community and company contributions. Come and help us make it real!
+> As of 2025, Zephyr RTOS safety committee chair, safety manager and safety architect are targeting 2026 to get an end-to-end example of the Zephyr certification practice and artifacts. Completion of the Zephyr project certification depends heavily on community and company contributions. Come and help us make it real!
 1. For the industrial domain?
     > The current target is for IEC 61508.
 1. For the automotive domain?
