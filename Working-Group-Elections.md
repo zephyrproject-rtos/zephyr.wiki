@@ -140,7 +140,7 @@ Co-chair nominations:
 ## Safety Working Group
 
 Working Group member nominations:
-- You name here (@github handle)
+- Nicole Pappler (@nicpappler)
 
 Chair:
 - Stephane Parenti (@parphane)
