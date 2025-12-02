@@ -46,7 +46,7 @@ There is a contract with Zephyr project’s assessor and an objective to certify
 
 # What is the scope of Zephyr RTOS certification?
 > The initial scope of Zephyr RTOS certification is IEC 61508 SIL 3.
-The scope includes all Kernel components. Additional components and configuration matrices are still being refined. 
+The scope includes all Kernel components. Additional components and configuration matrices are still being refined. Specific target hardware, devices and compiler are **not in scope** of the Zephyr project certification. 
 An initial scope is defined there: [Add Requirements for the Zephyr project · Issue #68005 · zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr/issues/68005)
 1. Up to what SIL / ASIL / DAL will the Zephyr RTOS be certified?
     > SIL 3 is said to be equivalent to:
