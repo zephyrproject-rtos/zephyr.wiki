@@ -126,6 +126,7 @@ Working Group member nominations:
 - Robert Lubos (@rlubos)
 - Jérôme Pouiller (@jerome-pouiller)
 - Chaitanya Tata (@krish2718)
+- Yangbo Lu (@yangbolu1991)
 - You name here (@github handle)
 
 Chair nominations:
