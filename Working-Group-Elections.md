@@ -196,6 +196,7 @@ Working Group member nominations:
 - Emil Gydesen (@Thalley)
 - Lyle Zhu (@lylezhu2012)
 - Szymon Janc (@sjanc)
+- Sreeram Tatapudi (@sreeramIfx)
 
 Chair nominations:
 - Johan Hedberg (@jhedberg)
