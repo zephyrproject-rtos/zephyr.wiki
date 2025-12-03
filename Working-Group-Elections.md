@@ -112,6 +112,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Maureen Helm (@MaureenHelm)
 - Johann Fischer (@jfischer-no)
+- Mahesh Mahadevan (@mmahadevan108)
 - You name here (@github handle)
 
 Chair nominations:
