@@ -118,6 +118,7 @@ Chair nominations:
 - You name here (@github handle)
 
 Co-chair nominations:
+- Alberto Escolar (@aecolar)
 - You name here (@github handle)
 
 ## Networking Working Group
