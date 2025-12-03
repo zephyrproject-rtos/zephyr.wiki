@@ -141,6 +141,9 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Nicole Pappler (@nicpappler)
+- Stephane Parenti (@parphane)
+- Tobias Kaestner (@tobiaskaestner)
+- Anas Nashif (@nashif)
 
 Chair:
 - Stephane Parenti (@parphane)
