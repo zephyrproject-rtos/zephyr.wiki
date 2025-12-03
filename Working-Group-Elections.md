@@ -37,6 +37,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Mehmet Ariman (@mehmetariman)
 - Flavio Ceolin (@ceolin)
 - Ruud Derwig (@ruuddw)
+- Thomas Stranger (@str4t0m)
 - You name here (@github handle)
 
 Chair nominations:
