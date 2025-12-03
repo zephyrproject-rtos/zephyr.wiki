@@ -88,7 +88,8 @@ Working Group member nominations:
 - Johann Fischer (@jfischer-no)
 - Jérôme Pouiller (@jerome-pouiller)
 - Riadh Ghaddab (@rghaddab)
-- Chris Friedt (@github cfriedt)
+- Chris Friedt (@cfriedt)
+- Mahesh Mahadevan (@mmahadevan108)
 - You name here (@github handle)
 
 Chair nominations:
