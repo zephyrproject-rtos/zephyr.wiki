@@ -183,6 +183,7 @@ Working Group member nominations:
 - Tom Burdick (@teburd)
 - Maureen Helm (@MaureenHelm)
 - Chris Friedt (@cfriedt)
+- Mahesh Mahadevan (@mmahadevan108)
 - You name here (@github handle)
 
 Chair nominations:
