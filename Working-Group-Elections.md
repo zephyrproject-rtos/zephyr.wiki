@@ -39,10 +39,11 @@ Once all nominations are in, each group will review the nominations and agree on
 - Ruud Derwig (@ruuddw)
 - Thomas Stranger (@str4t0m)
 - Andrej Butok (@butok)
+- David Brown (@d3zd3z)
 - You name here (@github handle)
 
 Chair nominations:
-- Chair of the Security Committee
+- David Brown (@d3zd3z)
 
 Co-chair nominations:
 - You name here (@github handle)
