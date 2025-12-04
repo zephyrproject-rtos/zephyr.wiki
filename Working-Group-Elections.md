@@ -65,9 +65,11 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Robin Kastberg (@RobinKastberg)
+- Torsten Tejlmand Rasmussen (@tejlmand)
 - You name here (@github handle)
 
 Chair nominations:
+- Torsten Tejlmand Rasmussen (@tejlmand)
 - You name here (@github handle)
 
 Co-chair nominations:
