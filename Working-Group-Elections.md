@@ -94,6 +94,7 @@ Working Group member nominations:
 - Riadh Ghaddab (@rghaddab)
 - Chris Friedt (@cfriedt)
 - Mahesh Mahadevan (@mmahadevan108)
+- Iuliana Prodan (@iuliana-prodan)
 - You name here (@github handle)
 
 Chair nominations:
@@ -115,6 +116,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm)
 - Johann Fischer (@jfischer-no)
 - Mahesh Mahadevan (@mmahadevan108)
+- Iuliana Prodan (@iuliana-prodan)
 - You name here (@github handle)
 
 Chair nominations:
