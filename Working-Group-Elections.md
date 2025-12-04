@@ -51,7 +51,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Hake Huang (@hakehuang)
-- John Lange (@johnlange)
+- John Lange (@johnlange2)
 - You name here (@github handle)
 
 
