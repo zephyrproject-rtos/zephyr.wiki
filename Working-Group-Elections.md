@@ -52,11 +52,11 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Hake Huang (@hakehuang)
 - John Lange (@johnlange2)
+- Maciej Perkowski (@permac)
 - You name here (@github handle)
-
 
 Chair nominations:
-- You name here (@github handle)
+- Maciej Perkowski (@permac)
 
 Co-chair nominations:
 - You name here (@github handle)
