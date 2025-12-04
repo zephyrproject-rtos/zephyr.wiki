@@ -15,7 +15,7 @@ Note that attending a working group continues to be open to everyone as before, 
 
 ## Nomination Deadline
 
-Deadline for nominations is December 3rd.
+Deadline for nominations is ~~December 3rd~~ January 6th.
 
 ## Elections
 
