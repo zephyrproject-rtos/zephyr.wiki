@@ -38,6 +38,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Flavio Ceolin (@ceolin)
 - Ruud Derwig (@ruuddw)
 - Thomas Stranger (@str4t0m)
+- Andrej Butok (@butok)
 - You name here (@github handle)
 
 Chair nominations:
@@ -98,6 +99,7 @@ Working Group member nominations:
 - Chris Friedt (@cfriedt)
 - Mahesh Mahadevan (@mmahadevan108)
 - Iuliana Prodan (@iuliana-prodan)
+- Andrej Butok (@butok)
 - You name here (@github handle)
 
 Chair nominations:
