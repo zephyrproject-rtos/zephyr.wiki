@@ -69,6 +69,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Robin Kastberg (@RobinKastberg)
 - Torsten Tejlmand Rasmussen (@tejlmand)
+- Danny Oerndrup (@daor-oti)
 - You name here (@github handle)
 
 Chair nominations:
