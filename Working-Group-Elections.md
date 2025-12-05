@@ -46,6 +46,7 @@ Chair nominations:
 - David Brown (@d3zd3z)
 
 Co-chair nominations:
+- Flavio Ceolin (@ceolin)
 - You name here (@github handle)
 
 ## Testing Working Group
