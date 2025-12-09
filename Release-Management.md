@@ -21,7 +21,7 @@ Future release cycle dates are tentative dates and may change.
 
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
-| 4.6 |  April 2027 | | Planned |  |
+| 4.6 |  April 2027 | | LTS - Planned |  |
 | 4.5 |  October 2026 | | Planned |  |
 | 4.4 |  April 2026 | | Development |  |
 | **4.3** |  Nov 2025 | 4.3.0 | 11 Months (10/2026) | Johan / Chris |
