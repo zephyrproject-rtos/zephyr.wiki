@@ -12,7 +12,7 @@ Future release cycle dates are tentative dates and may change.
 | Release and Timeline Announcement        |  _2026/03/09_   |
 | Release and Timeline Reminder            |  _2026/03/16_   |
 | Feature Freeze (RC1)                     |  _2026/03/23_   |
-| 2nd Release Candidate (RC2)              |  _2026/04/30_   |
+| 2nd Release Candidate (RC2)              |  _2026/03/30_   |
 | Hard Freeze (RC3)                        |  _2026/04/06_   |
 | Release                                  |  _2026/04/13_   |
 | End Of Life                              |                 |
