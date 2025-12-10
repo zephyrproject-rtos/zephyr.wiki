@@ -15,7 +15,7 @@ Future release cycle dates are tentative dates and may change.
 | 2nd Release Candidate (RC2)              |  _2026/03/30_   |
 | Hard Freeze (RC3)                        |  _2026/04/06_   |
 | Release                                  |  _2026/04/13_   |
-| End Of Life                              |  _2027/04               |
+| End Of Life                              |  _2027/04_      |
 
 Note: The milestone dates represent the week during which each milestone is expected to be completed. The listed date reflects the earliest possible completion within that week. Future release cycle dates are tentative and subject to change.
 
