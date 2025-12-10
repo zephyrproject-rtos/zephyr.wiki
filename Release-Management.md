@@ -9,13 +9,16 @@ Future release cycle dates are tentative dates and may change.
 |------------------------------------------|-----------------|
 | Planning                                 |                 |
 | Review target milestones                 |                 |
-| Release and Timeline Announcement        |  _2026/03/13_   |
-| Release and Timeline Reminder            |  _2026/03/20_   |
-| Feature Freeze (RC1)                     |  _2026/03/27_   |
-| 2nd Release Candidate (RC2)              |  _2026/04/03_   |
-| Hard Freeze (RC3)                        |  _2026/04/10_   |
-| Release                                  |  _2026/04/17_   |
+| Release and Timeline Announcement        |  _2026/03/09_   |
+| Release and Timeline Reminder            |  _2026/03/16_   |
+| Feature Freeze (RC1)                     |  _2026/03/23_   |
+| 2nd Release Candidate (RC2)              |  _2026/04/30_   |
+| Hard Freeze (RC3)                        |  _2026/04/06_   |
+| Release                                  |  _2026/04/13_   |
 | End Of Life                              |                 |
+
+Note: The milestone dates represent the week during which each milestone is expected to be completed. The listed date reflects the earliest possible completion within that week. Future release cycle dates are tentative and subject to change.
+
 
 ## Release Activity
 
