@@ -26,7 +26,7 @@ Note: The milestone dates represent the week during which each milestone is expe
 |-----------------|---------------|-----------------|---------------|------------|
 | 4.6 |  April 2027 | | LTS - Planned |  |
 | 4.5 |  October 2026 | | Planned | Brix (tentative) / ? |
-| 4.4 |  April 2026 | | Development |  |
+| 4.4 |  April 2026 | | Development | Maureen / Tom |
 | **4.3** |  Nov 2025 | 4.3.0 | 11 Months (10/2026) | Johan / Chris |
 | **4.2** |  Jul 2025 | 4.2.1 | 8 Months (03/2026) | Dan K. / Daniel D. |
 | 4.1 |  Mar 2025 | 4.1.0 | EOL | Benjamin / Fabio |
