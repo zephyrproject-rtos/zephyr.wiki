@@ -199,6 +199,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm)
 - Chris Friedt (@cfriedt)
 - Mahesh Mahadevan (@mmahadevan108)
+- Loïc Domaigné (@ljd42)
 - You name here (@github handle)
 
 Chair nominations:
