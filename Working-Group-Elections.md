@@ -103,6 +103,7 @@ Working Group member nominations:
 - Mahesh Mahadevan (@mmahadevan108)
 - Iuliana Prodan (@iuliana-prodan)
 - Andrej Butok (@butok)
+- Daniel Baluta (@dbaluta)
 - You name here (@github handle)
 
 Chair nominations:
