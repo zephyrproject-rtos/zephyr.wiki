@@ -145,6 +145,7 @@ Working Group member nominations:
 - Jérôme Pouiller (@jerome-pouiller)
 - Chaitanya Tata (@krish2718)
 - Yangbo Lu (@yangbolu1991)
+- George Stefan (@George-Stefan)
 - You name here (@github handle)
 
 Chair nominations:
@@ -201,6 +202,7 @@ Working Group member nominations:
 - Chris Friedt (@cfriedt)
 - Mahesh Mahadevan (@mmahadevan108)
 - Loïc Domaigné (@ljd42)
+- Iuliana Prodan (@iuliana-prodan)
 - You name here (@github handle)
 
 Chair nominations:
