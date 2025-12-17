@@ -62,6 +62,7 @@ Chair nominations:
 - Maciej Perkowski (@permac)
 
 Co-chair nominations:
+- Hake Huang (@hakehuang)
 - You name here (@github handle)
 
 ## Toolchain Working Group
