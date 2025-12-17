@@ -147,6 +147,7 @@ Working Group member nominations:
 - Chaitanya Tata (@krish2718)
 - Yangbo Lu (@yangbolu1991)
 - George Stefan (@George-Stefan)
+- Maochen Wang (@MaochenWang1)
 - You name here (@github handle)
 
 Chair nominations:
