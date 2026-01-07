@@ -40,7 +40,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Thomas Stranger (@str4t0m)
 - Andrej Butok (@butok)
 - David Brown (@d3zd3z)
-- You name here (@github handle)
+- Etienne Carriere (@etienne-lms)
 
 Chair nominations:
 - David Brown (@d3zd3z)
