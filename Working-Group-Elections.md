@@ -56,6 +56,7 @@ Working Group member nominations:
 - Hake Huang (@hakehuang)
 - John Lange (@johnlange2)
 - Maciej Perkowski (@permac)
+- Stephanos Ioannidis (@stephanosio)
 - You name here (@github handle)
 
 Chair nominations:
@@ -72,6 +73,7 @@ Working Group member nominations:
 - Robin Kastberg (@RobinKastberg)
 - Torsten Tejlmand Rasmussen (@tejlmand)
 - Danny Oerndrup (@daor-oti)
+- Stephanos Ioannidis (@stephanosio)
 - You name here (@github handle)
 
 Chair nominations:
@@ -205,6 +207,7 @@ Working Group member nominations:
 - Mahesh Mahadevan (@mmahadevan108)
 - Loïc Domaigné (@ljd42)
 - Iuliana Prodan (@iuliana-prodan)
+- Stephanos Ioannidis (@stephanosio)
 - You name here (@github handle)
 
 Chair nominations:
