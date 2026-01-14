@@ -57,6 +57,7 @@ Working Group member nominations:
 - John Lange (@johnlange2)
 - Maciej Perkowski (@permac)
 - Stephanos Ioannidis (@stephanosio)
+- Fabrice DJIATSA (@djiatsaf-st)
 - You name here (@github handle)
 
 Chair nominations:
