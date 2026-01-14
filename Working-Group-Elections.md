@@ -90,7 +90,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Pieter De Gendt (@pdgendt)
 - Johan Hedberg (@jhedberg)
-- Alberto Escolar (@aecolar)
+- Alberto Escolar (@aescolar)
 - Erwan Gouriou (@erwango)
 - Fabio Baltieri (@fabiobaltieri)
 - Henrik Brix Andersen (@henrikbrixandersen)
@@ -122,7 +122,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
-- Alberto Escolar (@aecolar)
+- Alberto Escolar (@aescolar)
 - Fabio Baltieri (@fabiobaltieri)
 - Keith Short (@keith-zephyr)
 - Benjamin Cabé (@kartben)
@@ -137,7 +137,7 @@ Chair nominations:
 - You name here (@github handle)
 
 Co-chair nominations:
-- Alberto Escolar (@aecolar)
+- Alberto Escolar (@aescolar)
 - You name here (@github handle)
 
 ## Networking Working Group
@@ -198,7 +198,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Dan Kalowsky (@dkalowsk)
 - Johan Hedberg (@jhedberg)
-- Alberto Escolar (@aecolar)
+- Alberto Escolar (@aescolar)
 - Fabio Baltieri (@fabiobaltieri)
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Benjamin Cabé (@kartben)
