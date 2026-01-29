@@ -18,4 +18,4 @@ Working Group members:
 - Anas Nashif (Intel)
 - Stephanos Ioannidis (Centrinix)
 - Fabrice Djiatsa (ST Microelectronics)
-- John Lange (@johnlange2)
+- John Lange
