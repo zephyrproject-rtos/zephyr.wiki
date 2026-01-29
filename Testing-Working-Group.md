@@ -14,9 +14,8 @@ The weekly Testing Working Group call serves as a discussion forum for discussio
 Working Group members:
 
 - Hake Huang (NXP)
-- Yves Vandervennet (NXP)
 - Maciej Perkowski (Nordic Semiconductor)
 - Anas Nashif (Intel)
 - Stephanos Ioannidis (Centrinix)
-- Dmitrii Golovanov (Intel)
 - Fabrice Djiatsa (ST Microelectronics)
+- John Lange (@johnlange2)
