@@ -34,17 +34,17 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 
 
-## Current members (as of December 2024)
+## Current members (as of February 2025)
 
-* Henrik Brix Andersen (Vestas Wind Systems A/S) (co-chair)
-* Pieter De Gendt (Basalte)
-* Stephanos Ioannidis (Centrinix)
-* Fabio Baltieri (Google)
-* Benjamin Cabé (Linux Foundation)
-* Anas Nashif (Intel)
+* Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S (co-chair)
+* Pieter De Gendt (@pdgent) - Basalte
+* Johan Hedberg (@jhedberg) - Silicon Labs
+* Erwan Gouriou (@erwango) - STMicroelectronics
+* Fabio Baltieri (@fabiobaltieri) - Google
+* Benjamin Cabé (@kartben) - Linux Foundation
+* Tom Burdick (@teburd) - Infineon
+* Anas Nashif (@nashif) - Intel
 * Carles Cufí (Nordic Semiconductor) (chair)
-* Johan Hedberg (Silicon Labs)
-* Erwan Gouriou (STMicroelectronics)
-* Maureen Helm (Analog Devices)
-* Chris Friedt (Tenstorrent)
-* Declan Snyder (NXP)
+* Maureen Helm (@MaureenHelm) - Analog Devices
+* Chris Friedt (@cfriedt) - Community
+* Mahesh Mahadevan (@mmahadevan108) - NXP
