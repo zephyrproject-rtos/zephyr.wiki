@@ -44,7 +44,7 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 * Benjamin Cabé (@kartben) - Linux Foundation
 * Tom Burdick (@teburd) - Infineon
 * Anas Nashif (@nashif) - Intel
-* Carles Cufí (Nordic Semiconductor) (chair)
+* Carles Cufí (@carlescufi) - Nordic Semiconductor (chair)
 * Maureen Helm (@MaureenHelm) - Analog Devices
 * Chris Friedt (@cfriedt) - Community
 * Mahesh Mahadevan (@mmahadevan108) - NXP
