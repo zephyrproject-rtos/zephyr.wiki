@@ -34,7 +34,7 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 
 
-## Current members (as of February 2025)
+## Current members (as of February 2026)
 
 * Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S (co-chair)
 * Pieter De Gendt (@pdgent) - Basalte
