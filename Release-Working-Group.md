@@ -29,6 +29,6 @@ Voting Group members:
 - Maureen Helm (Analog Devices)
 - Mahesh Mahadevan (NXP)
 - Stephanos Ioannidis (Centrinix)
-- Dan Kalowsky (Ampere Computing)
+- Dan Kalowsky
 - Fabio Baltieri (Google)
 - Benjamin Cabé (Linux Foundation)
