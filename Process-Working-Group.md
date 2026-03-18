@@ -14,11 +14,12 @@ The weekly Process Working Group call serves as a discussion forum for improving
 
 Process Working Group members:
 
-- Anas Nashif (Intel)
-- David Leach (NXP)
-- Simon Hein (Baumer)
-- Keith Short (Google)
-- Fabio Baltieri (Google)
-- Johann Fischer (Nordic Semiconductor)
-- Maureen Helm (Analog Devices)
-- Benjamin Cabé (Linux Foundation)
+- Anas Nashif (@nashif)
+- Alberto Escolar (@aescolar)
+- Fabio Baltieri (@fabiobaltieri)
+- Keith Short (@keith-zephyr)
+- Benjamin Cabé (@kartben)
+- Maureen Helm (@MaureenHelm)
+- Johann Fischer (@jfischer-no)
+- Mahesh Mahadevan (@mmahadevan108)
+- Iuliana Prodan (@iuliana-prodan)
