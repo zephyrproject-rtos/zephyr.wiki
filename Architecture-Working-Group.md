@@ -5,7 +5,6 @@ The weekly Architecture Working Group call serves as a discussion forum for disc
 
 * Meeting every Tuesday, UTC 15:00-16:00 (summer time) / UTC 16:00-17:00 (winter time)
 * Meeting every Thursday, UTC 12:00-13:00 (summer time) / UTC 13:00-14:00 (winter time)
-
 * Chairperson: Carles Cufí (Nordic Semiconductor)
 * Co-chair: Henrik Brix Andersen (Vestas Wind Systems A/S)
 * Next Election: December 2026
