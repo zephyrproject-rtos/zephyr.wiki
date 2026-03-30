@@ -1,4 +1,4 @@
-
+See also Kate Stewart's presentation from Dec. 2025 Japan OSS: https://hosted-files.sched.co/ossjapan2025/ca/20251209%20OSSJ%20Zephyr_%20Learnings%20from%20Working%20on%20Safety%20Certification%20in%20the%20Open.pptx.pdf
 
 # What is Safety?
 > In some industries, failure of a system could mean harm to its users, operators, 3rd parties or the environment.
