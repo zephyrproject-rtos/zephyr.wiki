@@ -31,7 +31,7 @@ Note: The milestone dates represent the week during which each milestone is expe
 | **4.2** |  Jul 2025 | 4.2.2 | EOL | Dan K. / Daniel D. |
 | 4.1 |  Mar 2025 | 4.1.0 | EOL | Benjamin / Fabio |
 | 4.0 |  Nov 2024 | 4.0.0 | EOL | Dan / Mahesh |
-| **3.7** |  Jul 2024 | 3.7.1 | LTS (7/2029) | Anas / Alberto |
+| **3.7** |  Jul 2024 | 3.7.2 | LTS (7/2029) | Anas / Alberto |
 | 3.6 |  Feb 2024 | 3.6.0 | EOL | Brix / Maureen |
 | 3.5 |  Oct 2023 | 3.5.0 | EOL | Johan / Fabio |
 | 3.4 |  Jun 2023 | 3.4.0 | EOL | Anas / Josh |
