@@ -21,14 +21,17 @@ The Release Working Group (RWG) is a dedicated body within the Zephyr Project re
 
 Voting Group members:
 
-- Henrik Brix Andersen (Vestas Wind Systems A/S)
-- Anas Nashif (Intel)
-- Johan Hedberg (Silicon Labs)
-- Bjarki Arge Andreasen (Nordic Semiconductor)
-- David Leach (NXP)
-- Maureen Helm (Analog Devices)
-- Mahesh Mahadevan (NXP)
-- Stephanos Ioannidis (Centrinix)
-- Dan Kalowsky
-- Fabio Baltieri (Google)
-- Benjamin Cabé (Linux Foundation)
+- Anas Nashif (@nashif)
+- Dan Kalowsky (@dkalowsk)
+- Johan Hedberg (@jhedberg)
+- Alberto Escolar (@aescolar)
+- Fabio Baltieri (@fabiobaltieri)
+- Henrik Brix Andersen (@henrikbrixandersen)
+- Benjamin Cabé (@kartben)
+- Tom Burdick (@teburd)
+- Maureen Helm (@MaureenHelm)
+- Chris Friedt (@cfriedt)
+- Mahesh Mahadevan (@mmahadevan108)
+- Loïc Domaigné (@ljd42)
+- Iuliana Prodan (@iuliana-prodan)
+- Stephanos Ioannidis (@stephanosio)
