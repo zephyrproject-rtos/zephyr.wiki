@@ -5,17 +5,17 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 Future release cycle dates are tentative dates and may change.
 
-| Milestone                                |        _4.4_    |
+| Milestone                                |        _4.5_    |
 |------------------------------------------|-----------------|
 | Planning                                 |                 |
 | Review target milestones                 |                 |
-| Release and Timeline Announcement        |  _2026/03/09_   |
-| Release and Timeline Reminder            |  _2026/03/16_   |
-| Feature Freeze (RC1)                     |  _2026/03/23_   |
-| 2nd Release Candidate (RC2)              |  _2026/03/30_   |
-| Hard Freeze (RC3)                        |  _2026/04/06_   |
-| Release                                  |  _2026/04/13_   |
-| End Of Life                              |  _2027/04_      |
+| Release and Timeline Announcement        |  _2026/09/14_   |
+| Release and Timeline Reminder            |  _2026/09/21_   |
+| Feature Freeze (RC1)                     |  _2026/09/28_   |
+| 2nd Release Candidate (RC2)              |  _2026/10/05_   |
+| Hard Freeze (RC3)                        |  _2026/10/12_   |
+| Release                                  |  _2026/10/19_   |
+| End Of Life                              |  _2027/10_      |
 
 Note: The milestone dates represent the week during which each milestone is expected to be completed. The listed date reflects the earliest possible completion within that week. Future release cycle dates are tentative and subject to change.
 
@@ -25,10 +25,10 @@ Note: The milestone dates represent the week during which each milestone is expe
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
 | 4.6 |  April 2027 | | LTS - Planned |  |
-| 4.5 |  October 2026 | | Planned | Brix (tentative) / Tom |
-| 4.4 |  April 2026 | | Development | Maureen / Stephanos |
+| 4.5 |  October 2026 | | Development | Brix (tentative) / Tom |
+| **4.4** |  April 2026 | 4.4.0 | 12 Months (04/2027) | Maureen / Stephanos |
 | **4.3** |  Nov 2025 | 4.3.0 | 11 Months (10/2026) | Johan / Chris |
-| **4.2** |  Jul 2025 | 4.2.2 | EOL | Dan K. / Daniel D. |
+| 4.2 |  Jul 2025 | 4.2.2 | EOL | Dan K. / Daniel D. |
 | 4.1 |  Mar 2025 | 4.1.0 | EOL | Benjamin / Fabio |
 | 4.0 |  Nov 2024 | 4.0.0 | EOL | Dan / Mahesh |
 | **3.7** |  Jul 2024 | 3.7.2 | LTS (7/2029) | Anas / Alberto |
