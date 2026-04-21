@@ -4,7 +4,7 @@
 - [[Zephyr Group Calendars]]
 - [[Change Control and Backports to stable branches]]
 - [[Release Management]]
-- [[Release Engineering Process and Merge Queue Management]
+- [[Release Engineering Process and Merge Queue Management]]
 - [[TSC Voting Process]]
 - [[Naming Conventions]]
 - [[Continuous Integration]]
