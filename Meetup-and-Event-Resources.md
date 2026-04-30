@@ -101,6 +101,20 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 24. Prague, Czech Republic (Sep 18, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-sep-18-2025-prague-czech-republic/); [Recap blog](https://zephyrproject.org/recap-blog-zephyr-project-meetup-sep-18-2025-prague-czech-republic/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipFCee6EjDXBM9iObnsm66Z1&si=ZKfSCfCIkJKzXBdc)
 
+25. Osaka, Japan (Oct 20, 2025) - [Recap blog](https://www.zephyrproject.org/recap-zephyr-project-meetup-oct-202025-osaka-japan/)
+
+26. Seville, Spain (Oct 27, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-october-27-2025-seville-spain/); [Recap blog](https://zephyrproject.org/recap-zephyr-project-meetup-october-27-2025-seville-spain/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipF1KW5p9JO4Fkdnt_w0T8l3&si=oTMrY7ylrosEu4Zc)
+
+27. Copenhagen, Denmark (Oct 28, 2025) - [Recap blog](https://www.zephyrproject.org/recap-of-the-zephyr-project-meetup-mjolner-informatics-october-28-2025/)
+
+28. Anaheim, California (Nov 5, 2025) - [What to expect blog](https://zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-november-5-2025-anaheim-california/); [Recap blog](https://www.zephyrproject.org/zephyr-project-embedded-world-north-america-2025-meetup/)
+
+29. Garching, Munich, Germany (Nov 20, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-november-20-2025-garching-munich-germany/); [Recap blog](https://www.zephyrproject.org/recap-of-the-zephyr-project-meetup-november-20-2025-garching-munich-germany/)
+
+30. Karlsruhe, Germany (December 4, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-december-4-2025-karlsruhe-germany/); [Recap blog](https://www.zephyrproject.org/recap-of-the-zephyr-project-meetup-december-4-2025-karlsruhe-germany/)
+
+31. Toyosu, Tpkyo, Japan (December 8, 2025) - [Recap blog](https://www.zephyrproject.org/recap-zephyr-project-meetup-toyosu-tokyo-japan/)
+
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
