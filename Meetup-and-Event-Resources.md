@@ -115,6 +115,14 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 31. Toyosu, Tpkyo, Japan (December 8, 2025) - [Recap blog](https://www.zephyrproject.org/recap-zephyr-project-meetup-toyosu-tokyo-japan/)
 
+32. Brussels, Belgium (January 30, 2026) - [What to expect blog](https://www.zephyrproject.org/what-to-expect-at-zephyr-project-meetup-january-30-2026-brussels-belgium/); [Recap blog](https://www.zephyrproject.org/recap-of-zephyr-project-meetup-january-30-2026-brussels-belgium/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipHFFLnJkJZHKZNe4bCUMA1-&si=_GlfyXaHU89Nf60Z)
+
+33. Winterthur, Switzerland (February 12, 2026) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-feb-12-2026-winterthur-switzerland/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipEKtMIDGLx7n_uWZi-MW0vv&si=S9h0g34YHEhNZyYe)
+
+34. Rennes, France (March 26, 2026) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-zephyr-project-meetup-march-26-2026-rennes-france/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipH-dMvG7Zpkbe1VsKCO_tqz&si=qMbqaauQ1vLiC-6v)
+
+35. Nagoya, Japan (March 27, 2026) - [Recap blog](https://www.zephyrproject.org/recap-zephyr-project-meetup-nagoya-japan/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipGD29LhdqnQxa2dyYRXDr5g&si=xIPpIUcRbEnDOnGu)
+
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
