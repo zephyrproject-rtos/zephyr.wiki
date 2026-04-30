@@ -77,15 +77,15 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 12. Aarhus, Denmark (November 12, 2024) - [Zephyr Project Meetup in Aarhus, Denmark: What to expect blog](https://zephyrproject.org/zephyr-meet-up-at-mjolner-informatics-in-aarhus-denmark-12-11-2024/)
 
-13. Zürich, Switzerland (November 21, 2024) - [Zephyr Project Meetup in Zürich, Switzerland: What to expect blog](https://www.zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-zurich-switzerland-november-21-2024/), [Recap blog: Zephyr Meetup: Zürich, Switzerland](https://www.zephyrproject.org/blog-recap-of-the-zephyr-project-meetup-zurich-switzerland/)
+13. Zürich, Switzerland (November 21, 2024) - [What to expect blog](https://www.zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-zurich-switzerland-november-21-2024/), [Recap blog](https://www.zephyrproject.org/blog-recap-of-the-zephyr-project-meetup-zurich-switzerland/)
 
-14. Grenoble, France (March 26, 2025) - [Get Ready for the Zephyr Project Meetup in Grenoble, France on March 26, 2025!](https://www.zephyrproject.org/get-ready-for-the-zephyr-project-meetup-in-grenoble-france-on-march-26-2025/), [Recap blog: Zephyr Project meetup: Grenoble, France – March 26, 2025](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-grenoble-france-march-26-2025/)
+14. Grenoble, France (March 26, 2025) - [Get Ready Blog](https://www.zephyrproject.org/get-ready-for-the-zephyr-project-meetup-in-grenoble-france-on-march-26-2025/), [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-grenoble-france-march-26-2025/)
 
-15. Shanghai, China (March 28, 2025) - [Get Ready for the Zephyr Project Meetup in Shanghai, China on March 28, 2025!](https://www.zephyrproject.org/get-ready-for-the-zephyr-project-meetup-in-shanghai-china-on-march-28-2025/), [Recap blog: Zephyr Project Meetup: Shanghai, China – March 28, 2025](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-shanghai-china-march-28-2025/)
+15. Shanghai, China (March 28, 2025) - [Get Ready Blog](https://www.zephyrproject.org/get-ready-for-the-zephyr-project-meetup-in-shanghai-china-on-march-28-2025/), [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-shanghai-china-march-28-2025/)
 
-16. Bangalore, India (May 17, 2025) - [Zephyr Project Meetup (May 17, 2025), Bangalore, India: What to Expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-17-2025-bangalore-india-what-to-expect/), [Recap blog of the Zephyr Project meetup (May 17, 2025): Bangalore, India](https://www.zephyrproject.org/recap-blog-of-the-zephyr-project-meetup-may-17-2025-bangalore-india/)
+16. Bangalore, India (May 17, 2025) - [What to Expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-17-2025-bangalore-india-what-to-expect/), [Recap blog](https://www.zephyrproject.org/recap-blog-of-the-zephyr-project-meetup-may-17-2025-bangalore-india/)
 
-17. Boston, USA (May 22, 2025) - [Zephyr Project Meetup (May 22, 2025), Boston, USA: What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025-boston-usa-what-to-expect/); [Recap Blog: Zephyr Project Meetup – Boston, USA (May 22, 2025)](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-boston-usa-may-22-2025/)
+17. Boston, USA (May 22, 2025) - [What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025-boston-usa-what-to-expect/); [Recap Blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-boston-usa-may-22-2025/)
 
 18. Krakow, Poland (May 22, 2025) - [What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025krakow-poland-what-to-expect/); [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-recap-krakow-poland-may-22-2025/)
 
