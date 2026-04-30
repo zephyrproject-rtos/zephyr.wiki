@@ -87,6 +87,8 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 17. Boston, USA (May 22, 2025) - [Zephyr Project Meetup (May 22, 2025), Boston, USA: What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025-boston-usa-what-to-expect/); [Recap Blog: Zephyr Project Meetup – Boston, USA (May 22, 2025)](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-boston-usa-may-22-2025/)
 
+18. Krakow, Poland (May 22, 2025) - [What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025krakow-poland-what-to-expect/); [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-recap-krakow-poland-may-22-2025/)
+
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
