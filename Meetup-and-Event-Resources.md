@@ -78,6 +78,9 @@ The list below shows a sample of the community footprint. While we encourage gro
 12. Aarhus, Denmark (November 12, 2024) - [Zephyr Project Meetup in Aarhus, Denmark: What to expect blog](https://zephyrproject.org/zephyr-meet-up-at-mjolner-informatics-in-aarhus-denmark-12-11-2024/)
 
 13. Zürich, Switzerland (November 21, 2024) - [Zephyr Project Meetup in Zürich, Switzerland: What to expect blog](https://www.zephyrproject.org/sneak-peek-whats-happening-at-the-zephyr-project-meetup-in-zurich-switzerland-november-21-2024/), [Recap blog: Zephyr Meetup: Zürich, Switzerland](https://www.zephyrproject.org/blog-recap-of-the-zephyr-project-meetup-zurich-switzerland/)
+
+14. Grenoble, France (March 26, 2025) - [Get Ready for the Zephyr Project Meetup in Grenoble, France on March 26, 2025!](https://www.zephyrproject.org/get-ready-for-the-zephyr-project-meetup-in-grenoble-france-on-march-26-2025/), [Recap blog: Zephyr Project meetup: Grenoble, France – March 26, 2025](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-grenoble-france-march-26-2025/)
+
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
