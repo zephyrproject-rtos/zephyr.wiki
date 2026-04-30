@@ -89,6 +89,18 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 18. Krakow, Poland (May 22, 2025) - [What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025krakow-poland-what-to-expect/); [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-recap-krakow-poland-may-22-2025/)
 
+19. Pune, India (May 23, 2025) - [What to expect blog](https://www.zephyrproject.org/zephyr-project-meetup-may-23-2025pune-india-what-to-expect/); [Recap blog](https://www.zephyrproject.org/recap-blog-of-the-zephyr-project-meetup-may-23-2025-pune-india/)
+
+20. Vienna, Austria (June 5, 2025) - [What to expect blog](https://www.zephyrproject.org/zephyr-project-meetup-june-5-2025-vienna-austria-what-to-expect/); [Recap blog](https://www.zephyrproject.org/recap-blog-of-the-zephyr-project-meetup-june-5-2025-vienna-austria/)
+
+21. Sapporo, Japan (July 4, 2025) - [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-sapporo-japan/)
+
+22. Guadalajara, Mexico (July 8, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-dronecode-foundation-community-meetup-july-8-2025-guadalajara-mexico/); [Recap blog](https://www.zephyrproject.org/recap-blog-zephyr-dronecode-joint-meetup-guadalajara-mexico-july-8-2025/)
+
+23. Garching, Munich, Germany (Sep 18, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-september-18-2025-garching-near-munich-germany/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipFR5fTUH7nyLxNoa-z_dCba&si=mvzDbxD1yTJYwkPb)
+
+24. Prague, Czech Republic (Sep 18, 2025) - [What to expect](https://www.zephyrproject.org/what-to-expect-at-the-zephyr-project-meetup-sep-18-2025-prague-czech-republic/); [Recap blog](https://zephyrproject.org/recap-blog-zephyr-project-meetup-sep-18-2025-prague-czech-republic/); [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipFCee6EjDXBM9iObnsm66Z1&si=ZKfSCfCIkJKzXBdc)
+
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
 ***
