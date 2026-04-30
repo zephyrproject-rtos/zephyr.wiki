@@ -4,7 +4,9 @@
 |-----|------------|-----------|--------------|-------|
 |Testing and quality assurance in Zephyr RTOS – Meetup|CFP closed|May 7, 2026|Aarhus N, Denmark|<li>https://ida.dk/arrangementer-og-kurser/arrangementer/zephyr-rtos-test-kvalitet-og-hardware-in-the-loop-366520
 |Embedded Online Conference|CFP Closed|May 11-15, 2026|Online|<li>https://embeddedonlineconference.com/
-|Zephyr Project meetup:|May 1, 2026|May 12, 2026|Copenhagen,Denmark|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-may-12-2026-copenhagen-denmark/
+|Zephyr Project meetup|May 1,2026|May 12, 2026|Copenhagen,Denmark|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-may-12-2026-copenhagen-denmark/
+|Zephyr Project Meetup|Open|May 16,2026|Kochi, Japan
+
 
 
 ***
