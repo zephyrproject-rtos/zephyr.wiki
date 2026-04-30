@@ -57,13 +57,13 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 2. Cologne, Germany ( January 18, 2024) - [What to expect](https://www.zephyrproject.org/recap-zephyr-meetup-cologne/),[Recap Blog](https://www.zephyrproject.org/recap-zephyr-meetup-cologne/)
 
-3. Bangalore, India (February 23, 2024) - [Recap blog](https://www.zephyrproject.org/recap-zephyr-meetup-in-bangalore/), [Recordings from the Zephyr Project meetup in Bangalore](https://youtube.com/playlist?list=PLzRQULb6-ipEmzxKDqoy6iium_WZYeuvq&feature=shared)
+3. Bangalore, India (February 23, 2024) - [Recap blog](https://www.zephyrproject.org/recap-zephyr-meetup-in-bangalore/), [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipEmzxKDqoy6iium_WZYeuvq&feature=shared)
 
 4. Berlin, Germany ( April 5, 2024) - [What to expect](https://www.zephyrproject.org/zephyr-project-meetup-in-berlin-germany-what-to-expect/), [Recap blog](https://www.zephyrproject.org/recap-of-zephyr-meetup-in-berlin-germany/)
 
-5. Cologne, Germany (May 14, 2024) - [What to expect](https://zephyrproject.org/zephyr-meetup-in-cologne-germany-what-to-expect-2/), [Recap blog](https://zephyrproject.org/recap-of-the-zephyr-project-meetup-in-cologne-may-14-2024-germany/), [Recordings: Zephyr Meetup, Cologne, Germany](https://youtube.com/playlist?list=PLzRQULb6-ipEyFgTig7GoyUIhcM1YiKhB&feature=shared)
+5. Cologne, Germany (May 14, 2024) - [What to expect](https://zephyrproject.org/zephyr-meetup-in-cologne-germany-what-to-expect-2/), [Recap blog](https://zephyrproject.org/recap-of-the-zephyr-project-meetup-in-cologne-may-14-2024-germany/), [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipEyFgTig7GoyUIhcM1YiKhB&feature=shared)
 
-6. Karlsruhe, Germany (May 23, 2024) - [What to expect blog](https://zephyrproject.org/zephyr-project-meetup-in-karlsruhe-germany-what-to-expect/), [Recap blog](https://zephyrproject.org/recap-of-the-zephyr-project-meetup-may-23-2024-in-karlsruhe-germany/), [Recordings: Zephyr Meetup, Karlsruhe, Germany](https://youtube.com/playlist?list=PLzRQULb6-ipHM7icNWOixQoVJyQwjgmYv&feature=shared)
+6. Karlsruhe, Germany (May 23, 2024) - [What to expect blog](https://zephyrproject.org/zephyr-project-meetup-in-karlsruhe-germany-what-to-expect/), [Recap blog](https://zephyrproject.org/recap-of-the-zephyr-project-meetup-may-23-2024-in-karlsruhe-germany/), [Recordings](https://youtube.com/playlist?list=PLzRQULb6-ipHM7icNWOixQoVJyQwjgmYv&feature=shared)
 
 7. Paris, France (June 20, 2024) - [What to expect blog](https://zephyrproject.org/zephyr-project-meetup-in-paris-france-what-to-expect/), [Recap blog](https://zephyrproject.org/recap-of-the-zephyr-project-meetup-in-paris-france/)
 
