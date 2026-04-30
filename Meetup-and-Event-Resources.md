@@ -85,7 +85,7 @@ The list below shows a sample of the community footprint. While we encourage gro
 
 16. Bangalore, India (May 17, 2025) - [Zephyr Project Meetup (May 17, 2025), Bangalore, India: What to Expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-17-2025-bangalore-india-what-to-expect/), [Recap blog of the Zephyr Project meetup (May 17, 2025): Bangalore, India](https://www.zephyrproject.org/recap-blog-of-the-zephyr-project-meetup-may-17-2025-bangalore-india/)
 
-17. Boston, USA (May 22, 2025) - [Zephyr Project Meetup (May 22, 2025), Boston, USA: What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025-boston-usa-what-to-expect/), [Recap Blog: Zephyr Project Meetup – Boston, USA (May 22, 2025)](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-boston-usa-may-22-2025/)
+17. Boston, USA (May 22, 2025) - [Zephyr Project Meetup (May 22, 2025), Boston, USA: What to expect?](https://www.zephyrproject.org/zephyr-project-meetup-may-22-2025-boston-usa-what-to-expect/); [Recap Blog: Zephyr Project Meetup – Boston, USA (May 22, 2025)](https://www.zephyrproject.org/recap-blog-zephyr-project-meetup-boston-usa-may-22-2025/)
 
 ***
 Template: Location, Date, Link to Presentation, Photos(optional), Link to Blog (optional)
