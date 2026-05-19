@@ -11,6 +11,7 @@
 |Open Source Summit: India 2026|CFP Closed|June 16-17,2026|Mumbai,India|<li>https://zephyrproject.org/event/open-source-summit-india-2026/
 |Zephyr Project Meetup|June 5,2026|June 17,2026|Vienna, Austria|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-june-17-2026-vienna-austria/
 |Zephyr Project Meetup|Open|June 26,2026|Sapporo,Japan|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-june-26-2026-sapporo-japan/
+|Zephyr Project Meetup|Open|August 2, 2026|Braunschweig, Germany|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-august-13-2026-braunschweig-germany/
 |Open Source Summit: Korea 2026|CFP closed|August 11-12,2026|Seoul, Korea|<li>https://zephyrproject.org/event/open-source-summit-korea-2026/
 |LF Energy Summit Europe 2026|May 25,2026|Sep 15-16,2026|Berlin, Germany|<li>https://zephyrproject.org/event/lf-energy-summit-europe-2026/
 
