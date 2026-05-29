@@ -16,6 +16,8 @@ TBD
 * Agenda and Minutes: 
 
 
-Member nominations:
+## Elections
+
+### Member nominations:
 - Add name here (gh handle and organisation
 
