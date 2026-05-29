@@ -1,6 +1,6 @@
 ## Introduction
 
-TBD
+See https://github.com/zephyrproject-rtos/zephyr/issues/109060
 
 ### Objectives
 
