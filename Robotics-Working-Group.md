@@ -23,7 +23,7 @@ TBD
 | name | GH Handle | Company | Voting Member |
 | --- | --- | --- | --- |
 | Ioan Dragomir | [@trupples](https://github.com/trupples) | ADI | 🔲 |
-| Jake Greaves | | ADI | 🔲 |
+| Jake Greaves | [@greavesinator85](https://github.com/greavesinator85) | ADI | 🔲 |
 | Kedareswara Rao Appana | [@kedareswararao](https://github.com/kedareswararao) | AMD | 🔲 |
 | Venkatesh Odela | [@venodela](https://github.com/venodela) | AMD | 🔲 |
 | | [@nagadheeraj-amd](https://github.com/nagadheeraj-amd) | AMD | 🔲 |
