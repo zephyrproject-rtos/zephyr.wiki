@@ -7,9 +7,6 @@
   * [Low with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22priority%3A%20low%22%20sort%3Aupdated-desc%20linked%3Apr)
   * [Release Blockers](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22Release%20Blocker%22)
 
-* [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
-
-
 * [Bugs without Priority](https://github.com/zephyrproject-rtos/zephyr/issues?q=sort%3Aupdated-desc%20is%3Aopen%20is%3Aissue%20type%3ABug%20-label%3A%22priority%3A%20high%22%20-label%3A%22priority%3A%20medium%22%20-label%3A%22priority%3A%20low%22) 
 
 * [Unassigned Bugs](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aissue%20is%3Aopen%20sort%3Aupdated-desc%20type%3ABug%20no%3Aassignee)
@@ -39,3 +36,5 @@
 
 * [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
 * [SDK-NG issues](https://github.com/zephyrproject-rtos/sdk-ng/issues)
+* [Coverity](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3ACoverity)
+
