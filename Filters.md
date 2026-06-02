@@ -19,7 +19,7 @@
 * [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?q=sort%3Aupdated-desc%20is%3Aopen%20is%3Aissue%20type%3AEnhancement)
 
 * [Merge list](https://merge-list.zephyrproject.io/)
-  * [Passing PRs for v4.3.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+milestone%3Av4.3.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
+  * [Passing PRs for v4.4.0 that require review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+milestone%3Av4.4.0+-review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
   * [Dashboard MOTD](https://github.com/zephyrproject-rtos/zephyr/wiki/Merge-List-MOTD) (set to "empty" to remove the banner)
   * [old filter](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
   * [Backport PRs open against 3.7 branch](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Av3.7-branch)
