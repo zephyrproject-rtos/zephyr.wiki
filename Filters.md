@@ -35,7 +35,7 @@
 * [Dashboard](https://kibana.zephyrproject.io/s/public/app/dashboards#/view/0e347ba0-28c6-475d-80d4-86610ace8b73)
 
 
-## TBD
+## Old categories (to be removed)
 
 * [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
-* [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
+* [SDK-NG issues](https://github.com/zephyrproject-rtos/sdk-ng/issues)
