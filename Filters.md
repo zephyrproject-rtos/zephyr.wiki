@@ -20,7 +20,6 @@
 
 * [Merge list](https://merge-list.zephyrproject.io/)
   * [Dashboard MOTD](https://github.com/zephyrproject-rtos/zephyr/wiki/Merge-List-MOTD) (set to "empty" to remove the banner)
-  * [old filter](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+-label%3ADNM+draft%3Afalse)
   * [Backport PRs open against 3.7 branch](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+base%3Av3.7-branch)
 
 * [Passing PRs requiring review](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+status%3Asuccess+-label%3ADNM+draft%3Afalse)
