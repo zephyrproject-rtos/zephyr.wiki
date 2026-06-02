@@ -29,9 +29,6 @@
 * [Binary Blob Added PRs](https://github.com/zephyrproject-rtos/zephyr/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen+label%3A%22Binary+Blobs+Added%22)
 
 ## Continuous Integration
-
-* [Daily Bug Snapshot](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/bug_snapshot.yaml?query=event%3Aschedule)
-* [Three-hourly Documentation Build](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/doc-build.yml?query=event%3Aschedule)
 * [Weekly Full Twister Run](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/twister.yaml?query=event%3Aschedule)
 
 ## Merge Statistics
