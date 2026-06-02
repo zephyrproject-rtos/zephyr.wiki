@@ -16,8 +16,6 @@
 
 * [Issues without category](https://github.com/zephyrproject-rtos/zephyr/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20no%3Atype%20-label%3A%22Role%20Nomination%22%20-label%3AProcess%20-label%3ABackport)
 
-* [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
-
 * [Enhancements](https://github.com/zephyrproject-rtos/zephyr/issues?q=sort%3Aupdated-desc%20is%3Aopen%20is%3Aissue%20type%3AEnhancement)
 
 * [SDK-NG issues](https://github.com/zephyrproject-rtos/sdk-ng/issues)
@@ -42,3 +40,8 @@
 
 ## Merge Statistics
 * [Dashboard](https://kibana.zephyrproject.io/s/public/app/dashboards#/view/0e347ba0-28c6-475d-80d4-86610ace8b73)
+
+
+## TBD
+
+* [Stale issues](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen+is%3Aissue+label%3AStale)
