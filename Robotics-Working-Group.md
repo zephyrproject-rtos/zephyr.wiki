@@ -25,8 +25,8 @@ TBD
 | Ioan Dragomir | [@trupples](https://github.com/trupples) | ADI | 🔲 |
 | Jake Greaves | [@greavesinator85](https://github.com/greavesinator85) | ADI | 🔲 |
 | Kedareswara Rao Appana | [@kedareswararao](https://github.com/kedareswararao) | AMD | 🔲 |
-| Venkatesh Odela | [@venodela](https://github.com/venodela) | AMD | 🔲 |
 | Nagadheeraj Rottela | [@nagadheeraj-amd](https://github.com/nagadheeraj-amd) | AMD | 🔲 |
+| Venkatesh Odela | [@venodela](https://github.com/venodela) | AMD | 🔲 |
 | Luis Ubieda | [@ubieda](https://github.com/ubieda) | Croxel | 🔲 |
 | Loic Domaigne | [@ljd42](https://github.com/ljd42) | Doulos | 🔲 |
 | Zacck Osiemo | [@zacck](https://github.com/zacck) | Gaiochos | 🔲 |
