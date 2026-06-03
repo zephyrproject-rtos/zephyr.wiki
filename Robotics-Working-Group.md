@@ -37,7 +37,7 @@ Deliverables should potentially include but are not strictly limited to:
 
 ## Elections
 
-### Member nominations:
+### Participants and Voting Member Nominations:
 
 | name | GH Handle | Company | Voting Member |
 | --- | --- | --- | --- |
