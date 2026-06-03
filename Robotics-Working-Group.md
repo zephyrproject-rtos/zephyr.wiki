@@ -25,8 +25,6 @@ Deliverables should potentially include but are not strictly limited to:
 - **Quarterly report to the TSC:** summarizing progress, blockers, and RFC/PR activity.
 - **Community touchpoints:** a recurring public meeting, a Discord/mailing-list channel, and presence at Zephyr Developer Summit and at least one robotics-community venue.
 
-TBD
-
 ## Working Group Details
 
 * Chairpersons:
