@@ -19,5 +19,6 @@ TBD
 ## Elections
 
 ### Member nominations:
+- Anas Nasif (@nashif) - Intel
 - Add name here (gh handle and organisation
 
