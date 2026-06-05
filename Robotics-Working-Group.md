@@ -43,6 +43,7 @@ Deliverables should potentially include but are not strictly limited to:
 | --- | --- | --- | --- |
 | Ioan Dragomir | [@trupples](https://github.com/trupples) | ADI | 🔲 |
 | Jake Greaves | [@greavesinator85](https://github.com/greavesinator85) | ADI | 🔲 |
+| Richard Wheatley | [@RichardSWheatley](https://github.com/RichardSWheatley) | Ambiq | 🔲 |
 | Kedareswara Rao Appana | [@kedareswararao](https://github.com/kedareswararao) | AMD | 🔲 |
 | Nagadheeraj Rottela | [@nagadheeraj-amd](https://github.com/nagadheeraj-amd) | AMD | 🔲 |
 | Venkatesh Odela | [@venodela](https://github.com/venodela) | AMD | 🔲 |
