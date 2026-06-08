@@ -59,6 +59,7 @@ Deliverables should potentially include but are not strictly limited to:
 | Geoffrey Biggs | [@gbiggs](https://github.com/gbiggs) | OSRA | 🔲 |
 | Benjamin Perseghetti | [@bperseghetti](https://github.com/bperseghetti) | Rudis Labs | 🔲 |
 | Jay Pacamarra | [@jaypacamarra](https://github.com/jaypacamarra) | Sanctuary AI | 🔲 |
+| Anton Rejoe | [@antonrejoe](https://github.com/antonrejoe) | Individual/Unknown | 🔲 | 
 
 
 
