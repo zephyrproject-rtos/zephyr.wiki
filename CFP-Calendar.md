@@ -17,7 +17,7 @@
 |Zephyr Project Meetup|August 2, 2026|August 13, 2026|Braunschweig, Germany|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-august-13-2026-braunschweig-germany/
 |Open Source Summit: Korea 2026|CFP closed|August 11-12,2026|Seoul, Korea|<li>https://zephyrproject.org/event/open-source-summit-korea-2026/
 |LF Energy Summit Europe 2026|May 25,2026|Sep 15-16,2026|Berlin, Germany|<li>https://zephyrproject.org/event/lf-energy-summit-europe-2026/
-|Zephyr in Science and Education 2026|June 30,2026|September 22, 2026|<li>https://www.zephyrproject.org/event/zephyr-in-science-and-education-2026/
+|Zephyr in Science and Education 2026|June 30,2026|September 22, 2026|Jena, Germany|<li>https://www.zephyrproject.org/event/zephyr-in-science-and-education-2026/
 
 
 
