@@ -60,7 +60,7 @@ Deliverables should potentially include but are not strictly limited to:
 | Benjamin Perseghetti | [@bperseghetti](https://github.com/bperseghetti) | Rudis Labs | 🔲 |
 | Jay Pacamarra | [@jaypacamarra](https://github.com/jaypacamarra) | Sanctuary AI | 🔲 |
 | Anton Rejoe | [@antonrejoe](https://github.com/antonrejoe) | Unknown/Independent | 🔲 | 
-| Mohammad Massoudi | [thecapn32](https://github.com/thecapn32) | Unknown/Independent | 🔲 | 
+| Mohammad Massoudi | [@thecapn32](https://github.com/thecapn32) | Unknown/Independent | 🔲 | 
 
 
 
