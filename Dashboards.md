@@ -2,8 +2,8 @@
 
 * [PR Backlog](https://testing.zephyrproject.io/dashboards/pr-backlog/index.html)
 * [Maintainer file stats](https://testing.zephyrproject.io/dashboards/maintainers/index.html)
-* https://testing.zephyrproject.io/dashboards/bug-analysis/index.html
-* https://testing.zephyrproject.io/dashboards/licences/index.html
+* [Bug Dashboard](https://testing.zephyrproject.io/dashboards/bug-analysis/index.html)
+* [License Scan](https://testing.zephyrproject.io/dashboards/licences/index.html)
 
 
 # Elastic Dashboards
