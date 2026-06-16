@@ -21,8 +21,8 @@ TBD
 ### Member nominations:
 
 - Benjamin Cabé (@kartben) - Linux Foundation
+- Anas Nasif (@nashif) - Intel
 - Loic Domaigne (@ljd42) - Doulos
 - Pieter De Gendt (@pdgendt) - Basalte
-- Anas Nasif (@nashif) - Intel
 - Add name here (gh handle and organisation
 
