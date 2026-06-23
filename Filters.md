@@ -27,6 +27,7 @@
 
 ## Continuous Integration
 * [Weekly Full Twister Run](https://github.com/zephyrproject-rtos/zephyr/actions/workflows/twister.yaml?query=event%3Aschedule)
+* [Twister Dashboard](https://testing.zephyrproject.io/dashboards/twister-summary/index.html)
 
 ## Merge Statistics
 * [Kibana Dashboard](https://kibana.zephyrproject.io/s/public/app/dashboards#/view/0e347ba0-28c6-475d-80d4-86610ace8b73)
