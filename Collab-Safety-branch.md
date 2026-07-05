@@ -1,0 +1,26 @@
+# Instructions
+
+To get the true traceability app running:
+
+1. Checkout collab-safety branch
+2. west update
+3. Build tests with coverage collection per test enabled
+
+```
+scripts/twister -p mps2/an385 -T tests/arch -T tests/kernel/  --coverage --coverage-tool lcov --coverage-per-test -v
+```
+
+4. Build documentation with mlx enabled
+
+```
+make -C doc html-quick
+```
+
+5. Run the traceability app
+
+```
+python3 doc/_scripts/traceability_app.py  --host 0.0.0.0 --no-browser --twister twister-out/twister.json --matrix twister-out/coverage/test_matrix.json
+```
+
+
+Open browser and point to the announced port.
