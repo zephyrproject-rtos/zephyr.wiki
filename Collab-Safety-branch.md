@@ -28,3 +28,6 @@ python3 doc/_scripts/traceability_app.py  --host 0.0.0.0 --no-browser --twister 
 
 
 Open browser and point to the announced port.
+
+
+<img width="1827" height="712" alt="image" src="https://github.com/user-attachments/assets/88197ab6-d900-4db6-ad64-82c9f7c57f84" />
