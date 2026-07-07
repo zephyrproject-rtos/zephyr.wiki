@@ -1,3 +1,7 @@
+# Disclaimer
+
+This is all work-in-progress, mostly still in review code and documentation that is pending submission into the relevant trees/projects. So please look at this as a proof of concept and not as the final things. Everything here, including requirements and tooling is subject to change at any time.
+
 # Instructions
 
 To get the true traceability app running:
