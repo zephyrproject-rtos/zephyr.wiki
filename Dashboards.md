@@ -4,6 +4,7 @@
 * [Maintainer file stats](https://testing.zephyrproject.io/dashboards/maintainers/index.html)
 * [Bug Dashboard](https://testing.zephyrproject.io/dashboards/bug-analysis/index.html)
 * [License Scan](https://testing.zephyrproject.io/dashboards/licences/index.html)
+* [Board Overlay Report](https://testing.zephyrproject.io/dashboards/board-overlays/index.html)
 * [PR Dashboard](https://pr-dashboard.zephyrproject.io/)
 * [Merge Queue](https://merge-list.zephyrproject.io/)
 
