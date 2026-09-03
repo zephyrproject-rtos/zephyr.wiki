@@ -1,1 +1,1 @@
-empty
+MOTD test on new dashboard
