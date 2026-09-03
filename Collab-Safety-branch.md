@@ -17,7 +17,9 @@ scripts/twister -p mps2/an385 -T tests/arch -T tests/kernel/  --coverage --cover
 4. Build documentation with mlx enabled
 
 ```
-make -C doc html-quick
+pip install -r scripts/requirements.txt
+pip install -r doc/requirements.txt
+make -C doc html-fast
 ```
 
 5. Run the traceability app
