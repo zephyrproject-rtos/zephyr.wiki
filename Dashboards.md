@@ -7,6 +7,7 @@
 * [Board Overlay Report](https://testing.zephyrproject.io/dashboards/board-overlays/index.html)
 * [PR Dashboard](https://pr-dashboard.zephyrproject.io/)
 * [Merge Queue](https://merge-list.zephyrproject.io/)
+* [Weekly Build Results](https://testing.zephyrproject.io/dashboards/weekly-build/index.html)
 
 
 # Elastic Dashboards
