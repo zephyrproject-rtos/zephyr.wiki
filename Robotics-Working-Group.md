@@ -27,7 +27,8 @@ Deliverables should potentially include but are not strictly limited to:
 
 ## Working Group Details
 
-* Chairpersons: Benjamin Perseghetti
+* Chair: [Benjamin Perseghetti](https://github.com/bperseghetti)
+* Co-Chair: [Tom Burdick](https://github.com/teburd)
 * Please see the [Working Group Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/zep?view=week) for the exact bi-weekly meeting times and call links.
 * Agenda and Minutes: [Zephyr Robotics Working Group Meeting Agenda](https://docs.google.com/document/d/1g4qM2WomwHSg0Wg67zEbo3QlceFWB9D26YiABKjrDXo/edit?usp=sharing)
 
