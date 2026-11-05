@@ -5,17 +5,18 @@ https://docs.zephyrproject.org/latest/project/release_process.html#release-miles
 
 Future release cycle dates are tentative dates and may change.
 
-| Milestone                                |        _4.5_    |
+| Milestone                                |        _4.6_    |
 |------------------------------------------|-----------------|
 | Planning                                 |                 |
 | Review target milestones                 |                 |
-| Release and Timeline Announcement        |  _2026/09/14_   |
-| Release and Timeline Reminder            |  _2026/09/21_   |
-| Feature Freeze (RC1)                     |  _2026/09/28_   |
-| 2nd Release Candidate (RC2)              |  _2026/10/12_   |
-| Hard Freeze (RC3)                        |  _2026/10/19_   |
-| Release                                  |  _2026/10/26_   |
-| End Of Life                              |  _2027/10_      |
+| Release and Timeline Announcement        |  _2027/03/01_   |
+| Release and Timeline Reminder            |  _2027/03/15_   |
+| Feature Freeze (RC1)                     |  _2027/03/22_   |
+| 2nd Release Candidate (RC2)              |  _2027/04/29_   |
+| 3rd Release Candidate (RC3)              |  _2027/04/05_   |
+| Hard Freeze (RC4)                        |  _2027/04/12_   |
+| Release                                  |  _2027/04/19_   |
+| End Of Life                              |  _2032/04_      |
 
 Note: The milestone dates represent the week during which each milestone is expected to be completed. The listed date reflects the earliest possible completion within that week. Future release cycle dates are tentative and subject to change.
 
