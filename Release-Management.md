@@ -56,7 +56,7 @@ Note: The milestone dates represent the week during which each milestone is expe
 | Release Version |  Release Date | Support Level | Maintainer |
 |-----------------|---------------|---------------|------------|
 | 4.6 |  Apr 2027 | LTS |  |
-| 5.0 |  Oct 2026 | 12 Months |  |
+| 5.0 |  Oct 2027 | 12 Months |  |
 
 * Dates are tentative and subject to change.
 
