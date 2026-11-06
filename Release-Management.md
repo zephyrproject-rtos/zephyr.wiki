@@ -26,9 +26,9 @@ Note: The milestone dates represent the week during which each milestone is expe
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
 | 4.6 |  April 2027 | | LTS - Development | Anas / Iuliana |
-| 4.5 |  October 2026 | 4.5.0 | 12 Months (10/2027) | Brix / Tom |
+| **4.5** |  October 2026 | 4.5.0 | 12 Months (10/2027) | Brix / Tom |
 | **4.4** |  April 2026 | 4.4.1 | 12 Months (04/2027) | Maureen / Stephanos |
-| **4.3** |  Nov 2025 | 4.3.1 | EOL | Johan / Chris |
+| 4.3 |  Nov 2025 | 4.3.2 | EOL | Johan / Chris |
 | 4.2 |  Jul 2025 | 4.2.2 | EOL | Dan K. / Daniel D. |
 | 4.1 |  Mar 2025 | 4.1.0 | EOL | Benjamin / Fabio |
 | 4.0 |  Nov 2024 | 4.0.0 | EOL | Dan / Mahesh |
@@ -55,8 +55,8 @@ Note: The milestone dates represent the week during which each milestone is expe
 
 | Release Version |  Release Date | Support Level | Maintainer |
 |-----------------|---------------|---------------|------------|
-| 4.5 |  Oct 2026 | 12 Months |  |
 | 4.6 |  Apr 2027 | LTS |  |
+| 5.0 |  Oct 2026 | 12 Months |  |
 
 * Dates are tentative and subject to change.
 
