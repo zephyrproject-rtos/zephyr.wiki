@@ -5,7 +5,7 @@ This is all work-in-progress, mostly still in review code and documentation that
 
 # Published documents from the collab-safety branch
 
-[collab-safety branch
+[True Traceability
 ](https://testing.zephyrproject.org/true-traceability/index.html)
 
 [Documentation / Requirements](https://testing.zephyrproject.org/doc/safety/build/requirements/traceability/index.html)
