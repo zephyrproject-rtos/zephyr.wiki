@@ -8,9 +8,9 @@ TBD
 
 ## Working Group Details
 
-* Chairpersons:
-* Co-chair: 
-* Next Election:
+* Chairpersons: vacant
+* Co-chair: vacant
+* Next Election: November 2026
 * Meets every TBD
 * Online conference link and phone: 
 * Agenda and Minutes: 
