@@ -25,6 +25,7 @@ Note: The milestone dates represent the week during which each milestone is expe
 
 | Release Version |  Release Date | Current Version | Support Level | Maintainer |
 |-----------------|---------------|-----------------|---------------|------------|
+| 5.0             |  October 2027 | Planned |12 Months | TBD
 | 4.6 |  April 2027 | | LTS - Development | Anas / Iuliana |
 | **4.5** |  October 2026 | 4.5.0 | 12 Months (10/2027) | Brix / Tom |
 | **4.4** |  April 2026 | 4.4.1 | 12 Months (04/2027) | Maureen / Stephanos |
