@@ -25,7 +25,7 @@ To subscribe to the Group Calendars for the meetings below, please follow instru
 
 ## Project Working Groups
 
-- [[Documentation Working Group]] - In formation
+- [[Documentation Working Group]]
 - [[Robotics Working Group]] - In formation
 - [[Security Working Group]]
 - [[Testing Working Group]]
