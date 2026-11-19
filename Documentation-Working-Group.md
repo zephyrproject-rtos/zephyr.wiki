@@ -38,18 +38,18 @@ The Documentation WG is a community forum to improve how Zephyr is documented.
 Deliverables should potentially include, but are not limited to:
 
 <dl>
-<dt>Documentation templates RFC</dt>
-<dd>Templates and metadata for documentable artifacts, starting with driver classes (<a href="https://github.com/zephyrproject-rtos/zephyr/issues/116024">#116024</a>).</dd>
+<dt>Documentation templates</dt>
+<dd>Templates and metadata for documentable artifacts.</dd>
 <dt>API documentation guidelines</dt>
-<dd>What every public API must document (parameters, return values, NULL handling, corner cases) and how the API reference links to narrative docs.</dd>
+<dd>Expectations for documenting public APIs.</dd>
 <dt>Prioritized backlog</dt>
-<dd>A triaged <a href="https://github.com/orgs/zephyrproject-rtos/projects/81">project board</a> of documentation epics and issues.</dd>
-<dt>Legacy content cleanup</dt>
-<dd>Removal of outdated and duplicated content, tracked as one issue per item.</dd>
-<dt>TSC report</dt>
-<dd>Status and recommendations, at least once per release cycle.</dd>
+<dd>A triaged list of documentation priorities.</dd>
+<dt>Content cleanup</dt>
+<dd>Removal of outdated and duplicated content.</dd>
+<dt>TSC reports</dt>
+<dd>Regular status and recommendations to the TSC.</dd>
 <dt>Community touchpoints</dt>
-<dd>Annual Documentation BoF and regular updates on Discord and the mailing list.</dd>
+<dd>Regular engagement with users and contributors on documentation needs.</dd>
 </dl>
 
 ## Working Group Details
