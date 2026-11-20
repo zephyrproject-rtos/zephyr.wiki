@@ -71,5 +71,7 @@ Deliverables should potentially include, but are not limited to:
 - Anas Nashif (@nashif) - Intel
 - Loic Domaigne (@ljd42) - Doulos
 - Pieter De Gendt (@pdgendt) - Basalte
+- Bartosz Gentkowski (@b-gent) - Nordic Semiconductor
 - Add name here (gh handle and organisation)
+
 
