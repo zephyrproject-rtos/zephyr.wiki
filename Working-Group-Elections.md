@@ -137,3 +137,30 @@ Chair nominations:
 
 Co-chair nominations:
 - You name here (@github handle)
+
+
+## Robotics Working Group
+
+Working Group member nominations:
+
+- Your Name (Github Handle)
+
+Chair nominations:
+- Your Name (Github Handle)
+
+Co-chair nominations:
+- You name here (@github handle)
+
+
+
+## Documentation Working Group
+
+Working Group member nominations:
+
+- Your Name (Github Handle)
+
+Chair nominations:
+- Your Name (Github Handle)
+
+Co-chair nominations:
+- You name here (@github handle)
