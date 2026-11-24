@@ -70,6 +70,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
 - Henrik Brix Andersen (@henrikbrixandersen)
+- Chris Friedt (@cfriedt)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -106,6 +107,7 @@ Co-chair nominations:
 
 ## Safety Working Group
 - Anas Nashif (@nashif)
+- Chris Friedt (@cfriedt)
 - Your Name (Github Handle)
 
 Chair nominations:
