@@ -80,9 +80,11 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
+- Keith Short (@keith-zephyr)
 - Your Name (Github Handle)
 
 Chair nominations:
+- Keith Short (@keith-zephyr)
 - Your Name (Github Handle)
 
 Co-chair nominations:
