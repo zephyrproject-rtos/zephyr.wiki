@@ -31,6 +31,7 @@ Once all nominations are in, each group will review the nominations and agree on
 ## Security Working Group
 
 **Working Group member nominations:**
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -42,6 +43,7 @@ Co-chair nominations:
 ## Testing Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -53,6 +55,7 @@ Co-chair nominations:
 ## Toolchain Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -64,6 +67,7 @@ Co-chair nominations:
 ## Architecture Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -75,6 +79,7 @@ Co-chair nominations:
 ## Process Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -95,7 +100,7 @@ Co-chair nominations:
 - You name here (@github handle)
 
 ## Safety Working Group
-
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -118,6 +123,7 @@ Co-chair nominations:
 ## Release Working Group
 
 Working Group member nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -157,6 +163,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Chair nominations:
