@@ -74,6 +74,7 @@ Working Group member nominations:
 - Your Name (Github Handle)
 
 Chair nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Co-chair nominations:
@@ -136,6 +137,7 @@ Working Group member nominations:
 - Your Name (Github Handle)
 
 Chair nominations:
+- Anas Nashif (@nashif)
 - Your Name (Github Handle)
 
 Co-chair nominations:
