@@ -69,6 +69,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
+- Henrik Brix Andersen (@henrikbrixandersen)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -82,6 +83,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Keith Short (@keith-zephyr)
+- Henrik Brix Andersen (@henrikbrixandersen)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -128,6 +130,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
+- Henrik Brix Andersen (@henrikbrixandersen)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -150,7 +153,6 @@ Chair nominations:
 Co-chair nominations:
 - You name here (@github handle)
 
-
 ## Robotics Working Group
 
 Working Group member nominations:
@@ -162,8 +164,6 @@ Chair nominations:
 
 Co-chair nominations:
 - You name here (@github handle)
-
-
 
 ## Documentation Working Group
 
