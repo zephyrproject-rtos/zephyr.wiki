@@ -72,6 +72,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg)
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Chris Friedt (@cfriedt)
+- Pieter De Gendt (@pdgendt)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -102,6 +103,7 @@ Co-chair nominations:
 ## Networking Working Group
 
 Working Group member nominations:
+- Pieter De Gendt (@pdgendt)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -178,6 +180,7 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Anas Nashif (@nashif)
+- Pieter De Gendt (@pdgendt)
 - Your Name (Github Handle)
 
 Chair nominations:
