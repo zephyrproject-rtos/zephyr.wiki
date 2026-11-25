@@ -73,6 +73,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Chris Friedt (@cfriedt)
 - Pieter De Gendt (@pdgendt)
+- Alberto Escolar Piedras (@aescolar)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -90,6 +91,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Keith Short (@keith-zephyr)
 - Henrik Brix Andersen (@henrikbrixandersen)
+- Alberto Escolar Piedras (@aescolar)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -98,6 +100,7 @@ Chair nominations:
 
 Co-chair nominations:
 - Anas Nashif (@nashif)
+- Alberto Escolar Piedras (@aescolar)
 - You name here (@github handle)
 
 ## Networking Working Group
@@ -140,6 +143,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
 - Henrik Brix Andersen (@henrikbrixandersen)
+- Alberto Escolar Piedras (@aescolar)
 - Your Name (Github Handle)
 
 Chair nominations:
