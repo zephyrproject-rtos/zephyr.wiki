@@ -56,6 +56,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
+- Carles Cufí (@carlescufi)
 - Your Name (Github Handle)
 
 Chair nominations:
