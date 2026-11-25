@@ -96,6 +96,7 @@ Chair nominations:
 - Your Name (Github Handle)
 
 Co-chair nominations:
+- Anas Nashif (@nashif)
 - You name here (@github handle)
 
 ## Networking Working Group
