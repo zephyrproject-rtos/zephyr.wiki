@@ -74,6 +74,7 @@ Working Group member nominations:
 - Chris Friedt (@cfriedt)
 - Pieter De Gendt (@pdgendt)
 - Alberto Escolar Piedras (@aescolar)
+- Iuliana Prodan (@iuliana-prodan)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -92,6 +93,7 @@ Working Group member nominations:
 - Keith Short (@keith-zephyr)
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Alberto Escolar Piedras (@aescolar)
+- Iuliana Prodan (@iuliana-prodan)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -144,6 +146,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg)
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Alberto Escolar Piedras (@aescolar)
+- Iuliana Prodan (@iuliana-prodan)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -185,6 +188,7 @@ Working Group member nominations:
 
 - Anas Nashif (@nashif)
 - Pieter De Gendt (@pdgendt)
+- Iuliana Prodan (@iuliana-prodan)
 - Your Name (Github Handle)
 
 Chair nominations:
