@@ -33,6 +33,7 @@ Once all nominations are in, each group will review the nominations and agree on
 **Working Group member nominations:**
 - Anas Nashif (@nashif)
 - Aksel Mellbye (@asmellby)
+- Valerio Setti (@valeriosetti)
 - Your Name (Github Handle)
 
 Chair nominations:
