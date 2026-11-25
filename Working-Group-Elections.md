@@ -79,6 +79,7 @@ Chair nominations:
 - Your Name (Github Handle)
 
 Co-chair nominations:
+- Henrik Brix Andersen (@henrikbrixandersen)
 - You name here (@github handle)
 
 ## Process Working Group
