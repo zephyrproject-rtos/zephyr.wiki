@@ -49,7 +49,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Hake Huang (@hakehuang)
-- Fabrice DJIATSA (@djiatsaf-st)
+- Fabrice Djiatsa (@djiatsaf-st)
 - Your Name (Github Handle)
 
 Chair nominations:
