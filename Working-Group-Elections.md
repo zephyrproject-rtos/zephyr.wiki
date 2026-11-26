@@ -83,6 +83,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Mathieu Choplain (@mathieuchopstm)
 - Carles Cufí (@carlescufi)
+- Tim Pambor (@tpambor)
 - Your Name (Github Handle)
 
 Chair nominations:
