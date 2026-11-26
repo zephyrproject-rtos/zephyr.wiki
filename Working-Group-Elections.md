@@ -120,6 +120,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
+- Fin Maaß (@maass-hamburg)
 - Your Name (Github Handle)
 
 Chair nominations:
