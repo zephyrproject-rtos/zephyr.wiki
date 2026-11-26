@@ -173,6 +173,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 
+- Madalina Moga (@madalinamoga)
 - Your Name (Github Handle)
 
 Chair nominations:
