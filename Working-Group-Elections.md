@@ -81,6 +81,7 @@ Working Group member nominations:
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
+- Mathieu Choplain (@mathieuchopstm)
 - Your Name (Github Handle)
 
 Chair nominations:
