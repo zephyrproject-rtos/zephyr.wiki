@@ -35,6 +35,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Aksel Mellbye (@asmellby)
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
+- Ruchika Gupta (@ruchi393)
 - Your Name (Github Handle)
 
 Chair nominations:
