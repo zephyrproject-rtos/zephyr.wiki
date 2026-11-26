@@ -82,6 +82,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Mathieu Choplain (@mathieuchopstm)
+- Carles Cufí (@carlescufi)
 - Your Name (Github Handle)
 
 Chair nominations:
