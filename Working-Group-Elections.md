@@ -34,6 +34,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Anas Nashif (@nashif)
 - Aksel Mellbye (@asmellby)
 - Valerio Setti (@valeriosetti)
+- Tomi Fontanilles (@tomi-font)
 - Your Name (Github Handle)
 
 Chair nominations:
