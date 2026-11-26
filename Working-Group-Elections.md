@@ -188,6 +188,7 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Anas Nashif (@nashif)
+- Dhruv Menon (@malto101)
 - Pieter De Gendt (@pdgendt)
 - Iuliana Prodan (@iuliana-prodan)
 - Your Name (Github Handle)
