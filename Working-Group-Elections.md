@@ -160,7 +160,7 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Johan Hedberg (@jhedberg)
-- Your Name (Github Handle)
+- Kyra Lengfeld (@KyraLengfeld)
 
 Chair nominations:
 - Johan Hedberg (@jhedberg)
