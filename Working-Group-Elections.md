@@ -76,6 +76,7 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
+- Fabio Baltieri (@fabiobaltieri)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -95,6 +96,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
+- Fabio Baltieri (@fabiobaltieri)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -148,6 +150,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
+- Fabio Baltieri (@fabiobaltieri)
 - Your Name (Github Handle)
 
 Chair nominations:
