@@ -84,6 +84,7 @@ Working Group member nominations:
 - Mathieu Choplain (@mathieuchopstm)
 - Carles Cufí (@carlescufi)
 - Tim Pambor (@tpambor)
+- Bjarki Andreasen (@bjarki-andreasen)
 - Your Name (Github Handle)
 
 Chair nominations:
