@@ -123,12 +123,16 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Fin Maaß (@maass-hamburg)
 - Loïc Domaigneé (@ljd42)
+- Jukka Rissanen (@jukkar)
+- Robert Lubos (@rlubos)
 - Your Name (Github Handle)
 
 Chair nominations:
+- Jukka Rissanen (@jukkar)
 - Your Name (Github Handle)
 
 Co-chair nominations:
+- Robert Lubos (@rlubos)
 - You name here (@github handle)
 
 ## Safety Working Group
