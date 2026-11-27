@@ -122,6 +122,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Fin Maaß (@maass-hamburg)
+- Loïc Domaigneé (@ljd42)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -151,6 +152,7 @@ Working Group member nominations:
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
+- Loïc Domaigné (@ljd42)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -195,6 +197,7 @@ Working Group member nominations:
 - Dhruv Menon (@malto101)
 - Pieter De Gendt (@pdgendt)
 - Iuliana Prodan (@iuliana-prodan)
+- Loïc Domaigné (@ljd42)
 - Your Name (Github Handle)
 
 Chair nominations:
