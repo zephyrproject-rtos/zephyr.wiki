@@ -1,9 +1,9 @@
 ## Issues
 
 * By Priority
-  * [High](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20label%3A%22priority%3A%20high%22%20sort%3Aupdated-desc%20type%3ABug)
-  * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20label%3A%22priority%3A%20medium%22%20sort%3Aupdated-desc%20type%3ABug)
-  * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22priority%3A%20low%22%20sort%3Aupdated-desc) 
+  * [High](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3AHigh)
+  * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3AMedium)
+  * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3ALow) 
   * [Low with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22priority%3A%20low%22%20sort%3Aupdated-desc%20linked%3Apr)
   * [Release Blockers](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22Release%20Blocker%22)
 
