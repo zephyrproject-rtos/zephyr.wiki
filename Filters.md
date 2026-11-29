@@ -4,7 +4,7 @@
   * [High](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3AHigh)
   * [Medium](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3AMedium)
   * [Low](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3ALow) 
-  * [Bugs with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+field.priority%3AHigh%20linked%3Apr)
+  * [Bugs with linked PR](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+linked%3Apr)
   * [Release Blockers](https://github.com/zephyrproject-rtos/zephyr/issues?q=is%3Aopen%20is%3Aissue%20type%3ABug%20label%3A%22Release%20Blocker%22)
 
 * [Bugs without Priority](https://github.com/zephyrproject-rtos/zephyr/issues?q=type%3ABug+sort%3Aupdated-desc+is%3Aissue+state%3Aopen+-field.priority%3AHigh%2CMedium%2CLow) 
