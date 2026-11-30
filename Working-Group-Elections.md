@@ -36,6 +36,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
 - Ruchika Gupta (@ruchi393)
+- Etienne Carriere (@etienne-lms)
 - Your Name (Github Handle)
 
 Chair nominations:
