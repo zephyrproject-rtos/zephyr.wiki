@@ -62,6 +62,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
+- Danny Oerndrup (@daor-oti)
 - Your Name (Github Handle)
 
 Chair nominations:
