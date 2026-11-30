@@ -88,6 +88,7 @@ Working Group member nominations:
 - Tim Pambor (@tpambor)
 - Bjarki Andreasen (@bjarki-andreasen)
 - Benjamin Cabé (@kartben)
+- Filip Kokosiński (@fkokosinski)
 - Your Name (Github Handle)
 
 Chair nominations:
