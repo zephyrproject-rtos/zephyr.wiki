@@ -51,6 +51,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Hake Huang (@hakehuang)
 - Fabrice Djiatsa (@djiatsaf-st)
+- Dan Kalowsky (@dkalowsk)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -163,6 +164,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
+- Dan Kalowsky (@dkalowsk)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -170,6 +172,7 @@ Chair nominations:
 - Your Name (Github Handle)
 
 Co-chair nominations:
+- Dan Kalowsky (@dkalowsk)
 - You name here (@github handle)
 
 ## Bluetooth Working Group
