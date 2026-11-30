@@ -87,6 +87,7 @@ Working Group member nominations:
 - Carles Cufí (@carlescufi)
 - Tim Pambor (@tpambor)
 - Bjarki Andreasen (@bjarki-andreasen)
+- Benjamin Cabé (@kartben)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -108,6 +109,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Johan Hedberg (@jhedberg)
+- Benjamin Cabé (@kartben)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -159,6 +161,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Loïc Domaigné (@ljd42)
+- Benjamin Cabé (@kartben)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -204,9 +207,11 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Iuliana Prodan (@iuliana-prodan)
 - Loïc Domaigné (@ljd42)
+- Benjamin Cabé (@kartben)
 - Your Name (Github Handle)
 
 Chair nominations:
+- Benjamin Cabé (@kartben)
 - Your Name (Github Handle)
 
 Co-chair nominations:
