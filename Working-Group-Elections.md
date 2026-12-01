@@ -90,6 +90,7 @@ Working Group member nominations:
 - Bjarki Andreasen (@bjarki-andreasen)
 - Benjamin Cabé (@kartben)
 - Filip Kokosiński (@fkokosinski)
+- Jukka Rissanen (@jukkar)
 - Your Name (Github Handle)
 
 Chair nominations:
