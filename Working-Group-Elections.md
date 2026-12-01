@@ -181,6 +181,7 @@ Working Group member nominations:
 
 - Johan Hedberg (@jhedberg)
 - Kyra Lengfeld (@KyraLengfeld)
+- Emil Gydesen (@Thalley)
 
 Chair nominations:
 - Johan Hedberg (@jhedberg)
