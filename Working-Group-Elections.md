@@ -145,14 +145,15 @@ Co-chair nominations:
 ## Safety Working Group
 - Anas Nashif (@nashif)
 - Chris Friedt (@cfriedt)
+- Stephane Parenti (@parphane)
 - Your Name (Github Handle)
 
 Chair nominations:
+- Stephane Parenti (@parphane)
 - Your Name (Github Handle)
 
 Co-chair nominations:
 - You name here (@github handle)
-
 
 ## Release Working Group
 
