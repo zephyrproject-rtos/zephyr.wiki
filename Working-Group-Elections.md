@@ -92,6 +92,7 @@ Working Group member nominations:
 - Filip Kokosiński (@fkokosinski)
 - Jukka Rissanen (@jukkar)
 - Jamie McCrae (@nordicjm)
+- Johann Fischer (@jfischer-no)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -113,6 +114,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Johan Hedberg (@jhedberg)
+- Johann Fischer (@jfischer-no)
 - Benjamin Cabé (@kartben)
 - Your Name (Github Handle)
 
