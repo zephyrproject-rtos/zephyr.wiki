@@ -91,6 +91,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Filip Kokosiński (@fkokosinski)
 - Jukka Rissanen (@jukkar)
+- Jamie McCrae (@nordicjm)
 - Your Name (Github Handle)
 
 Chair nominations:
