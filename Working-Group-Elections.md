@@ -156,6 +156,7 @@ Co-chair nominations:
 - Stephane Parenti (@parphane)
 - Iuliana Prodan (@iuliana-prodan)
 - Christoph Seitz (@go2sh)
+- Andrej Butok (@butok)
 - Your Name (Github Handle)
 
 Chair nominations:
