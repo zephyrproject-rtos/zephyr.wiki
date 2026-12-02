@@ -93,6 +93,7 @@ Working Group member nominations:
 - Jukka Rissanen (@jukkar)
 - Jamie McCrae (@nordicjm)
 - Johann Fischer (@jfischer-no)
+- Sylvio Alves (@sylvioalves)
 - Your Name (Github Handle)
 
 Chair nominations:
