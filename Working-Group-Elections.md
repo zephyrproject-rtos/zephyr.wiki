@@ -222,6 +222,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
+- Erwan Gouriou (@erwango)
 - Your Name (Github Handle)
 
 Chair nominations:
