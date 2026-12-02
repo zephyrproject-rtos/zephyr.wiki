@@ -205,12 +205,14 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Madalina Moga (@madalinamoga)
+- Tom Burdick (@teburd)
 - Your Name (Github Handle)
 
 Chair nominations:
 - Your Name (Github Handle)
 
 Co-chair nominations:
+- Tom Burdick (@teburd)
 - You name here (@github handle)
 
 ## Documentation Working Group
