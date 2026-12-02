@@ -139,6 +139,7 @@ Working Group member nominations:
 - Loïc Domaigneé (@ljd42)
 - Jukka Rissanen (@jukkar)
 - Robert Lubos (@rlubos)
+- Christoph Seitz (@go2sh)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -154,6 +155,7 @@ Co-chair nominations:
 - Chris Friedt (@cfriedt)
 - Stephane Parenti (@parphane)
 - Iuliana Prodan (@iuliana-prodan)
+- Christoph Seitz (@go2sh)
 - Your Name (Github Handle)
 
 Chair nominations:
