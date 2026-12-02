@@ -117,6 +117,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg)
 - Johann Fischer (@jfischer-no)
 - Benjamin Cabé (@kartben)
+- Martin Hoff (@Martinhoff-maker)
 - Your Name (Github Handle)
 
 Chair nominations:
