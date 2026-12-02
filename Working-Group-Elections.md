@@ -149,6 +149,7 @@ Co-chair nominations:
 - Anas Nashif (@nashif)
 - Chris Friedt (@cfriedt)
 - Stephane Parenti (@parphane)
+- Iuliana Prodan (@iuliana-prodan)
 - Your Name (Github Handle)
 
 Chair nominations:
