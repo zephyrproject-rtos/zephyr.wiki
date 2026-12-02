@@ -95,6 +95,7 @@ Working Group member nominations:
 - Johann Fischer (@jfischer-no)
 - Sylvio Alves (@sylvioalves)
 - Erwan Gouriou (@erwango)
+- Tom Burdick (@teburd)
 - Your Name (Github Handle)
 
 Chair nominations:
