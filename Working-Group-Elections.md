@@ -98,6 +98,7 @@ Working Group member nominations:
 - Erwan Gouriou (@erwango)
 - Tom Burdick (@teburd)
 - Madalin Bucur (@madalinbucur)
+- Aksel Mellbye (@asmellby)
 - Your Name (Github Handle)
 
 Chair nominations:
