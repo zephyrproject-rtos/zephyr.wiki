@@ -100,6 +100,7 @@ Working Group member nominations:
 - Tom Burdick (@teburd)
 - Madalin Bucur (@madalinbucur)
 - Aksel Mellbye (@asmellby)
+- Dev Joshi (@devbhavej)
 - Your Name (Github Handle)
 
 Chair nominations:
