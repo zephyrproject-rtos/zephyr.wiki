@@ -37,6 +37,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Tomi Fontanilles (@tomi-font)
 - Ruchika Gupta (@ruchi393)
 - Etienne Carriere (@etienne-lms)
+- Sreeram Tatapudi (@sreeramIfx)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -200,6 +201,8 @@ Working Group member nominations:
 - Emil Gydesen (@Thalley)
 - Aleksandr Khromykh (@alxelax)
 - Wolfgang Puffitsch (@wopu-ot)
+- Sreeram Tatapudi (@sreeramIfx)
+- Your Name (Github Handle)
 
 Chair nominations:
 - Johan Hedberg (@jhedberg)
