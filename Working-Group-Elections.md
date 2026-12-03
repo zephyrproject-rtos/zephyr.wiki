@@ -214,6 +214,7 @@ Working Group member nominations:
 
 - Madalina Moga (@madalinamoga)
 - Tom Burdick (@teburd)
+- Rob Woolley (@robwoolley)
 - Your Name (Github Handle)
 
 Chair nominations:
