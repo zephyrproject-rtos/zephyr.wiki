@@ -199,6 +199,7 @@ Working Group member nominations:
 - Kyra Lengfeld (@KyraLengfeld)
 - Emil Gydesen (@Thalley)
 - Aleksandr Khromykh (@alxelax)
+- Wolfgang Puffitsch (@wopu-ot)
 
 Chair nominations:
 - Johan Hedberg (@jhedberg)
