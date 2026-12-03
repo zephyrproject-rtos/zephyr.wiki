@@ -65,6 +65,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Danny Oerndrup (@daor-oti)
+- Georgiana Boglis (@georgianaBoglis-nxp)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -96,6 +97,7 @@ Working Group member nominations:
 - Sylvio Alves (@sylvioalves)
 - Erwan Gouriou (@erwango)
 - Tom Burdick (@teburd)
+- Madalin Bucur (@madalinbucur)
 - Your Name (Github Handle)
 
 Chair nominations:
