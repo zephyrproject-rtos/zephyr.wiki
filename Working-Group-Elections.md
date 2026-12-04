@@ -204,6 +204,7 @@ Working Group member nominations:
 - Aleksandr Khromykh (@alxelax)
 - Wolfgang Puffitsch (@wopu-ot)
 - Sreeram Tatapudi (@sreeramIfx)
+- Szymon Janc (@sjanc)
 - Your Name (Github Handle)
 
 Chair nominations:
