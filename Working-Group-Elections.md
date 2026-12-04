@@ -101,6 +101,7 @@ Working Group member nominations:
 - Madalin Bucur (@madalinbucur)
 - Aksel Mellbye (@asmellby)
 - Dev Joshi (@devbhavej)
+- Maureen Helm (@MaureenHelm)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -125,6 +126,7 @@ Working Group member nominations:
 - Johann Fischer (@jfischer-no)
 - Benjamin Cabé (@kartben)
 - Martin Hoff (@Martinhoff-maker)
+- Maureen Helm (@MaureenHelm)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -184,6 +186,7 @@ Working Group member nominations:
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
 - Dan Kalowsky (@dkalowsk)
+- Maureen Helm (@MaureenHelm)
 - Your Name (Github Handle)
 
 Chair nominations:
