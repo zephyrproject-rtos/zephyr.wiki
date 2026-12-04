@@ -41,6 +41,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Your Name (Github Handle)
 
 Chair nominations:
+- David Brown (@d3zd3z)
 - Your Name (Github Handle)
 
 Co-chair nominations:
