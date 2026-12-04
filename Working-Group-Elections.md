@@ -244,6 +244,7 @@ Working Group member nominations:
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
 - Erwan Gouriou (@erwango)
+- Alejandra Guzman (@aleguka)
 - Your Name (Github Handle)
 
 Chair nominations:
