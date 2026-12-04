@@ -145,6 +145,7 @@ Working Group member nominations:
 - Jukka Rissanen (@jukkar)
 - Robert Lubos (@rlubos)
 - Christoph Seitz (@go2sh)
+- Yangbo Lu (@yangbolu1991)
 - Your Name (Github Handle)
 
 Chair nominations:
