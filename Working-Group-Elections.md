@@ -104,6 +104,7 @@ Working Group member nominations:
 - Aksel Mellbye (@asmellby)
 - Dev Joshi (@devbhavej)
 - Maureen Helm (@MaureenHelm)
+- Eric Hay (@ehay64)
 - Your Name (Github Handle)
 
 Chair nominations:
