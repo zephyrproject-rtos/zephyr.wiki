@@ -41,10 +41,10 @@ Once all nominations are in, each group will review the nominations and agree on
 - Your Name (Github Handle)
 
 Chair nominations:
-- Flavio Ceolin (@ceolin)
 - Your Name (Github Handle)
 
 Co-chair nominations:
+- Flavio Ceolin (@ceolin)
 - You name here (@github handle)
 
 ## Testing Working Group
