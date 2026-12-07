@@ -216,6 +216,7 @@ Working Group member nominations:
 - Wolfgang Puffitsch (@wopu-ot)
 - Sreeram Tatapudi (@sreeramIfx)
 - Szymon Janc (@sjanc)
+- Silviu Petria (@sp3030)
 - Your Name (Github Handle)
 
 Chair nominations:
