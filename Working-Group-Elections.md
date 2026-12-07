@@ -107,6 +107,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm)
 - Eric Hay (@ehay64)
 - Måns Ansgariusson (@Mattemagikern)
+- Riadh Ghaddab (@rghaddab)
 - Your Name (Github Handle)
 
 Chair nominations:
