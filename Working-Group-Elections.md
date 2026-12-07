@@ -38,6 +38,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Ruchika Gupta (@ruchi393)
 - Etienne Carriere (@etienne-lms)
 - Sreeram Tatapudi (@sreeramIfx)
+- Ruud Derwig (@ruuddw)
 - Your Name (Github Handle)
 
 Chair nominations:
