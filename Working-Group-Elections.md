@@ -108,6 +108,7 @@ Working Group member nominations:
 - Eric Hay (@ehay64)
 - Måns Ansgariusson (@Mattemagikern)
 - Riadh Ghaddab (@rghaddab)
+- Sunil Abraham (@sunil-abraham)
 - Your Name (Github Handle)
 
 Chair nominations:
