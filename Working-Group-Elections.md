@@ -112,6 +112,7 @@ Working Group member nominations:
 - Måns Ansgariusson (@Mattemagikern)
 - Riadh Ghaddab (@rghaddab)
 - Sunil Abraham (@sunil-abraham)
+- Daniel DeGrasse (@danieldegrasse)
 - Your Name (Github Handle)
 
 Chair nominations:
