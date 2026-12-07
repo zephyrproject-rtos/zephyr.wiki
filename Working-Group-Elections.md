@@ -56,6 +56,7 @@ Working Group member nominations:
 - Hake Huang (@hakehuang)
 - Fabrice Djiatsa (@djiatsaf-st)
 - Dan Kalowsky (@dkalowsk)
+- Mohamed Azhar (@AzharMCHP)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -195,6 +196,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Dan Kalowsky (@dkalowsk)
 - Maureen Helm (@MaureenHelm)
+- Arunprasath (@ArunMCHP)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -234,6 +236,7 @@ Working Group member nominations:
 - Tom Burdick (@teburd)
 - Rob Woolley (@robwoolley)
 - Benjamin Perseghetti (@bperseghetti)
+- Muhammed Asif (@muhammed-azf)
 - Your Name (Github Handle)
 
 Chair nominations:
