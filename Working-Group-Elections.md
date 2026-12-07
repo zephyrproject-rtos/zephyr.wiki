@@ -57,6 +57,7 @@ Working Group member nominations:
 - Fabrice Djiatsa (@djiatsaf-st)
 - Dan Kalowsky (@dkalowsk)
 - Mohamed Azhar (@AzharMCHP)
+- Stephanos Ioannidis (@stephanosio)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -71,6 +72,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Danny Oerndrup (@daor-oti)
 - Georgiana Boglis (@georgianaBoglis-nxp)
+- Stephanos Ioannidis (@stephanosio)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -197,6 +199,7 @@ Working Group member nominations:
 - Dan Kalowsky (@dkalowsk)
 - Maureen Helm (@MaureenHelm)
 - Arunprasath (@ArunMCHP)
+- Stephanos Ioannidis (@stephanosio)
 - Your Name (Github Handle)
 
 Chair nominations:
