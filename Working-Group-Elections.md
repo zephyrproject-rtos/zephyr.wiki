@@ -154,6 +154,7 @@ Working Group member nominations:
 - Robert Lubos (@rlubos)
 - Christoph Seitz (@go2sh)
 - Yangbo Lu (@yangbolu1991)
+- Martin Pitonak (@Martin-Pitonak-NXP)
 - Your Name (Github Handle)
 
 Chair nominations:
