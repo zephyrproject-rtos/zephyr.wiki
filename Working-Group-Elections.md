@@ -112,6 +112,7 @@ Working Group member nominations:
 - Riadh Ghaddab (@rghaddab)
 - Sunil Abraham (@sunil-abraham)
 - Daniel DeGrasse (@danieldegrasse)
+- Jacob Wienecke (@jacob-wienecke-nxp)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -241,6 +242,7 @@ Working Group member nominations:
 - Rob Woolley (@robwoolley)
 - Benjamin Perseghetti (@bperseghetti)
 - Muhammed Asif (@muhammed-azf)
+- Jacob Wienecke (@jacob-wienecke-nxp)
 - Your Name (Github Handle)
 
 Chair nominations:
