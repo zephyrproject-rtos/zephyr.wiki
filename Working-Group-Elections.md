@@ -160,6 +160,7 @@ Working Group member nominations:
 - Christoph Seitz (@go2sh)
 - Yangbo Lu (@yangbolu1991)
 - Martin Pitonak (@Martin-Pitonak-NXP)
+- Tim Pambor (@tpambor)
 - Your Name (Github Handle)
 
 Chair nominations:
