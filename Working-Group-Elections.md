@@ -39,6 +39,8 @@ Once all nominations are in, each group will review the nominations and agree on
 - Etienne Carriere (@etienne-lms)
 - Sreeram Tatapudi (@sreeramIfx)
 - Ruud Derwig (@ruuddw)
+- Jayashree Srinivasan (@jayashree505)
+- Gowri Ramshankar (@gramshan)
 - Your Name (Github Handle)
 
 Chair nominations:
