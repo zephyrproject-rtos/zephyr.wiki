@@ -116,6 +116,7 @@ Working Group member nominations:
 - Daniel DeGrasse (@danieldegrasse)
 - Jacob Wienecke (@jacob-wienecke-nxp)
 - Holt Sun (@Holt-Sun)
+- Soumya Tripathy (@soumya-TI)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -181,6 +182,7 @@ Co-chair nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Christoph Seitz (@go2sh)
 - Andrej Butok (@butok)
+- Soumya Tripathy (@soumya-TI)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -246,6 +248,7 @@ Working Group member nominations:
 - Benjamin Perseghetti (@bperseghetti)
 - Muhammed Asif (@muhammed-azf)
 - Jacob Wienecke (@jacob-wienecke-nxp)
+- Soumya Tripathy (@soumya-TI)
 - Your Name (Github Handle)
 
 Chair nominations:
