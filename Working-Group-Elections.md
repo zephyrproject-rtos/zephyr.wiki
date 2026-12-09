@@ -75,7 +75,7 @@ Working Group member nominations:
 - Danny Oerndrup (@daor-oti)
 - Georgiana Boglis (@georgianaBoglis-nxp)
 - Stephanos Ioannidis (@stephanosio)
-- Your Name (Github Handle)
+- Sunil Kumar M S (@sunilmsti)
 
 Chair nominations:
 - Your Name (Github Handle)
@@ -183,14 +183,14 @@ Co-chair nominations:
 - Christoph Seitz (@go2sh)
 - Andrej Butok (@butok)
 - Soumya Tripathy (@soumya-TI)
-- Your Name (Github Handle)
+- Sunil Kumar M S (@sunilmsti)
 
 Chair nominations:
 - Stephane Parenti (@parphane)
 - Your Name (Github Handle)
 
 Co-chair nominations:
-- You name here (@github handle)
+- Sunil Kumar M S (@sunilmsti)
 
 ## Release Working Group
 
