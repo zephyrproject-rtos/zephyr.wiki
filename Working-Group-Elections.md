@@ -115,6 +115,7 @@ Working Group member nominations:
 - Sunil Abraham (@sunil-abraham)
 - Daniel DeGrasse (@danieldegrasse)
 - Jacob Wienecke (@jacob-wienecke-nxp)
+- Holt Sun (@Holt-Sun)
 - Your Name (Github Handle)
 
 Chair nominations:
