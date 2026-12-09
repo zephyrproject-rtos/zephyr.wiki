@@ -41,6 +41,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Ruud Derwig (@ruuddw)
 - Jayashree Srinivasan (@jayashree505)
 - Gowri Ramshankar (@gramshan)
+- Ederson de Souza (@edersondisouza)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -117,6 +118,7 @@ Working Group member nominations:
 - Jacob Wienecke (@jacob-wienecke-nxp)
 - Holt Sun (@Holt-Sun)
 - Soumya Tripathy (@soumya-TI)
+- Ederson de Souza (@edersondisouza)
 - Your Name (Github Handle)
 
 Chair nominations:
