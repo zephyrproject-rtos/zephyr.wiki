@@ -187,6 +187,7 @@ Co-chair nominations:
 - Andrej Butok (@butok)
 - Soumya Tripathy (@soumya-TI)
 - Sunil Kumar M S (@sunilmsti)
+- Alexandre Bailon (@anobli)
 
 Chair nominations:
 - Stephane Parenti (@parphane)
