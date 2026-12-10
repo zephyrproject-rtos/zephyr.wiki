@@ -251,6 +251,7 @@ Working Group member nominations:
 - Muhammed Asif (@muhammed-azf)
 - Jacob Wienecke (@jacob-wienecke-nxp)
 - Soumya Tripathy (@soumya-TI)
+- Jason Yu (@zejiang0jason)
 - Your Name (Github Handle)
 
 Chair nominations:
