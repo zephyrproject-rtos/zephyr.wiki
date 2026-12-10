@@ -119,6 +119,7 @@ Working Group member nominations:
 - Holt Sun (@Holt-Sun)
 - Soumya Tripathy (@soumya-TI)
 - Ederson de Souza (@edersondisouza)
+- Fin Maaß (@maass-hamburg)
 - Your Name (Github Handle)
 
 Chair nominations:
