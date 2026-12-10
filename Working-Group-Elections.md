@@ -188,6 +188,7 @@ Co-chair nominations:
 - Soumya Tripathy (@soumya-TI)
 - Sunil Kumar M S (@sunilmsti)
 - Alexandre Bailon (@anobli)
+- Yadla Naresh (@naresh-yadla)
 
 Chair nominations:
 - Stephane Parenti (@parphane)
