@@ -191,6 +191,7 @@ Co-chair nominations:
 
 Chair nominations:
 - Stephane Parenti (@parphane)
+- Alexandre Bailon (@anobli)
 - Your Name (Github Handle)
 
 Co-chair nominations:
