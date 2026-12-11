@@ -61,6 +61,7 @@ Working Group member nominations:
 - Dan Kalowsky (@dkalowsk)
 - Mohamed Azhar (@AzharMCHP)
 - Stephanos Ioannidis (@stephanosio)
+- Pete Johanson (@petejohanson-adi)
 - Your Name (Github Handle)
 
 Chair nominations:
