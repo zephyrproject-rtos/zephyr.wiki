@@ -42,6 +42,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Jayashree Srinivasan (@jayashree505)
 - Gowri Ramshankar (@gramshan)
 - Ederson de Souza (@edersondisouza)
+- Cristian Guemes (@CristianGuemes)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -169,6 +170,7 @@ Working Group member nominations:
 - Yangbo Lu (@yangbolu1991)
 - Martin Pitonak (@Martin-Pitonak-NXP)
 - Tim Pambor (@tpambor)
+- Himanshu Seth (@himanshuseth-microchip)
 - Your Name (Github Handle)
 
 Chair nominations:
