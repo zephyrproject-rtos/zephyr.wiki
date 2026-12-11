@@ -147,6 +147,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Martin Hoff (@Martinhoff-maker)
 - Maureen Helm (@MaureenHelm)
+- Niyas Hameed (@NhMchp)
 - Your Name (Github Handle)
 
 Chair nominations:
