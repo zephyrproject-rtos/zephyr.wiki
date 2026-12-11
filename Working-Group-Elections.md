@@ -236,6 +236,7 @@ Working Group member nominations:
 - Sreeram Tatapudi (@sreeramIfx)
 - Szymon Janc (@sjanc)
 - Silviu Petria (@sp3030)
+- Ella Chu (@EllaChu-Microchip)
 - Your Name (Github Handle)
 
 Chair nominations:
