@@ -149,6 +149,7 @@ Working Group member nominations:
 - Martin Hoff (@Martinhoff-maker)
 - Maureen Helm (@MaureenHelm)
 - Niyas Hameed (@NhMchp)
+- Jamie McCrae (@nordicjm)
 - Your Name (Github Handle)
 
 Chair nominations:
