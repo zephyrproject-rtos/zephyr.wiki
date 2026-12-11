@@ -7,6 +7,10 @@
 |Zephyr Project Meetup|January 17, 2027|January 29, 2027|Brussels, Belgium|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-january-29-2027-brussels-belgium/
 |FOSDEM 2027|CFP closed|January 30, 2027 - January 31, 2027|Brussels, Belgium|<li>https://www.zephyrproject.org/event/zephyr-project-at-fosdem-2027-brussels-belgium/
 |Zephyr Project Meetup|January 24, 2027|February 4, 2027|Winterthur, Switzerland|<li>https://www.zephyrproject.org/event/zephyr-project-meetup-february-4-2027-winterthur-switzerland/
+|Embedded World Exhibition & Conference 2027|CFP closed|March 16, 2027 - March 18, 2027|Nuremberg, Germany|<li>https://www.zephyrproject.org/event/embedded-world-exhibition-conference-2027/
+|Zephyr User Conference Europe: From Edge to Enterprise|5 April 2027|October 14, 2027|Munich, Germany|<li>https://www.zephyrproject.org/event/zephyr-user-conference-europe-from-edge-to-enterprise/
+
+
 
 
 
