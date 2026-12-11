@@ -79,6 +79,7 @@ Working Group member nominations:
 - Georgiana Boglis (@georgianaBoglis-nxp)
 - Stephanos Ioannidis (@stephanosio)
 - Sunil Kumar M S (@sunilmsti)
+- Ashish Mahanth (@ashish-mahanth)
 
 Chair nominations:
 - Your Name (Github Handle)
