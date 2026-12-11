@@ -195,6 +195,8 @@ Co-chair nominations:
 - Sunil Kumar M S (@sunilmsti)
 - Alexandre Bailon (@anobli)
 - Yadla Naresh (@naresh-yadla)
+- Alexey Brodkin (@abrodkin)
+- Nikolay Anikeev (@57fn)
 
 Chair nominations:
 - Stephane Parenti (@parphane)
@@ -203,6 +205,7 @@ Chair nominations:
 
 Co-chair nominations:
 - Sunil Kumar M S (@sunilmsti)
+- Nikolay Anikeev (@57fn)
 
 ## Release Working Group
 
