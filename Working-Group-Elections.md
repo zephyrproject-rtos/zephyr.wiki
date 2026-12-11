@@ -284,6 +284,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Erwan Gouriou (@erwango)
 - Alejandra Guzman (@aleguka)
+- Farsin Nasar (@Farsin-Nasar-Microchip)
 - Your Name (Github Handle)
 
 Chair nominations:
