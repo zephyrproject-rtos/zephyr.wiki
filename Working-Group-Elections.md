@@ -150,6 +150,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm)
 - Niyas Hameed (@NhMchp)
 - Jamie McCrae (@nordicjm)
+- Tom Burdick (@teburd)
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -197,6 +198,7 @@ Co-chair nominations:
 - Yadla Naresh (@naresh-yadla)
 - Alexey Brodkin (@abrodkin)
 - Nikolay Anikeev (@57fn)
+- Tom Burdick (@teburd)
 
 Chair nominations:
 - Stephane Parenti (@parphane)
