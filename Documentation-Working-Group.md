@@ -57,8 +57,8 @@ Deliverables should potentially include, but are not limited to:
 * Chairpersons: vacant
 * Co-chair: vacant
 * Next Election: December 2026 (regular WG election cycle)
-* Meets every 3 weeks on Wednesdays at 15:00 UTC
-* Online conference link and phone: see the [Zephyr meeting calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/zep?view=week)
+* Meets every 3 weeks on Wednesdays at 7:00 AM Pacific (16:00 CET)
+* Online conference link: [Join on Zoom](https://zoom-lfx.platform.linuxfoundation.org/meeting/97411805528?password=6a43797d-ce66-4d61-a89b-9e05dfb03f5c) (Meeting ID: 97411805528, Passcode: 477079). Also listed in the [Zephyr meeting calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/zep?view=week)
 * Agenda and Minutes: [Zephyr Documentation WG Minutes](https://docs.google.com/document/d/1dw0ML9G7MNa-y_EY9XTr_nAZZej7Wrv9Zg89yM6prPo/edit)
 * Discussions: documentation channel on [Discord](https://chat.zephyrproject.org) and GitHub
 
