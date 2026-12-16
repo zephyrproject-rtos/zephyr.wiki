@@ -32,7 +32,7 @@ Once all nominations are in, each group will review the nominations and agree on
 
 **Working Group member nominations:**
 - Anas Nashif (@nashif)
-- Aksel Mellbye (@asmellby)
+- Aksel Mellbye (@asmellby) - Silicon Labs
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
 - Ruchika Gupta (@ruchi393)
@@ -110,7 +110,7 @@ Working Group member nominations:
 - Erwan Gouriou (@erwango) - STMicroelectronics
 - Tom Burdick (@teburd)
 - Madalin Bucur (@madalinbucur)
-- Aksel Mellbye (@asmellby)
+- Aksel Mellbye (@asmellby) - Silicon Labs
 - Dev Joshi (@devbhavej) - Qualcomm 
 - Maureen Helm (@MaureenHelm)
 - Eric Hay (@ehay64)
