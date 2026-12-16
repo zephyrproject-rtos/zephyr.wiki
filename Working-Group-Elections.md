@@ -105,7 +105,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Filip Kokosiński (@fkokosinski)
 - Jamie McCrae (@nordicjm)
-- Johann Fischer (@jfischer-no)
+- Johann Fischer (@jfischer-no) - Nordic Semiconductor
 - Sylvio Alves (@sylvioalves)
 - Erwan Gouriou (@erwango) - STMicroelectronics
 - Tom Burdick (@teburd)
@@ -144,7 +144,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Johan Hedberg (@jhedberg)
-- Johann Fischer (@jfischer-no)
+- Johann Fischer (@jfischer-no) - Nordic Semiconductor
 - Benjamin Cabé (@kartben)
 - Martin Hoff (@Martinhoff-maker)
 - Maureen Helm (@MaureenHelm)
