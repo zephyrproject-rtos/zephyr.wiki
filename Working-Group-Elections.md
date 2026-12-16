@@ -59,7 +59,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Hake Huang (@hakehuang)
 - Fabrice Djiatsa (@djiatsaf-st) - STMicroelectronics
-- Dan Kalowsky (@dkalowsk)
+- Dan Kalowsky (@dkalowsk) - Qualcomm
 - Mohamed Azhar (@AzharMCHP)
 - Stephanos Ioannidis (@stephanosio)
 - Pete Johanson (@petejohanson-adi)
@@ -220,7 +220,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
-- Dan Kalowsky (@dkalowsk)
+- Dan Kalowsky (@dkalowsk) - Qualcomm
 - Maureen Helm (@MaureenHelm)
 - Arunprasath (@ArunMCHP)
 - Stephanos Ioannidis (@stephanosio)
@@ -231,7 +231,7 @@ Chair nominations:
 - Your Name (Github Handle)
 
 Co-chair nominations:
-- Dan Kalowsky (@dkalowsk)
+- Dan Kalowsky (@dkalowsk) - Qualcomm
 - You name here (@github handle)
 
 ## Bluetooth Working Group
