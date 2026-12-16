@@ -131,7 +131,7 @@ Chair nominations:
 - Your Name (Github Handle)
 
 Co-chair nominations:
-- Henrik Brix Andersen (@henrikbrixandersen)
+- Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - You name here (@github handle)
 
 ## Process Working Group
@@ -139,7 +139,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Keith Short (@keith-zephyr)
-- Henrik Brix Andersen (@henrikbrixandersen)
+- Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
@@ -214,7 +214,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
-- Henrik Brix Andersen (@henrikbrixandersen)
+- Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Alberto Escolar Piedras (@aescolar)
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
