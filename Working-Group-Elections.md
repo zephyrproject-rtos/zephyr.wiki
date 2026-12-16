@@ -42,7 +42,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Jayashree Srinivasan (@jayashree505)
 - Gowri Ramshankar (@gramshan)
 - Ederson de Souza (@edersondisouza)
-- Cristian Guemes (@CristianGuemes)
+- Cristian Guemes (@CristianGuemes) - Microchip
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -60,7 +60,7 @@ Working Group member nominations:
 - Hake Huang (@hakehuang)
 - Fabrice Djiatsa (@djiatsaf-st) - STMicroelectronics
 - Dan Kalowsky (@dkalowsk) - Qualcomm
-- Mohamed Azhar (@AzharMCHP)
+- Mohamed Azhar (@AzharMCHP) - Microchip
 - Stephanos Ioannidis (@stephanosio)
 - Pete Johanson (@petejohanson-adi)
 - Your Name (Github Handle)
@@ -79,7 +79,7 @@ Working Group member nominations:
 - Georgiana Boglis (@georgianaBoglis-nxp)
 - Stephanos Ioannidis (@stephanosio)
 - Sunil Kumar M S (@sunilmsti)
-- Ashish Mahanth (@ashish-mahanth)
+- Ashish Mahanth (@ashish-mahanth) - Microchip
 
 Chair nominations:
 - Your Name (Github Handle)
@@ -116,7 +116,7 @@ Working Group member nominations:
 - Eric Hay (@ehay64)
 - Måns Ansgariusson (@Mattemagikern)
 - Riadh Ghaddab (@rghaddab)
-- Sunil Abraham (@sunil-abraham)
+- Sunil Abraham (@sunil-abraham) - Microchip
 - Daniel DeGrasse (@danieldegrasse)
 - Jacob Wienecke (@jacob-wienecke-nxp)
 - Holt Sun (@Holt-Sun)
@@ -148,7 +148,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Martin Hoff (@Martinhoff-maker)
 - Maureen Helm (@MaureenHelm)
-- Niyas Hameed (@NhMchp)
+- Niyas Hameed (@NhMchp) - Microchip
 - Jamie McCrae (@nordicjm)
 - Tom Burdick (@teburd)
 - Your Name (Github Handle)
@@ -174,7 +174,7 @@ Working Group member nominations:
 - Yangbo Lu (@yangbolu1991)
 - Martin Pitonak (@Martin-Pitonak-NXP)
 - Tim Pambor (@tpambor) - CodeWrights GmbH
-- Himanshu Seth (@himanshuseth-microchip)
+- Himanshu Seth (@himanshuseth-microchip) - Microchip
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -195,7 +195,7 @@ Co-chair nominations:
 - Soumya Tripathy (@soumya-TI)
 - Sunil Kumar M S (@sunilmsti)
 - Alexandre Bailon (@anobli)
-- Yadla Naresh (@naresh-yadla)
+- Yadla Naresh (@naresh-yadla) - Microchip
 - Alexey Brodkin (@abrodkin)
 - Nikolay Anikeev (@57fn)
 - Tom Burdick (@teburd)
@@ -222,7 +222,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Dan Kalowsky (@dkalowsk) - Qualcomm
 - Maureen Helm (@MaureenHelm)
-- Arunprasath (@ArunMCHP)
+- Arunprasath (@ArunMCHP) - Microchip
 - Stephanos Ioannidis (@stephanosio)
 - Your Name (Github Handle)
 
@@ -265,7 +265,7 @@ Working Group member nominations:
 - Tom Burdick (@teburd)
 - Rob Woolley (@robwoolley)
 - Benjamin Perseghetti (@bperseghetti)
-- Muhammed Asif (@muhammed-azf)
+- Muhammed Asif (@muhammed-azf) - Microchip
 - Jacob Wienecke (@jacob-wienecke-nxp)
 - Soumya Tripathy (@soumya-TI)
 - Jason Yu (@zejiang0jason)
@@ -291,7 +291,7 @@ Working Group member nominations:
 - Benjamin Cabé (@kartben)
 - Erwan Gouriou (@erwango) - STMicroelectronics
 - Alejandra Guzman (@aleguka)
-- Farsin Nasar (@Farsin-Nasar-Microchip)
+- Farsin Nasar (@Farsin-Nasar-Microchip) - Microchip
 - Your Name (Github Handle)
 
 Chair nominations:
