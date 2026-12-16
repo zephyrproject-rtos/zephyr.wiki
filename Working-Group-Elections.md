@@ -95,7 +95,7 @@ Working Group member nominations:
 - Henrik Brix Andersen (@henrikbrixandersen)
 - Chris Friedt (@cfriedt)
 - Pieter De Gendt (@pdgendt)
-- Alberto Escolar Piedras (@aescolar)
+- Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Mathieu Choplain (@mathieuchopstm)
