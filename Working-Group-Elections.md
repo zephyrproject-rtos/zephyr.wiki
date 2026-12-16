@@ -247,6 +247,7 @@ Working Group member nominations:
 - Szymon Janc (@sjanc)
 - Silviu Petria (@sp3030)
 - Ella Chu (@EllaChu-Microchip)
+- Alessandro-Salvatore Manganaro (@asm5878) - STMicroelectronics
 - Your Name (Github Handle)
 
 Chair nominations:
