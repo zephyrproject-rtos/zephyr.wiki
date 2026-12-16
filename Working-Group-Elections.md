@@ -92,7 +92,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
-- Henrik Brix Andersen (@henrikbrixandersen)
+- Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Chris Friedt (@cfriedt)
 - Pieter De Gendt (@pdgendt)
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
