@@ -38,7 +38,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Ruchika Gupta (@ruchi393)
 - Etienne Carriere (@etienne-lms) - STMicroelectronics
 - Sreeram Tatapudi (@sreeramIfx)
-- Ruud Derwig (@ruuddw)
+- Ruud Derwig (@ruuddw) - GlobalFoundries (Synopsys)
 - Jayashree Srinivasan (@jayashree505)
 - Gowri Ramshankar (@gramshan)
 - Ederson de Souza (@edersondisouza)
@@ -196,7 +196,7 @@ Co-chair nominations:
 - Sunil Kumar M S (@sunilmsti)
 - Alexandre Bailon (@anobli)
 - Yadla Naresh (@naresh-yadla) - Microchip
-- Alexey Brodkin (@abrodkin)
+- Alexey Brodkin (@abrodkin) - GlobalFoundries (Synopsys)
 - Nikolay Anikeev (@57fn)
 - Tom Burdick (@teburd)
 
