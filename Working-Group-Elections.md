@@ -98,7 +98,7 @@ Working Group member nominations:
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
-- Mathieu Choplain (@mathieuchopstm)
+- Mathieu Choplain (@mathieuchopstm) - STMicroelectronics
 - Carles Cufí (@carlescufi)
 - Tim Pambor (@tpambor)
 - Bjarki Andreasen (@bjarki-andreasen)
@@ -107,7 +107,7 @@ Working Group member nominations:
 - Jamie McCrae (@nordicjm)
 - Johann Fischer (@jfischer-no)
 - Sylvio Alves (@sylvioalves)
-- Erwan Gouriou (@erwango)
+- Erwan Gouriou (@erwango) - STMicroelectronics
 - Tom Burdick (@teburd)
 - Madalin Bucur (@madalinbucur)
 - Aksel Mellbye (@asmellby)
@@ -288,7 +288,7 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
-- Erwan Gouriou (@erwango)
+- Erwan Gouriou (@erwango) - STMicroelectronics
 - Alejandra Guzman (@aleguka)
 - Farsin Nasar (@Farsin-Nasar-Microchip)
 - Your Name (Github Handle)
