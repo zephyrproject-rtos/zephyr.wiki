@@ -140,7 +140,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Keith Short (@keith-zephyr)
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
-- Alberto Escolar Piedras (@aescolar)
+- Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Johan Hedberg (@jhedberg)
@@ -159,7 +159,7 @@ Chair nominations:
 
 Co-chair nominations:
 - Anas Nashif (@nashif)
-- Alberto Escolar Piedras (@aescolar)
+- Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - You name here (@github handle)
 
 ## Networking Working Group
@@ -215,7 +215,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Johan Hedberg (@jhedberg)
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
-- Alberto Escolar Piedras (@aescolar)
+- Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Loïc Domaigné (@ljd42)
