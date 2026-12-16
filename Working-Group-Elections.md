@@ -39,8 +39,8 @@ Once all nominations are in, each group will review the nominations and agree on
 - Etienne Carriere (@etienne-lms) - STMicroelectronics
 - Sreeram Tatapudi (@sreeramIfx)
 - Ruud Derwig (@ruuddw) - GlobalFoundries (Synopsys)
-- Jayashree Srinivasan (@jayashree505)
-- Gowri Ramshankar (@gramshan)
+- Jayashree Srinivasan (@jayashree505) - Analog Devices
+- Gowri Ramshankar (@gramshan) - Analog Devices
 - Ederson de Souza (@edersondisouza)
 - Cristian Guemes (@CristianGuemes) - Microchip
 - Your Name (Github Handle)
@@ -62,7 +62,7 @@ Working Group member nominations:
 - Dan Kalowsky (@dkalowsk) - Qualcomm
 - Mohamed Azhar (@AzharMCHP) - Microchip
 - Stephanos Ioannidis (@stephanosio)
-- Pete Johanson (@petejohanson-adi)
+- Pete Johanson (@petejohanson-adi) - Analog Devices
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -112,12 +112,12 @@ Working Group member nominations:
 - Madalin Bucur (@madalinbucur) - NXP
 - Aksel Mellbye (@asmellby) - Silicon Labs
 - Dev Joshi (@devbhavej) - Qualcomm 
-- Maureen Helm (@MaureenHelm)
-- Eric Hay (@ehay64)
+- Maureen Helm (@MaureenHelm) - Analog Devices
+- Eric Hay (@ehay64) - Analog Devices
 - Måns Ansgariusson (@Mattemagikern)
 - Riadh Ghaddab (@rghaddab) - Nordic Semiconductor
 - Sunil Abraham (@sunil-abraham) - Microchip
-- Daniel DeGrasse (@danieldegrasse)
+- Daniel DeGrasse (@danieldegrasse) - Analog Devices
 - Jacob Wienecke (@jacob-wienecke-nxp) - NXP
 - Holt Sun (@Holt-Sun) - NXP
 - Soumya Tripathy (@soumya-TI)
@@ -147,7 +147,7 @@ Working Group member nominations:
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
 - Benjamin Cabé (@kartben)
 - Martin Hoff (@Martinhoff-maker)
-- Maureen Helm (@MaureenHelm)
+- Maureen Helm (@MaureenHelm) - Analog Devices
 - Niyas Hameed (@NhMchp) - Microchip
 - Jamie McCrae (@nordicjm) - Nordic Semiconductor
 - Tom Burdick (@teburd)
@@ -221,7 +221,7 @@ Working Group member nominations:
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
 - Dan Kalowsky (@dkalowsk) - Qualcomm
-- Maureen Helm (@MaureenHelm)
+- Maureen Helm (@MaureenHelm) - Analog Devices
 - Arunprasath (@ArunMCHP) - Microchip
 - Stephanos Ioannidis (@stephanosio)
 - Your Name (Github Handle)
