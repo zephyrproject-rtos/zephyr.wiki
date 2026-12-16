@@ -99,12 +99,12 @@ Working Group member nominations:
 - Iuliana Prodan (@iuliana-prodan)
 - Fabio Baltieri (@fabiobaltieri)
 - Mathieu Choplain (@mathieuchopstm) - STMicroelectronics
-- Carles Cufí (@carlescufi)
+- Carles Cufí (@carlescufi) - Nordic Semiconductor
 - Tim Pambor (@tpambor) - CodeWrights GmbH
 - Bjarki Andreasen (@bjarki-andreasen)
 - Benjamin Cabé (@kartben)
 - Filip Kokosiński (@fkokosinski)
-- Jamie McCrae (@nordicjm)
+- Jamie McCrae (@nordicjm) - Nordic Semiconductor
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
 - Sylvio Alves (@sylvioalves)
 - Erwan Gouriou (@erwango) - STMicroelectronics
@@ -115,7 +115,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm)
 - Eric Hay (@ehay64)
 - Måns Ansgariusson (@Mattemagikern)
-- Riadh Ghaddab (@rghaddab)
+- Riadh Ghaddab (@rghaddab) - Nordic Semiconductor
 - Sunil Abraham (@sunil-abraham) - Microchip
 - Daniel DeGrasse (@danieldegrasse)
 - Jacob Wienecke (@jacob-wienecke-nxp)
@@ -149,7 +149,7 @@ Working Group member nominations:
 - Martin Hoff (@Martinhoff-maker)
 - Maureen Helm (@MaureenHelm)
 - Niyas Hameed (@NhMchp) - Microchip
-- Jamie McCrae (@nordicjm)
+- Jamie McCrae (@nordicjm) - Nordic Semiconductor
 - Tom Burdick (@teburd)
 - Your Name (Github Handle)
 
@@ -168,8 +168,8 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt)
 - Fin Maaß (@maass-hamburg)
 - Loïc Domaigneé (@ljd42)
-- Jukka Rissanen (@jukkar)
-- Robert Lubos (@rlubos)
+- Jukka Rissanen (@jukkar) - Nordic Semiconductor
+- Robert Lubos (@rlubos) - Nordic Semiconductor
 - Christoph Seitz (@go2sh)
 - Yangbo Lu (@yangbolu1991)
 - Martin Pitonak (@Martin-Pitonak-NXP)
@@ -239,9 +239,9 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Johan Hedberg (@jhedberg)
-- Kyra Lengfeld (@KyraLengfeld)
-- Emil Gydesen (@Thalley)
-- Aleksandr Khromykh (@alxelax)
+- Kyra Lengfeld (@KyraLengfeld) - Nordic Semiconductor
+- Emil Gydesen (@Thalley) - Nordic Semiconductor
+- Aleksandr Khromykh (@alxelax) - Nordic Semiconductor
 - Wolfgang Puffitsch (@wopu-ot)
 - Sreeram Tatapudi (@sreeramIfx)
 - Szymon Janc (@sjanc)
