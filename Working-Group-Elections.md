@@ -35,7 +35,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Aksel Mellbye (@asmellby) - Silicon Labs
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
-- Ruchika Gupta (@ruchi393)
+- Ruchika Gupta (@ruchi393) - NXP
 - Etienne Carriere (@etienne-lms) - STMicroelectronics
 - Sreeram Tatapudi (@sreeramIfx)
 - Ruud Derwig (@ruuddw) - GlobalFoundries (Synopsys)
@@ -57,7 +57,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
-- Hake Huang (@hakehuang)
+- Hake Huang (@hakehuang) - NXP
 - Fabrice Djiatsa (@djiatsaf-st) - STMicroelectronics
 - Dan Kalowsky (@dkalowsk) - Qualcomm
 - Mohamed Azhar (@AzharMCHP) - Microchip
@@ -76,7 +76,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Danny Oerndrup (@daor-oti)
-- Georgiana Boglis (@georgianaBoglis-nxp)
+- Georgiana Boglis (@georgianaBoglis-nxp) - NXP
 - Stephanos Ioannidis (@stephanosio)
 - Sunil Kumar M S (@sunilmsti)
 - Ashish Mahanth (@ashish-mahanth) - Microchip
@@ -96,7 +96,7 @@ Working Group member nominations:
 - Chris Friedt (@cfriedt)
 - Pieter De Gendt (@pdgendt)
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
-- Iuliana Prodan (@iuliana-prodan)
+- Iuliana Prodan (@iuliana-prodan) - NXP
 - Fabio Baltieri (@fabiobaltieri)
 - Mathieu Choplain (@mathieuchopstm) - STMicroelectronics
 - Carles Cufí (@carlescufi) - Nordic Semiconductor
@@ -109,7 +109,7 @@ Working Group member nominations:
 - Sylvio Alves (@sylvioalves)
 - Erwan Gouriou (@erwango) - STMicroelectronics
 - Tom Burdick (@teburd)
-- Madalin Bucur (@madalinbucur)
+- Madalin Bucur (@madalinbucur) - NXP
 - Aksel Mellbye (@asmellby) - Silicon Labs
 - Dev Joshi (@devbhavej) - Qualcomm 
 - Maureen Helm (@MaureenHelm)
@@ -118,8 +118,8 @@ Working Group member nominations:
 - Riadh Ghaddab (@rghaddab) - Nordic Semiconductor
 - Sunil Abraham (@sunil-abraham) - Microchip
 - Daniel DeGrasse (@danieldegrasse)
-- Jacob Wienecke (@jacob-wienecke-nxp)
-- Holt Sun (@Holt-Sun)
+- Jacob Wienecke (@jacob-wienecke-nxp) - NXP
+- Holt Sun (@Holt-Sun) - NXP
 - Soumya Tripathy (@soumya-TI)
 - Ederson de Souza (@edersondisouza)
 - Fin Maaß (@maass-hamburg)
@@ -141,7 +141,7 @@ Working Group member nominations:
 - Keith Short (@keith-zephyr) - Google
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
-- Iuliana Prodan (@iuliana-prodan)
+- Iuliana Prodan (@iuliana-prodan) - NXP
 - Fabio Baltieri (@fabiobaltieri)
 - Johan Hedberg (@jhedberg)
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
@@ -171,8 +171,8 @@ Working Group member nominations:
 - Jukka Rissanen (@jukkar) - Nordic Semiconductor
 - Robert Lubos (@rlubos) - Nordic Semiconductor
 - Christoph Seitz (@go2sh)
-- Yangbo Lu (@yangbolu1991)
-- Martin Pitonak (@Martin-Pitonak-NXP)
+- Yangbo Lu (@yangbolu1991) - NXP
+- Martin Pitonak (@Martin-Pitonak-NXP) - NXP
 - Tim Pambor (@tpambor) - CodeWrights GmbH
 - Himanshu Seth (@himanshuseth-microchip) - Microchip
 - Your Name (Github Handle)
@@ -189,9 +189,9 @@ Co-chair nominations:
 - Anas Nashif (@nashif)
 - Chris Friedt (@cfriedt)
 - Stephane Parenti (@parphane)
-- Iuliana Prodan (@iuliana-prodan)
+- Iuliana Prodan (@iuliana-prodan) - NXP
 - Christoph Seitz (@go2sh)
-- Andrej Butok (@butok)
+- Andrej Butok (@butok) - NXP
 - Soumya Tripathy (@soumya-TI)
 - Sunil Kumar M S (@sunilmsti)
 - Alexandre Bailon (@anobli)
@@ -216,7 +216,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg)
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
-- Iuliana Prodan (@iuliana-prodan)
+- Iuliana Prodan (@iuliana-prodan) - NXP
 - Fabio Baltieri (@fabiobaltieri)
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
@@ -245,7 +245,7 @@ Working Group member nominations:
 - Wolfgang Puffitsch (@wopu-ot)
 - Sreeram Tatapudi (@sreeramIfx)
 - Szymon Janc (@sjanc)
-- Silviu Petria (@sp3030)
+- Silviu Petria (@sp3030) - NXP
 - Ella Chu (@EllaChu-Microchip)
 - Alessandro-Salvatore Manganaro (@asm5878) - STMicroelectronics
 - Your Name (Github Handle)
@@ -261,14 +261,14 @@ Co-chair nominations:
 
 Working Group member nominations:
 
-- Madalina Moga (@madalinamoga)
+- Madalina Moga (@madalinamoga) - NXP
 - Tom Burdick (@teburd)
 - Rob Woolley (@robwoolley)
 - Benjamin Perseghetti (@bperseghetti)
 - Muhammed Asif (@muhammed-azf) - Microchip
-- Jacob Wienecke (@jacob-wienecke-nxp)
+- Jacob Wienecke (@jacob-wienecke-nxp) - NXP
 - Soumya Tripathy (@soumya-TI)
-- Jason Yu (@zejiang0jason)
+- Jason Yu (@zejiang0jason) - NXP
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -286,11 +286,11 @@ Working Group member nominations:
 - Anas Nashif (@nashif)
 - Dhruv Menon (@malto101)
 - Pieter De Gendt (@pdgendt)
-- Iuliana Prodan (@iuliana-prodan)
+- Iuliana Prodan (@iuliana-prodan) - NXP
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
 - Erwan Gouriou (@erwango) - STMicroelectronics
-- Alejandra Guzman (@aleguka)
+- Alejandra Guzman (@aleguka) - NXP
 - Farsin Nasar (@Farsin-Nasar-Microchip) - Microchip
 - Your Name (Github Handle)
 
