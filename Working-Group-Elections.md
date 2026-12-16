@@ -138,7 +138,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
-- Keith Short (@keith-zephyr)
+- Keith Short (@keith-zephyr) - Google
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan)
@@ -154,7 +154,7 @@ Working Group member nominations:
 - Your Name (Github Handle)
 
 Chair nominations:
-- Keith Short (@keith-zephyr)
+- Keith Short (@keith-zephyr) - Google
 - Your Name (Github Handle)
 
 Co-chair nominations:
