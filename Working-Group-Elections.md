@@ -101,7 +101,7 @@ Working Group member nominations:
 - Mathieu Choplain (@mathieuchopstm) - STMicroelectronics
 - Carles Cufí (@carlescufi) - Nordic Semiconductor
 - Tim Pambor (@tpambor) - CodeWrights GmbH
-- Bjarki Andreasen (@bjarki-andreasen)
+- Bjarki Andreasen (@bjarki-andreasen) - Nordic Semiconductor
 - Benjamin Cabé (@kartben)
 - Filip Kokosiński (@fkokosinski)
 - Jamie McCrae (@nordicjm) - Nordic Semiconductor
