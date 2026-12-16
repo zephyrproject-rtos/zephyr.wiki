@@ -36,7 +36,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Valerio Setti (@valeriosetti)
 - Tomi Fontanilles (@tomi-font)
 - Ruchika Gupta (@ruchi393)
-- Etienne Carriere (@etienne-lms)
+- Etienne Carriere (@etienne-lms) - STMicroelectronics
 - Sreeram Tatapudi (@sreeramIfx)
 - Ruud Derwig (@ruuddw)
 - Jayashree Srinivasan (@jayashree505)
@@ -58,7 +58,7 @@ Co-chair nominations:
 Working Group member nominations:
 - Anas Nashif (@nashif)
 - Hake Huang (@hakehuang)
-- Fabrice Djiatsa (@djiatsaf-st)
+- Fabrice Djiatsa (@djiatsaf-st) - STMicroelectronics
 - Dan Kalowsky (@dkalowsk)
 - Mohamed Azhar (@AzharMCHP)
 - Stephanos Ioannidis (@stephanosio)
