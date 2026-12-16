@@ -100,7 +100,7 @@ Working Group member nominations:
 - Fabio Baltieri (@fabiobaltieri)
 - Mathieu Choplain (@mathieuchopstm) - STMicroelectronics
 - Carles Cufí (@carlescufi)
-- Tim Pambor (@tpambor)
+- Tim Pambor (@tpambor) - CodeWrights GmbH
 - Bjarki Andreasen (@bjarki-andreasen)
 - Benjamin Cabé (@kartben)
 - Filip Kokosiński (@fkokosinski)
@@ -173,7 +173,7 @@ Working Group member nominations:
 - Christoph Seitz (@go2sh)
 - Yangbo Lu (@yangbolu1991)
 - Martin Pitonak (@Martin-Pitonak-NXP)
-- Tim Pambor (@tpambor)
+- Tim Pambor (@tpambor) - CodeWrights GmbH
 - Himanshu Seth (@himanshuseth-microchip)
 - Your Name (Github Handle)
 
