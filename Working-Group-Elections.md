@@ -111,7 +111,7 @@ Working Group member nominations:
 - Tom Burdick (@teburd)
 - Madalin Bucur (@madalinbucur)
 - Aksel Mellbye (@asmellby)
-- Dev Joshi (@devbhavej) (Qualcomm)
+- Dev Joshi (@devbhavej) - Qualcomm 
 - Maureen Helm (@MaureenHelm)
 - Eric Hay (@ehay64)
 - Måns Ansgariusson (@Mattemagikern)
