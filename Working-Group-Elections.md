@@ -102,7 +102,7 @@ Working Group member nominations:
 - Carles Cufí (@carlescufi) - Nordic Semiconductor
 - Tim Pambor (@tpambor) - CodeWrights GmbH
 - Bjarki Andreasen (@bjarki-andreasen) - Nordic Semiconductor
-- Benjamin Cabé (@kartben)
+- Benjamin Cabé (@kartben) - Linux Foundation
 - Filip Kokosiński (@fkokosinski)
 - Jamie McCrae (@nordicjm) - Nordic Semiconductor
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
