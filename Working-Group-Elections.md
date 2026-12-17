@@ -285,7 +285,7 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Anas Nashif (@nashif)
-- Dhruv Menon (@malto101)
+- Dhruv Menon (@malto101) - Qualcomm
 - Pieter De Gendt (@pdgendt) - Basalte
 - Iuliana Prodan (@iuliana-prodan) - NXP
 - Loïc Domaigné (@ljd42)
