@@ -122,7 +122,7 @@ Working Group member nominations:
 - Holt Sun (@Holt-Sun) - NXP
 - Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Ederson de Souza (@edersondisouza)
-- Fin Maaß (@maass-hamburg)
+- Fin Maaß (@maass-hamburg) - Vogl Electronic
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -166,7 +166,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Pieter De Gendt (@pdgendt) - Basalte
-- Fin Maaß (@maass-hamburg)
+- Fin Maaß (@maass-hamburg) - Vogl Electronic
 - Loïc Domaigneé (@ljd42)
 - Jukka Rissanen (@jukkar) - Nordic Semiconductor
 - Robert Lubos (@rlubos) - Nordic Semiconductor
