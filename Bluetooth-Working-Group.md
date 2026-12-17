@@ -15,9 +15,13 @@ The Bluetooth Working Group serves as a forum to discuss any topics related to Z
 
 ## (Voting) Members
 
-* Johan Hedberg (Silicon Labs)
-* Szymon Janc (Codecoup)
-* Lyle Zhu (NXP Semiconductors)
-* Vinayak Chettimada (Nordic Semiconductor)
-* Luis Ubieda (Croxel)
-* Wolfgang Puffitsch (Oticon)
+* Johan Hedberg (@jhedberg) - Silicon Labs
+* Kyra Lengfeld (@KyraLengfeld) - Nordic Semiconductor
+* Emil Gydesen (@Thalley) - Nordic Semiconductor
+* Aleksandr Khromykh (@alxelax) - Nordic Semiconductor
+* Wolfgang Puffitsch (@wopu-ot) - Oticon
+* Sreeram Tatapudi (@sreeramIfx) - Infineon
+* Szymon Janc (@sjanc) - CodeCoup
+* Silviu Petria (@sp3030) - NXP
+* Ella Chu (@EllaChu-Microchip) - Microchip
+* Alessandro-Salvatore Manganaro (@asm5878) - STMicroelectronics
