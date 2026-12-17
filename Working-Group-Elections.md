@@ -97,7 +97,7 @@ Working Group member nominations:
 - Pieter De Gendt (@pdgendt) - Basalte
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan) - NXP
-- Fabio Baltieri (@fabiobaltieri)
+- Fabio Baltieri (@fabiobaltieri) - Google
 - Mathieu Choplain (@mathieuchopstm) - STMicroelectronics
 - Carles Cufí (@carlescufi) - Nordic Semiconductor
 - Tim Pambor (@tpambor) - CodeWrights GmbH
@@ -106,7 +106,7 @@ Working Group member nominations:
 - Filip Kokosiński (@fkokosinski)
 - Jamie McCrae (@nordicjm) - Nordic Semiconductor
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
-- Sylvio Alves (@sylvioalves)
+- Sylvio Alves (@sylvioalves) - Espressif
 - Erwan Gouriou (@erwango) - STMicroelectronics
 - Tom Burdick (@teburd) - Infineon
 - Madalin Bucur (@madalinbucur) - NXP
