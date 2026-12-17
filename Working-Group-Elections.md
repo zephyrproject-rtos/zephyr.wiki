@@ -37,7 +37,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Tomi Fontanilles (@tomi-font)
 - Ruchika Gupta (@ruchi393) - NXP
 - Etienne Carriere (@etienne-lms) - STMicroelectronics
-- Sreeram Tatapudi (@sreeramIfx)
+- Sreeram Tatapudi (@sreeramIfx) - Infineon
 - Ruud Derwig (@ruuddw) - GlobalFoundries (Synopsys)
 - Jayashree Srinivasan (@jayashree505) - Analog Devices
 - Gowri Ramshankar (@gramshan) - Analog Devices
@@ -108,7 +108,7 @@ Working Group member nominations:
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
 - Sylvio Alves (@sylvioalves)
 - Erwan Gouriou (@erwango) - STMicroelectronics
-- Tom Burdick (@teburd)
+- Tom Burdick (@teburd) - Infineon
 - Madalin Bucur (@madalinbucur) - NXP
 - Aksel Mellbye (@asmellby) - Silicon Labs
 - Dev Joshi (@devbhavej) - Qualcomm 
@@ -150,7 +150,7 @@ Working Group member nominations:
 - Maureen Helm (@MaureenHelm) - Analog Devices
 - Niyas Hameed (@NhMchp) - Microchip
 - Jamie McCrae (@nordicjm) - Nordic Semiconductor
-- Tom Burdick (@teburd)
+- Tom Burdick (@teburd) - Infineon
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -170,11 +170,12 @@ Working Group member nominations:
 - Loïc Domaigneé (@ljd42)
 - Jukka Rissanen (@jukkar) - Nordic Semiconductor
 - Robert Lubos (@rlubos) - Nordic Semiconductor
-- Christoph Seitz (@go2sh)
+- Christoph Seitz (@go2sh) - Infineon
 - Yangbo Lu (@yangbolu1991) - NXP
 - Martin Pitonak (@Martin-Pitonak-NXP) - NXP
 - Tim Pambor (@tpambor) - CodeWrights GmbH
 - Himanshu Seth (@himanshuseth-microchip) - Microchip
+- Tom Burdick (@teburd) - Infineon
 - Your Name (Github Handle)
 
 Chair nominations:
@@ -190,7 +191,7 @@ Co-chair nominations:
 - Chris Friedt (@cfriedt)
 - Stephane Parenti (@parphane)
 - Iuliana Prodan (@iuliana-prodan) - NXP
-- Christoph Seitz (@go2sh)
+- Christoph Seitz (@go2sh) - Infineon
 - Andrej Butok (@butok) - NXP
 - Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Sunil Kumar M S (@sunilmsti)
@@ -198,7 +199,7 @@ Co-chair nominations:
 - Yadla Naresh (@naresh-yadla) - Microchip
 - Alexey Brodkin (@abrodkin) - GlobalFoundries (Synopsys)
 - Nikolay Anikeev (@57fn)
-- Tom Burdick (@teburd)
+- Tom Burdick (@teburd) - Infineon
 
 Chair nominations:
 - Stephane Parenti (@parphane)
@@ -243,7 +244,7 @@ Working Group member nominations:
 - Emil Gydesen (@Thalley) - Nordic Semiconductor
 - Aleksandr Khromykh (@alxelax) - Nordic Semiconductor
 - Wolfgang Puffitsch (@wopu-ot)
-- Sreeram Tatapudi (@sreeramIfx)
+- Sreeram Tatapudi (@sreeramIfx) - Infineon
 - Szymon Janc (@sjanc)
 - Silviu Petria (@sp3030) - NXP
 - Ella Chu (@EllaChu-Microchip)
@@ -262,7 +263,7 @@ Co-chair nominations:
 Working Group member nominations:
 
 - Madalina Moga (@madalinamoga) - NXP
-- Tom Burdick (@teburd)
+- Tom Burdick (@teburd) - Infineon
 - Rob Woolley (@robwoolley)
 - Benjamin Perseghetti (@bperseghetti)
 - Muhammed Asif (@muhammed-azf) - Microchip
@@ -272,11 +273,11 @@ Working Group member nominations:
 - Your Name (Github Handle)
 
 Chair nominations:
-- Benjamin Perseghetti (@bperseghetti)
+- Benjamin Perseghetti (@bperseghetti) - NXP
 - Your Name (Github Handle)
 
 Co-chair nominations:
-- Tom Burdick (@teburd)
+- Tom Burdick (@teburd) - Infineon
 - You name here (@github handle)
 
 ## Documentation Working Group
