@@ -120,7 +120,7 @@ Working Group member nominations:
 - Daniel DeGrasse (@danieldegrasse) - Analog Devices
 - Jacob Wienecke (@jacob-wienecke-nxp) - NXP
 - Holt Sun (@Holt-Sun) - NXP
-- Soumya Tripathy (@soumya-TI)
+- Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Ederson de Souza (@edersondisouza)
 - Fin Maaß (@maass-hamburg)
 - Your Name (Github Handle)
@@ -192,7 +192,7 @@ Co-chair nominations:
 - Iuliana Prodan (@iuliana-prodan) - NXP
 - Christoph Seitz (@go2sh)
 - Andrej Butok (@butok) - NXP
-- Soumya Tripathy (@soumya-TI)
+- Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Sunil Kumar M S (@sunilmsti)
 - Alexandre Bailon (@anobli)
 - Yadla Naresh (@naresh-yadla) - Microchip
@@ -267,7 +267,7 @@ Working Group member nominations:
 - Benjamin Perseghetti (@bperseghetti)
 - Muhammed Asif (@muhammed-azf) - Microchip
 - Jacob Wienecke (@jacob-wienecke-nxp) - NXP
-- Soumya Tripathy (@soumya-TI)
+- Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Jason Yu (@zejiang0jason) - NXP
 - Your Name (Github Handle)
 
