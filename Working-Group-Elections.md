@@ -94,7 +94,7 @@ Working Group member nominations:
 - Johan Hedberg (@jhedberg) - Silicon Labs
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Chris Friedt (@cfriedt)
-- Pieter De Gendt (@pdgendt)
+- Pieter De Gendt (@pdgendt) - Basalte
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan) - NXP
 - Fabio Baltieri (@fabiobaltieri)
@@ -165,7 +165,7 @@ Co-chair nominations:
 ## Networking Working Group
 
 Working Group member nominations:
-- Pieter De Gendt (@pdgendt)
+- Pieter De Gendt (@pdgendt) - Basalte
 - Fin Maaß (@maass-hamburg)
 - Loïc Domaigneé (@ljd42)
 - Jukka Rissanen (@jukkar) - Nordic Semiconductor
@@ -285,7 +285,7 @@ Working Group member nominations:
 
 - Anas Nashif (@nashif)
 - Dhruv Menon (@malto101)
-- Pieter De Gendt (@pdgendt)
+- Pieter De Gendt (@pdgendt) - Basalte
 - Iuliana Prodan (@iuliana-prodan) - NXP
 - Loïc Domaigné (@ljd42)
 - Benjamin Cabé (@kartben)
