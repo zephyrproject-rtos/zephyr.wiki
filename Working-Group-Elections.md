@@ -91,7 +91,7 @@ Co-chair nominations:
 
 Working Group member nominations:
 - Anas Nashif (@nashif)
-- Johan Hedberg (@jhedberg)
+- Johan Hedberg (@jhedberg) - Silicon Labs
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Chris Friedt (@cfriedt)
 - Pieter De Gendt (@pdgendt)
