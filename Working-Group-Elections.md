@@ -93,7 +93,7 @@ Working Group member nominations:
 - Anas Nashif (@nashif) - Linux Foundation / Zephyr Project
 - Johan Hedberg (@jhedberg) - Silicon Labs
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
-- Chris Friedt (@cfriedt)
+- Chris Friedt (@cfriedt) - Rivian
 - Pieter De Gendt (@pdgendt) - Basalte
 - Alberto Escolar Piedras (@aescolar) - Nordic Semiconductor
 - Iuliana Prodan (@iuliana-prodan) - NXP
@@ -121,7 +121,7 @@ Working Group member nominations:
 - Jacob Wienecke (@jacob-wienecke-nxp) - NXP
 - Holt Sun (@Holt-Sun) - NXP
 - Soumya Tripathy (@soumya-TI) - Texas Instruments
-- Ederson de Souza (@edersondisouza)
+- Ederson de Souza (@edersondisouza) - Intel
 - Fin Maaß (@maass-hamburg) - Vogl Electronic
 - Your Name (Github Handle)
 
