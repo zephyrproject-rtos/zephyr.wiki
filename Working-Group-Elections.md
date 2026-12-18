@@ -114,7 +114,7 @@ Working Group member nominations:
 - Dev Joshi (@devbhavej) - Qualcomm 
 - Maureen Helm (@MaureenHelm) - Analog Devices
 - Eric Hay (@ehay64) - Analog Devices
-- Måns Ansgariusson (@Mattemagikern)
+- Måns Ansgariusson (@Mattemagikern) - Yale Home Global
 - Riadh Ghaddab (@rghaddab) - Nordic Semiconductor
 - Sunil Abraham (@sunil-abraham) - Microchip
 - Daniel DeGrasse (@danieldegrasse) - Analog Devices
