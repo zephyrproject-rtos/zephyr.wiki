@@ -33,8 +33,8 @@ Once all nominations are in, each group will review the nominations and agree on
 **Working Group member nominations:**
 - Anas Nashif (@nashif)
 - Aksel Mellbye (@asmellby) - Silicon Labs
-- Valerio Setti (@valeriosetti)
-- Tomi Fontanilles (@tomi-font)
+- Valerio Setti (@valeriosetti) - BayLibre
+- Tomi Fontanilles (@tomi-font) - Nordic Semiconductor
 - Ruchika Gupta (@ruchi393) - NXP
 - Etienne Carriere (@etienne-lms) - STMicroelectronics
 - Sreeram Tatapudi (@sreeramIfx) - Infineon
@@ -195,7 +195,7 @@ Co-chair nominations:
 - Andrej Butok (@butok) - NXP
 - Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Sunil Kumar M S (@sunilmsti)
-- Alexandre Bailon (@anobli)
+- Alexandre Bailon (@anobli) - BayLibre
 - Yadla Naresh (@naresh-yadla) - Microchip
 - Alexey Brodkin (@abrodkin) - GlobalFoundries (Synopsys)
 - Nikolay Anikeev (@57fn)
