@@ -90,7 +90,7 @@ Co-chair nominations:
 ## Architecture Working Group
 
 Working Group member nominations:
-- Anas Nashif (@nashif)
+- Anas Nashif (@nashif) - Linux Foundation / Zephyr Project
 - Johan Hedberg (@jhedberg) - Silicon Labs
 - Henrik Brix Andersen (@henrikbrixandersen) - Vestas Wind Systems A/S
 - Chris Friedt (@cfriedt)
@@ -103,7 +103,7 @@ Working Group member nominations:
 - Tim Pambor (@tpambor) - CodeWrights GmbH
 - Bjarki Andreasen (@bjarki-andreasen) - Nordic Semiconductor
 - Benjamin Cabé (@kartben) - Linux Foundation
-- Filip Kokosiński (@fkokosinski)
+- Filip Kokosiński (@fkokosinski) - Antmicro
 - Jamie McCrae (@nordicjm) - Nordic Semiconductor
 - Johann Fischer (@jfischer-no) - Nordic Semiconductor
 - Sylvio Alves (@sylvioalves) - Espressif
