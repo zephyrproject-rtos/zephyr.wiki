@@ -203,7 +203,7 @@ Co-chair nominations:
 
 Chair nominations:
 - Stephane Parenti (@parphane)
-- Alexandre Bailon (@anobli)
+- Alexandre Bailon (@anobli) - BayLibre
 - Your Name (Github Handle)
 
 Co-chair nominations:
