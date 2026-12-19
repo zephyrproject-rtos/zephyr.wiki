@@ -270,6 +270,7 @@ Working Group member nominations:
 - Jacob Wienecke (@jacob-wienecke-nxp) - NXP
 - Soumya Tripathy (@soumya-TI) - Texas Instruments
 - Jason Yu (@zejiang0jason) - NXP
+- Zacck Osiemo (zacck)
 - Your Name (Github Handle)
 
 Chair nominations:
