@@ -1,3 +1,6 @@
+[!TIP]
+Last updated Dec. 2026
+
 See also Kate Stewart's presentation from Dec. 2025 Japan OSS: https://hosted-files.sched.co/ossjapan2025/ca/20251209%20OSSJ%20Zephyr_%20Learnings%20from%20Working%20on%20Safety%20Certification%20in%20the%20Open.pptx.pdf
 
 # What is Safety?
@@ -22,18 +25,18 @@ Safety lifecycle activities are added on top of the typical software lifecycle a
 As such, it is preferred but not mandatory to have training and/or experience at the relevant [V-model - Wikipedia](https://en.wikipedia.org/wiki/V-model) process for Zephyr and/or the process itself to contribute.
 However, it is required that you make yourself familiar with 1) the specific process you are contributing towards (e.g. SW requirements, Architecture, Design, Code, Test) and 2) the ancillary processes (e.g. configuration management, verification review process, raising issues).
 1. What is left to be done?
-    > As of August 2025 processes are being defined for the community to contribute on all levels of the safety lifecycle / v model and only the requirement process is officially available.
+    > As of 2026 processes are being defined for the community to contribute on all levels of the safety lifecycle / V model and only the requirement process is officially available.
 All artifacts still need to be created/updated to meet safety standards requirements: requirements, architecture (i.e. as documented in Zephyr documentation [Kernel — Zephyr Project Documentation](https://docs.zephyrproject.org/latest/kernel/index.html)), design (i.e. as documented in code through Doxygen [Zephyr API Documentation: Introduction](https://docs.zephyrproject.org/apidoc/latest/index.html)), code, tests and other safety work products.
 1. Where can I see progress?
     > Work is listed in github issues and important milestones will be communicated to the safety working group as they are being planned and completed.
 For the moment, there is no publicly available dashboard to show overall progress on the Zephyr RTOS certification effort.
 
 # When will Zephyr RTOS be certified / qualified for use in safety critical applications?
-> As of 2025, Zephyr RTOS safety committee chair, safety manager and safety architect are targeting to get an **end-to-end example** of the Zephyr certification practice and artifacts for 2026. Completion of the **Zephyr project certification** depends heavily on community and company contributions and may not happen before 2027 or later. Come and help us make it real!
+> As of 2026, Zephyr RTOS safety committee chair, safety manager and safety architect are targeting to get an **end-to-end example** of the Zephyr certification practice and artifacts for 2026. Completion of the **Zephyr project certification** depends heavily on community and company contributions and may happen in 2027 or shortly after. Come and help us make it real!
 1. For the industrial domain?
-    > The current target is for IEC 61508.
+    > The current target is for IEC 61508 SIL 3 by end of 2027.
 1. For the automotive domain?
-    > There is interest from the Zephyr active community members to reach compliance to ISO 26262 but no firm target date yet.
+    > There is interest from the Zephyr active community members to reach compliance to ISO 26262. There is an option for ISO 26262 ASIL D with Zephyr's IEC 61508 assessor, but no firm target date yet.
 There is a contract with Zephyr project’s assessor and an objective to certify to ISO 26262 ASIL D.
 1. For the medical domain?
     > There is interest from the Zephyr active community members to reach compliance to ISO 62304 / ISO 14971 but no firm target yet.
