@@ -41,7 +41,7 @@ Once all nominations are in, each group will review the nominations and agree on
 - Ruud Derwig (@ruuddw) - GlobalFoundries (Synopsys)
 - Jayashree Srinivasan (@jayashree505) - Analog Devices
 - Gowri Ramshankar (@gramshan) - Analog Devices
-- Ederson de Souza (@edersondisouza)
+- Ederson de Souza (@edersondisouza) - Intel
 - Cristian Guemes (@CristianGuemes) - Microchip
 - Your Name (Github Handle)
 
